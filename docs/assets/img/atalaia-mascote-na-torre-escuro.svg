@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -62 128 192" width="320" height="480" role="img" aria-label="Quero, o mascote do Atalaia, vigiando do alto da torre">
+
+<path d="M43 34 L64 14 L85 34 Z" fill="#E9F0F8"/>
+<rect x="47" y="34" width="34" height="16" rx="2" fill="#E9F0F8"/>
+<rect x="57" y="38" width="14" height="8" rx="1.5" fill="#F2A93B"/>
+<rect x="38" y="50" width="52" height="6" rx="2" fill="#E9F0F8"/>
+<g stroke="#E9F0F8" stroke-linecap="round" fill="none">
+<line x1="47.0" y1="58" x2="36.0" y2="112" stroke-width="5.5"/>
+<line x1="81.0" y1="58" x2="92.0" y2="112" stroke-width="5.5"/>
+<line x1="43.3" y1="76" x2="89.1" y2="98" stroke-width="3.5"/>
+<line x1="84.7" y1="76" x2="38.9" y2="98" stroke-width="3.5"/>
+<line x1="43.3" y1="76" x2="84.7" y2="76" stroke-width="3.5"/>
+<line x1="38.9" y1="98" x2="89.1" y2="98" stroke-width="3.5"/>
+</g>
+<rect x="26" y="112" width="76" height="5" rx="2.5" fill="#E9F0F8"/>
+<g transform="translate(16.1 -69.4) scale(0.36)">
+<g id="quero">
+  <g stroke="#E9856F" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M118 198 L114 238 M114 238 L98 240 M114 238 L128 241"/>
+    <path d="M146 196 L152 238 M152 238 L136 241 M152 238 L168 240"/>
+  </g>
+  <path d="M70 160 L18 206 L44 214 L92 186 Z" fill="#3A342B"/>
+  <ellipse cx="122" cy="156" rx="68" ry="48" transform="rotate(-10 122 156)" fill="#F6F1E7"/>
+  <path d="M60 150 Q96 112 150 126 Q170 132 168 150 Q120 190 60 176 Q50 164 60 150 Z" fill="#8B8272"/>
+  <path d="M60 150 Q50 164 60 176 Q90 184 112 176 Q84 170 70 152 Z" fill="#3A342B"/>
+  <ellipse cx="160" cy="124" rx="30" ry="36" fill="#F6F1E7"/>
+  <circle cx="172" cy="92" r="38" fill="#F6F1E7"/>
+  <path d="M136 94 Q146 56 178 56 Q208 58 210 90 Q190 74 172 78 Q150 80 136 94 Z" fill="#3B72B0"/>
+  <path d="M152 64 Q124 42 84 42 Q118 56 146 78 Z" fill="#3B72B0"/>
+  <path d="M146 116 Q172 142 204 118 Q208 134 194 146 Q170 160 148 140 Z" fill="#3B72B0"/>
+  <circle cx="188" cy="96" r="10" fill="#D8443C"/>
+  <circle cx="190" cy="96" r="4.6" fill="#0B1B2B"/>
+  <circle cx="192" cy="93.5" r="1.8" fill="#fff"/>
+  <path d="M174 82 L200 88" stroke="#3B72B0" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M206 98 L234 106 L206 116 Z" fill="#E9856F"/>
+  <path d="M224 103 L234 106 L224 110 Z" fill="#3A342B"/>
+  <path d="M243.3 84.5 A22 22 0 0 1 243.3 111.5" stroke="#F2A93B" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M255.9 74.6 A38 38 0 0 1 255.9 121.4" stroke="#F2A93B" stroke-width="7" stroke-linecap="round" fill="none"/>
+</g></g></svg>

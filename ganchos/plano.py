@@ -1,0 +1,285 @@
+"""Transforma o arquivo único do plano nas páginas do site.
+
+O MkDocs chama este arquivo sozinho (veja "hooks" no mkdocs.yml):
+  1. on_config lê o plano, separa em páginas e monta o menu;
+  2. on_files entrega essas páginas ao MkDocs.
+
+Para mudar o conteúdo, edite só plano/plano-de-estudos-atalaia.md.
+"""
+
+import json
+import re
+from pathlib import Path
+
+from mkdocs.exceptions import PluginError
+from mkdocs.structure.files import File
+
+RAIZ = Path(__file__).resolve().parent.parent
+PLANO = RAIZ / "plano" / "plano-de-estudos-atalaia.md"
+
+FASES = [
+    ("Fase 1: motor e desktop", 0, 12),
+    ("Fase 2: servidor", 13, 20),
+    ("Fase 3: avançado", 21, 22),
+]
+
+BLOCOS = {
+    "**Tópicos de estudo**": "## 📚 Tópicos de estudo { #topicos }",
+    "**Exercícios**": "## ✍️ Exercícios { #exercicios }",
+    "**Projeto no Git**": "## 🚀 Projeto no Git { #projeto }",
+    "**Perguntas para se testar**": "## 🤔 Perguntas para se testar { #perguntas }",
+}
+
+# Textos como "seção 1.1" viram links para a página certa.
+REFERENCIAS = {
+    r"[Ss]eção 1\.1": "comece/guia-git.md",
+    r"[Ss]eção 1\.2": "comece/preparar-computador.md",
+    r"[Ss]eção 3\.1": "trilhas/paralelas.md",
+    r"[Ss]eção 3\.2": "comece/blog-e-carreira.md",
+    r"Apêndice A": "apoio/semana-31.md",
+    r"Apêndice B": "apoio/conectores.md",
+    r"Apêndice C": "apoio/glossario.md",
+    r"Apêndice D": "apoio/colas.md",
+}
+
+paginas: dict[str, str] = {}
+
+
+# ---------- Ajudantes de texto ----------
+
+def dividir(texto, nivel):
+    """Separa o texto nos títulos de um nível (2 = ##), ignorando blocos de código."""
+    partes, titulo, linhas, cerca = [], None, [], None
+    marca = "#" * nivel + " "
+    for linha in texto.splitlines():
+        abre = re.match(r"\s*(`{3,})", linha)
+        if abre:
+            if cerca is None:
+                cerca = abre[1]
+            elif linha.strip() == cerca:
+                cerca = None
+        if cerca is None and linha.startswith(marca):
+            partes.append((titulo, "\n".join(linhas)))
+            titulo, linhas = linha[len(marca):].strip(), []
+        else:
+            linhas.append(linha)
+    partes.append((titulo, "\n".join(linhas)))
+    return partes
+
+
+def ajustar_listas(texto):
+    """O MkDocs pede linha em branco antes de listas e 4 espaços por nível."""
+    saida, cerca = [], None
+    item = re.compile(r"^(\s*)([-*]|\d+\.) ")
+    for linha in texto.splitlines():
+        abre = re.match(r"\s*(`{3,})", linha)
+        if abre:
+            if cerca is None:
+                cerca = abre[1]
+            elif linha.strip() == cerca:
+                cerca = None
+        elif cerca is None:
+            achou = item.match(linha)
+            if achou:
+                anterior = saida[-1] if saida else ""
+                if anterior.strip() and not item.match(anterior) and not anterior.startswith(" "):
+                    saida.append("")
+                linha = "    " * (len(achou[1]) // 2) + linha.lstrip()
+        saida.append(linha)
+    return "\n".join(saida)
+
+
+def ligar_referencias(texto, pagina):
+    """Cria links nas referências, sem tocar em código, títulos ou links prontos."""
+    subir = "../" * pagina.count("/")
+    saida, cerca = [], None
+    for linha in texto.splitlines():
+        abre = re.match(r"\s*(`{3,})", linha)
+        if abre:
+            cerca = abre[1] if cerca is None else (None if linha.strip() == cerca else cerca)
+        elif cerca is None and not linha.startswith("#"):
+            pedacos = re.split(r"(`[^`]*`|\[[^\]]*\]\([^)]*\))", linha)
+            for i in range(0, len(pedacos), 2):
+                for padrao, destino in REFERENCIAS.items():
+                    if destino != pagina:
+                        pedacos[i] = re.sub(
+                            rf"({padrao})(?![\d.]*\d)", rf"[\1]({subir}{destino})", pedacos[i]
+                        )
+            linha = "".join(pedacos)
+        saida.append(linha)
+    return "\n".join(saida)
+
+
+def limpar(texto):
+    """Remove a linha horizontal que separava as seções no arquivo único."""
+    return re.sub(r"(\n\s*---\s*)+$", "", texto.strip()).strip()
+
+
+def subir_titulos(texto):
+    """### vira ##, para cada página ter uma hierarquia correta de títulos."""
+    partes = dividir(texto, 3)
+    corpo = partes[0][1]
+    for titulo, conteudo in partes[1:]:
+        corpo += f"\n\n## {titulo}\n{conteudo}"
+    return corpo
+
+
+def criar(caminho, titulo, corpo, descricao="", topo=""):
+    corpo = ligar_referencias(ajustar_listas(limpar(corpo)), caminho)
+    cabecalho = "---\n"
+    if descricao:
+        cabecalho += f"description: {json.dumps(descricao, ensure_ascii=False)}\n"
+    cabecalho += "---\n" if descricao else ""
+    paginas[caminho] = (cabecalho if descricao else "") + f"# {titulo}\n\n{topo}{corpo}\n"
+    return caminho
+
+
+# ---------- Páginas de trilhas e semanas ----------
+
+def pagina_da_semana(titulo, corpo, trilha):
+    achou = re.match(r"Semanas? (\d+)(?:–(\d+))?: (.*)", titulo)
+    inicio, fim, tema = int(achou[1]), int(achou[2] or achou[1]), achou[3]
+    checkpoint = "(checkpoint)" in tema
+    tema = tema.replace("(checkpoint)", "").strip()
+    nome = f"semana-{inicio:03d}" + (f"-{fim:03d}" if fim != inicio else "")
+    rotulo = f"Semana {inicio}" if inicio == fim else f"Semanas {inicio} e {fim}"
+
+    simples = re.search(r"\*\*Em palavras simples:\*\* (.*)", corpo)
+    if not simples:
+        raise PluginError(f"Falta a linha 'Em palavras simples' em: {titulo}")
+    corpo = corpo.replace(
+        simples[0], f'!!! quero "Em palavras simples"\n    {simples[1]}', 1
+    )
+    for antes, depois in BLOCOS.items():
+        corpo = re.sub(rf"(?m)^{re.escape(antes)}$", f"{depois}\n", corpo)
+    corpo = re.sub(r"(?m)^\*\*Checkpoint:\*\* (.*)$", r'!!! success "Checkpoint da trilha"\n    \1', corpo)
+    corpo = re.sub(r"(?m)^\*\*Post no blog:\*\* (.*)$", r'!!! note "Post no blog"\n    \1', corpo)
+
+    codigo, nome_trilha = trilha["codigo"], trilha["nome"]
+    horas = "10 h" if inicio == fim else "20 h"
+    topo = (
+        f'<p class="ficha"><a href="../">{codigo}: {nome_trilha}</a>'
+        f"<span>{horas} de estudo</span>"
+        + ("<span>Fim da trilha</span>" if checkpoint else "")
+        + "</p>\n\n"
+    )
+    corpo = limpar(corpo) + f'\n\n<div class="concluir" data-semana="{nome}"></div>'
+    caminho = f"trilhas/{codigo.lower()}/{nome}.md"
+    criar(caminho, f"{rotulo}: {tema}", corpo, simples[1], topo)
+    trilha["semanas"].append(
+        {"id": nome, "rotulo": rotulo, "tema": tema, "url": caminho[:-3] + "/", "inicio": inicio, "fim": fim}
+    )
+    return {f"{inicio}. {tema}" if inicio == fim else f"{inicio}–{fim}. {tema}": caminho}
+
+
+def pagina_da_trilha(titulo, corpo):
+    achou = re.match(r"(T\d+): (.*?) \(semanas (\d+)–(\d+)\)", titulo)
+    codigo, nome, inicio, fim = achou.groups()
+    trilha = {"codigo": codigo, "nome": nome, "inicio": int(inicio), "fim": int(fim), "semanas": []}
+    blocos = dividir(corpo, 4)
+    filhos = [pagina_da_semana(t, c, trilha) for t, c in blocos[1:]]
+
+    abertura = blocos[0][1].replace(
+        "**Recursos sugeridos** (legenda no início desta seção):",
+        "## 🎒 Recursos sugeridos { #recursos }\n\n[O que significam os símbolos](../index.md#como-ler-os-recursos)\n",
+    )
+    # A tabela-resumo do arquivo ganha links para cada semana.
+    projetos = {
+        int(m[1]): m[2].strip()
+        for m in re.finditer(r"(?m)^\| (\d+)[^|]*\|[^|]*\|([^|]*)\|$", abertura)
+    }
+    abertura = re.sub(r"(?m)^\|.*\n?", "", abertura)
+    tabela = "## 🗓️ Semanas { #semanas }\n\n| Semana | Tema | Projeto no Git |\n|---|---|---|\n"
+    if not projetos:
+        tabela = "## 🗓️ Semanas { #semanas }\n\n| Semana | Tema |\n|---|---|\n"
+    for s in trilha["semanas"]:
+        numero = str(s["inicio"]) if s["inicio"] == s["fim"] else f"{s['inicio']}–{s['fim']}"
+        tabela += f"| {numero} | [{s['tema']}]({s['id']}.md) |"
+        tabela += f" {projetos.get(s['inicio'], '')} |\n" if projetos else "\n"
+    topo = (
+        f'<p class="ficha"><span>Semanas {inicio} a {fim}</span></p>\n\n'
+        f'<div class="barra-trilha" data-trilha="{codigo}"></div>\n\n'
+    )
+    caminho = f"trilhas/{codigo.lower()}/index.md"
+    criar(caminho, f"{codigo}: {nome}", tabela + "\n\n" + limpar(abertura), f"Trilha {codigo}: {nome}, semanas {inicio} a {fim}.", topo)
+    return trilha, {f"{codigo}: {nome}": [caminho, *filhos]}
+
+
+# ---------- Montagem ----------
+
+def montar():
+    paginas.clear()
+    secoes = {t: c for t, c in dividir(PLANO.read_text(encoding="utf-8"), 2) if t}
+
+    def pegar(comeco):
+        for titulo, corpo in secoes.items():
+            if titulo.startswith(comeco):
+                return corpo
+        raise PluginError(f"Seção não encontrada no plano: {comeco}")
+
+    # Comece aqui
+    criar("comece/como-ler.md", "Como usar este plano", pegar("Como ler este plano") + "\n\n## Rotina e obstáculos\n\n" + limpar(pegar("6. Rotina")))
+    criar("comece/regras.md", "Regras do jogo", subir_titulos(pegar("1. Regras")))
+    criar("comece/preparar-computador.md", "Preparando o computador", subir_titulos(pegar("1.2 Preparando")))
+    criar("comece/guia-git.md", "Guia de publicação no Git", subir_titulos(pegar("1.1 Guia")))
+
+    # Mapa e seções transversais
+    mapa = dividir(pegar("3. Mapa"), 3)
+    paralelas = next(c for t, c in mapa if t and t.startswith("3.1"))
+    blog = next(c for t, c in mapa if t and t.startswith("3.2"))
+    criar("trilhas/paralelas.md", "Trilhas paralelas", paralelas)
+    criar("comece/blog-e-carreira.md", "Blog e carreira", blog)
+
+    trilhas, menu_trilhas = [], []
+    partes = dividir(pegar("4. Trilhas"), 3)
+    for titulo, corpo in partes[1:]:
+        trilha, item = pagina_da_trilha(titulo, corpo)
+        trilhas.append(trilha)
+        menu_trilhas.append(item)
+
+    tabela = mapa[0][1]
+    for t in trilhas:
+        tabela = tabela.replace(f"| {t['codigo']} |", f"| [{t['codigo']}]({t['codigo'].lower()}/index.md) |")
+    criar("trilhas/index.md", "Mapa das trilhas", limpar(tabela) + "\n\n## Como ler os recursos\n\n" + limpar(partes[0][1]))
+
+    # Projeto (decisões de tecnologia), uma página por assunto
+    decisoes = dividir(pegar("2. Decisões"), 3)
+    nomes = ["react", "ferramentas", "execucao", "servidor", "openmetadata-dbt", "java", "benchmark", "performance"]
+    if len(nomes) != len(decisoes) - 1:
+        raise PluginError("A seção 2 mudou: atualize a lista 'nomes' em ganchos/plano.py")
+    menu_projeto = ["projeto/index.md"]
+    criar("projeto/index.md", "Decisões de tecnologia", decisoes[0][1])
+    for nome, (titulo, corpo) in zip(nomes, decisoes[1:]):
+        menu_projeto.append(criar(f"projeto/{nome}.md", titulo, corpo))
+    menu_projeto.append(criar("projeto/marcos.md", "Marcos do produto", pegar("5. Marcos")))
+    menu_projeto.append(criar("projeto/riscos.md", "Riscos e como evitá-los", pegar("7. Riscos")))
+
+    # Apoio
+    criar("apoio/glossario.md", "Glossário para quem está começando", subir_titulos(pegar("Apêndice C")))
+    criar("apoio/colas.md", "Colas rápidas", re.sub(r"(?m)^## D\.\d ", "## ", subir_titulos(pegar("Apêndice D"))))
+    criar("apoio/semana-31.md", "Semana 31 em detalhe", re.sub(r"(?m)^## A\.\d ", "## ", subir_titulos(pegar("Apêndice A"))))
+    criar("apoio/conectores.md", "Lista de conectores", subir_titulos(pegar("Apêndice B")))
+
+    # Usado pela barra de progresso (docs/assets/js/progresso.js)
+    paginas["assets/trilhas.json"] = json.dumps(trilhas, ensure_ascii=False)
+
+    menu_fases = [{nome: menu_trilhas[a : b + 1]} for nome, a, b in FASES]
+    return [
+        {"Início": "index.md"},
+        {"Comece aqui": ["comece/como-ler.md", "comece/preparar-computador.md", "comece/regras.md", "comece/guia-git.md", "comece/blog-e-carreira.md"]},
+        {"Trilhas": ["trilhas/index.md", *menu_fases, "trilhas/paralelas.md"]},
+        {"Meu progresso": "progresso.md"},
+        {"O projeto": menu_projeto},
+        {"Apoio": ["apoio/glossario.md", "apoio/colas.md", "apoio/semana-31.md", "apoio/conectores.md"]},
+    ]
+
+
+def on_config(config):
+    config.nav = montar()
+    return config
+
+
+def on_files(files, config):
+    for caminho, conteudo in paginas.items():
+        files.append(File.generated(config, caminho, content=conteudo))
+    return files

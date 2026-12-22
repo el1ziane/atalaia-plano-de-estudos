@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256" role="img" aria-label="Atalaia"><rect width="128" height="128" rx="26" fill="#12304D"/><path d="M44.06 26.70 A22 22 0 0 0 44.06 45.30" stroke="#F2A93B" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M83.94 26.70 A22 22 0 0 1 83.94 45.30" stroke="#F2A93B" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M34.09 22.05 A33 33 0 0 0 34.09 49.95" stroke="#F2A93B" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M93.91 22.05 A33 33 0 0 1 93.91 49.95" stroke="#F2A93B" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M43 34 L64 14 L85 34 Z" fill="#EAF0F7"/>
+<rect x="47" y="34" width="34" height="16" rx="2" fill="#EAF0F7"/>
+<rect x="57" y="38" width="14" height="8" rx="1.5" fill="#F2A93B"/>
+<rect x="38" y="50" width="52" height="6" rx="2" fill="#EAF0F7"/>
+<g stroke="#EAF0F7" stroke-linecap="round" fill="none">
+<line x1="47.0" y1="58" x2="36.0" y2="112" stroke-width="5.5"/>
+<line x1="81.0" y1="58" x2="92.0" y2="112" stroke-width="5.5"/>
+<line x1="43.3" y1="76" x2="89.1" y2="98" stroke-width="3.5"/>
+<line x1="84.7" y1="76" x2="38.9" y2="98" stroke-width="3.5"/>
+<line x1="43.3" y1="76" x2="84.7" y2="76" stroke-width="3.5"/>
+<line x1="38.9" y1="98" x2="89.1" y2="98" stroke-width="3.5"/>
+</g>
+<rect x="26" y="112" width="76" height="5" rx="2.5" fill="#EAF0F7"/></svg>

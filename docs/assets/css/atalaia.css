@@ -1,0 +1,266 @@
+/* Cores da identidade do Atalaia */
+:root {
+  --marinho: #12304d;
+  --escuro: #0b1b2b;
+  --creme: #f6f1e7;
+  --ambar: #f2a93b;
+  --verde: #2fa866;
+  --md-primary-fg-color: var(--marinho);
+  --md-primary-fg-color--light: #1d466e;
+  --md-primary-fg-color--dark: var(--escuro);
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #1a5a96;
+  --md-accent-fg-color: #a8620a;
+  --campo: var(--creme);
+  --tinta: var(--marinho);
+  --trilho: #e2d9c6;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #0b1b2b;
+  --md-default-fg-color: #e6edf5;
+  --md-default-fg-color--light: #b4c3d3;
+  --md-code-bg-color: #13283d;
+  --md-typeset-a-color: #8fc1f0;
+  --md-accent-fg-color: var(--ambar);
+  --md-footer-bg-color: #081522;
+  --md-footer-bg-color--dark: #061019;
+  --campo: #12304d;
+  --tinta: #f6f1e7;
+  --trilho: #2a4764;
+}
+
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.md-typeset h2 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Botões */
+.md-typeset .md-button {
+  border-color: var(--tinta);
+  color: var(--tinta);
+  border-radius: 0.3rem;
+  padding: 0.5em 1.2em;
+}
+
+.md-typeset .md-button--primary,
+.md-typeset .md-button:is(:hover, :focus-visible) {
+  background: var(--ambar);
+  border-color: var(--ambar);
+  color: var(--escuro);
+}
+
+/* Capa */
+.capa {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(9rem, 15rem);
+  gap: 2rem;
+  align-items: end;
+  background: var(--marinho);
+  color: #e6edf5;
+  --tinta: var(--creme);
+  border-radius: 0.6rem;
+  padding: 2rem 2.4rem 0;
+  margin-bottom: 1.6rem;
+}
+
+.capa-texto {
+  align-self: center;
+  padding-bottom: 2rem;
+}
+
+.md-typeset .capa h1 {
+  color: var(--tinta);
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  line-height: 1.1;
+  margin-bottom: 0.8rem;
+  text-wrap: balance;
+}
+
+.capa p {
+  max-width: 34rem;
+}
+
+.capa .md-button {
+  margin: 0 0.4rem 0.5rem 0;
+}
+
+.capa-quero {
+  display: block;
+  width: 100%;
+  max-height: 20rem;
+}
+
+.capa .headerlink {
+  display: none;
+}
+
+/* Fases, na capa */
+.fases {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0 2rem;
+}
+
+.md-typeset .fases h3 {
+  font-weight: 700;
+  margin-top: 0.4rem;
+}
+
+/* Ficha no topo das semanas */
+.md-typeset .ficha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.2rem;
+  margin: -0.8rem 0 1.4rem;
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Caixa "Em palavras simples" */
+:root {
+  --md-admonition-icon--quero: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg>');
+}
+
+.md-typeset .admonition.quero {
+  border-color: var(--ambar);
+  font-size: 0.8rem;
+}
+
+.md-typeset .quero > .admonition-title {
+  background-color: rgb(242 169 59 / 16%);
+}
+
+.md-typeset .quero > .admonition-title::before {
+  background-color: #c9801a;
+  -webkit-mask-image: var(--md-admonition-icon--quero);
+  mask-image: var(--md-admonition-icon--quero);
+}
+
+/* Barras de progresso */
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0.6rem 0 1.2rem;
+}
+
+.barra-trilho {
+  flex: 1;
+  height: 0.5rem;
+  border-radius: 1rem;
+  background: var(--trilho);
+  overflow: hidden;
+}
+
+.barra-cheia {
+  height: 100%;
+  background: var(--verde);
+}
+
+.barra-texto {
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Fim de cada semana */
+.concluir {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 2.4rem;
+  padding: 1rem 1.2rem;
+  border-radius: 0.4rem;
+  background: var(--campo);
+  color: var(--tinta);
+}
+
+.concluir:empty {
+  display: none;
+}
+
+/* Página de progresso */
+.md-typeset .trilha-linha h2 {
+  font-size: 0.9rem;
+  margin: 1.6rem 0 0;
+}
+
+.trilha-linha .barra {
+  margin: 0.3rem 0 0.5rem;
+}
+
+.md-typeset ul.quadros:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset ul.quadros li {
+  margin: 0;
+}
+
+.quadros a {
+  display: block;
+  min-width: 2.2rem;
+  padding: 0.4rem 0.5rem;
+  border-radius: 0.25rem;
+  background: var(--trilho);
+  color: var(--md-default-fg-color);
+  font-size: 0.7rem;
+  text-align: center;
+}
+
+.quadros a.feita {
+  background: #1f7a49;
+  color: #fff;
+}
+
+.copia label {
+  font-size: 0.7rem;
+}
+
+.copia textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  background: var(--md-code-bg-color);
+  color: var(--md-code-fg-color);
+  font: 0.7rem var(--md-code-font-family), monospace;
+}
+
+/* Página não encontrada */
+.perdida {
+  padding: 2rem 0;
+  text-align: center;
+}
+
+@media (max-width: 44rem) {
+  .capa {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.4rem 1.2rem 0;
+  }
+
+  .capa-texto {
+    padding-bottom: 0;
+  }
+
+  .capa-quero {
+    width: 8rem;
+    margin: 0 auto;
+  }
+}

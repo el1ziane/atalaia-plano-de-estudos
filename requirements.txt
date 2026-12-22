@@ -1,0 +1,3 @@
+# Versões fixas: o MkDocs 2.0 não é compatível com o tema Material.
+mkdocs==1.6.1
+mkdocs-material==9.8.3

@@ -1,0 +1,88 @@
+# Configuração do site. As páginas das semanas são criadas por ganchos/plano.py
+# a partir do arquivo plano/plano-de-estudos-atalaia.md.
+site_name: Plano de estudos Atalaia
+site_description: Do zero em programação a uma plataforma open source de qualidade de dados, semana a semana.
+site_url: https://el1ziane.github.io/atalaia-plano-de-estudos/
+repo_url: https://github.com/el1ziane/atalaia-plano-de-estudos
+repo_name: GitHub
+edit_uri: ""
+copyright: "Atalaia: a torre de vigia dos seus dados"
+
+theme:
+  name: material
+  language: pt-BR
+  custom_dir: tema
+  favicon: assets/img/favicon.svg
+  logo: assets/img/atalaia-marca-escura.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Usar tema escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Usar tema claro
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.prune
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang: pt
+      # separa palavras também em parênteses, barras e pontuação
+      separator: '[\s\-,:;!?=(){}\[\]"`/.]+'
+
+hooks:
+  - ganchos/plano.py
+
+watch:
+  - plano
+  - ganchos
+
+extra_css:
+  - assets/css/atalaia.css
+extra_javascript:
+  - assets/js/progresso.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+          normalize: NFKD
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+validation:
+  links:
+    not_found: warn
+    anchors: warn
+    absolute_links: warn
+  nav:
+    omitted_files: info
