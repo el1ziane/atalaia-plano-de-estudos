@@ -6,9 +6,16 @@ hide:
 
 # Meu progresso
 
-No fim de cada semana há um botão para marcá-la como concluída. O resultado aparece aqui.
+Em cada semana, marque a caixa de cada tópico e exercício quando terminar. O tempo que falta é calculado com base nas horas previstas no plano, mais 20% de semanas de folga.
 
 <div class="barra-geral"></div>
+
+## Meu ritmo { #ritmo }
+
+<div class="ritmo">
+<label>Horas de estudo por semana: <input type="number" id="ritmo-horas" min="1" max="60" step="1" value="10" inputmode="numeric"></label>
+<label><input type="checkbox" class="feito-ajuste" id="ritmo-opcionais" checked> Contar as trilhas opcionais (T21 e T22)</label>
+</div>
 
 <div id="painel-progresso"><p>Carregando…</p></div>
 

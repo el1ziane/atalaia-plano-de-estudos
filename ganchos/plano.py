@@ -1,12 +1,14 @@
 """Transforma o arquivo único do plano nas páginas do site.
 
 O MkDocs chama este arquivo sozinho (veja "hooks" no mkdocs.yml):
-  1. on_config lê o plano, separa em páginas e monta o menu;
+  1. on_config lê o plano e as aulas, separa em páginas e monta o menu;
   2. on_files entrega essas páginas ao MkDocs.
 
-Para mudar o conteúdo, edite só plano/plano-de-estudos-atalaia.md.
+Para mudar o plano, edite plano/plano-de-estudos-atalaia.md.
+Para mudar uma aula, edite aulas/semana-NNN.md.
 """
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -16,12 +18,19 @@ from mkdocs.structure.files import File
 
 RAIZ = Path(__file__).resolve().parent.parent
 PLANO = RAIZ / "plano" / "plano-de-estudos-atalaia.md"
+AULAS = RAIZ / "aulas"
 
 FASES = [
     ("Fase 1: motor e desktop", 0, 12),
     ("Fase 2: servidor", 13, 20),
-    ("Fase 3: avançado", 21, 22),
+    ("Fase 3: avançado (opcional)", 21, 22),
+    ("Fase 4: sênior", 23, 24),
 ]
+TRILHAS_OPCIONAIS = {"T21", "T22"}
+
+# Como as 10 horas de uma semana se dividem, em minutos (veja "Como ler este plano").
+MINUTOS = {"topicos": 120, "exercicios": 300, "projeto": 120, "revisao": 60}
+MINUTOS_PARALELA = 120
 
 BLOCOS = {
     "**Tópicos de estudo**": "## 📚 Tópicos de estudo { #topicos }",
@@ -43,6 +52,7 @@ REFERENCIAS = {
 }
 
 paginas: dict[str, str] = {}
+aulas: dict[str, dict] = {}
 
 
 # ---------- Ajudantes de texto ----------
@@ -134,6 +144,122 @@ def criar(caminho, titulo, corpo, descricao="", topo=""):
     return caminho
 
 
+# ---------- Aulas opcionais ----------
+
+def ler_aula(nome):
+    """Lê aulas/<nome>.md e separa os links 🎬 e 📄 de cada assunto."""
+    arquivo = AULAS / f"{nome}.md"
+    if not arquivo.exists():
+        return None
+    assuntos, corpo = [], ""
+    for titulo, texto in dividir(arquivo.read_text(encoding="utf-8"), 2):
+        if titulo is None:
+            corpo = texto
+            continue
+        videos = re.findall(r"(?m)^- 🎬 (.*)$", texto)
+        leituras = re.findall(r"(?m)^- 📄 (.*)$", texto)
+        if "Laboratório" in titulo:
+            ancora = "laboratorio"
+        else:
+            ancora = f"assunto-{len(assuntos) + 1}"
+            if not videos or not leituras:
+                raise PluginError(f"{arquivo.name}: falta vídeo ou leitura em '{titulo}'")
+            assuntos.append({"titulo": titulo, "ancora": ancora, "videos": videos, "leituras": leituras})
+        corpo += f"\n\n## {titulo} {{ #{ancora} }}\n{texto}"
+    return {"assuntos": assuntos, "corpo": corpo}
+
+
+def tabela_de_estudo(aula, endereco):
+    """Tabela com vídeo e leitura de cada assunto, mostrada na página da semana."""
+    # Só os links entram na tabela; os comentários ficam na aula.
+    so_links = lambda itens: "<br>".join(
+        link for item in itens for link in re.findall(r"\[[^\]]+\]\([^)]+\)", item)
+    ) or "Reveja os vídeos anteriores"
+    linhas = [
+        f"| [{a['titulo']}]({endereco}#{a['ancora']}) | {so_links(a['videos'])} | {so_links(a['leituras'])} |"
+        for a in aula["assuntos"]
+    ]
+    return (
+        "\n\n### 🎬 Ver e ler, por assunto { #ver-e-ler }\n\n"
+        "Escolha o caminho que preferir. Clicar no assunto abre a explicação da "
+        f"[aula opcional]({endereco}), que também tem um [laboratório passo a passo]({endereco}#laboratorio).\n\n"
+        "| Assunto | 🎬 Vídeo | 📄 Leitura |\n|---|---|---|\n" + "\n".join(linhas) + "\n\n"
+    )
+
+
+def paginas_do_curso(trilhas):
+    """Cria a página inicial do curso e uma página por aula."""
+    menu, tabela = ["curso/index.md"], "| Semana | Aula | Laboratório |\n|---|---|---|\n"
+    for trilha in trilhas:
+        filhos = []
+        for s in trilha["semanas"]:
+            if s["id"] not in aulas:
+                continue
+            numero = s["inicio"]
+            caminho = f"curso/aula-{numero:03d}.md"
+            semana = f"../{s['url'][:-1]}.md"
+            topo = (
+                f'<p class="ficha" markdown><span>Leitura opcional</span>'
+                f"<span markdown>[Exercícios e projeto da semana {numero}]({semana})</span></p>\n\n"
+            )
+            fim = f"\n\n[Voltar à semana {numero} e marcar o que concluí]({semana}){{ .md-button .md-button--primary }}"
+            criar(caminho, f"Aula {numero}: {s['tema']}", aulas[s["id"]]["corpo"] + fim,
+                  f"Aula opcional da semana {numero}: {s['tema']}.", topo)
+            tabela += f"| {numero} | [{s['tema']}](aula-{numero:03d}.md) | [Abrir](aula-{numero:03d}.md#laboratorio) |\n"
+            filhos.append({f"{numero}. {s['tema']}": caminho})
+        if filhos:
+            menu.append({f"{trilha['codigo']}: {trilha['nome']}": filhos})
+    abertura = (AULAS / "index.md").read_text(encoding="utf-8").replace("[[AULAS]]", tabela)
+    criar("curso/index.md", "Curso Atalaia", abertura, "Aulas opcionais com explicações, vídeos, leituras e laboratórios.")
+    return menu
+
+
+# ---------- Itens que dá para marcar ----------
+
+def repartir(total, partes):
+    """Divide minutos em partes inteiras, sem perder nenhum."""
+    base, sobra = divmod(total, partes)
+    return [base + (i < sobra) for i in range(partes)]
+
+
+def marcar_itens(corpo, nome, semanas):
+    """Põe uma caixa em cada tópico e exercício. Devolve o texto e os minutos por item."""
+    itens = {}
+
+    def caixa(texto, minutos):
+        codigo = hashlib.sha1(texto.encode()).hexdigest()[:8]
+        chave = f"{nome}:{codigo}"
+        if chave in itens:
+            raise PluginError(f"Item repetido em {nome}: {texto}")
+        itens[chave] = minutos
+        rotulo = re.sub(r"[*`\"<>&]", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", texto))[:90]
+        return f'<input type="checkbox" class="feito" data-item="{chave}" aria-label="Concluído: {rotulo}"> {texto}'
+
+    def bloco(texto, ancora, padrao, minutos):
+        inicio = texto.index(f"{{ #{ancora} }}")
+        proximo = re.search(r"(?m)^## ", texto[inicio:])
+        fim = inicio + proximo.start() if proximo else len(texto)
+        trecho = texto[inicio:fim]
+        achados = re.findall(padrao, trecho)
+        normais = [t for _, t in achados if "paralela" not in t]
+        tempos = iter(repartir(minutos * semanas, len(normais)) if normais else [])
+
+        def trocar(m):
+            tempo = MINUTOS_PARALELA if "paralela" in m[2] else next(tempos)
+            return m[1] + caixa(m[2], tempo)
+
+        return texto[:inicio] + re.sub(padrao, trocar, trecho) + texto[fim:]
+
+    corpo = bloco(corpo, "topicos", r"(?m)^(- )(.+)$", MINUTOS["topicos"])
+    corpo = bloco(corpo, "exercicios", r"(?m)^(\d+\. )(.+)$", MINUTOS["exercicios"])
+    fechamento = (
+        "\n\n## ✅ Fechamento da semana { #fechamento }\n\n"
+        f"- {caixa('Publiquei o projeto no Git', MINUTOS['projeto'] * semanas)}\n"
+        f"- {caixa('Escrevi no diário de estudos e revisei a semana', MINUTOS['revisao'] * semanas)}\n"
+    )
+    return corpo, itens, fechamento
+
+
 # ---------- Páginas de trilhas e semanas ----------
 
 def pagina_da_semana(titulo, corpo, trilha):
@@ -155,19 +281,25 @@ def pagina_da_semana(titulo, corpo, trilha):
     corpo = re.sub(r"(?m)^\*\*Checkpoint:\*\* (.*)$", r'!!! success "Checkpoint da trilha"\n    \1', corpo)
     corpo = re.sub(r"(?m)^\*\*Post no blog:\*\* (.*)$", r'!!! note "Post no blog"\n    \1', corpo)
 
+    corpo, itens, fechamento = marcar_itens(corpo, nome, fim - inicio + 1)
+    aula = ler_aula(nome)
+    if aula:
+        aulas[nome] = aula
+        corpo = corpo.replace("## ✍️ Exercícios", tabela_de_estudo(aula, f"../../curso/aula-{inicio:03d}.md") + "## ✍️ Exercícios", 1)
+
     codigo, nome_trilha = trilha["codigo"], trilha["nome"]
-    horas = "10 h" if inicio == fim else "20 h"
+    horas = f"{sum(itens.values()) // 60} h"
     topo = (
         f'<p class="ficha"><a href="../">{codigo}: {nome_trilha}</a>'
         f"<span>{horas} de estudo</span>"
         + ("<span>Fim da trilha</span>" if checkpoint else "")
         + "</p>\n\n"
     )
-    corpo = limpar(corpo) + f'\n\n<div class="concluir" data-semana="{nome}"></div>'
+    corpo = limpar(corpo) + fechamento + f'\n\n<div class="concluir" data-semana="{nome}"></div>'
     caminho = f"trilhas/{codigo.lower()}/{nome}.md"
     criar(caminho, f"{rotulo}: {tema}", corpo, simples[1], topo)
     trilha["semanas"].append(
-        {"id": nome, "rotulo": rotulo, "tema": tema, "url": caminho[:-3] + "/", "inicio": inicio, "fim": fim}
+        {"id": nome, "rotulo": rotulo, "tema": tema, "url": caminho[:-3] + "/", "inicio": inicio, "fim": fim, "itens": itens}
     )
     return {f"{inicio}. {tema}" if inicio == fim else f"{inicio}–{fim}. {tema}": caminho}
 
@@ -175,7 +307,7 @@ def pagina_da_semana(titulo, corpo, trilha):
 def pagina_da_trilha(titulo, corpo):
     achou = re.match(r"(T\d+): (.*?) \(semanas (\d+)–(\d+)\)", titulo)
     codigo, nome, inicio, fim = achou.groups()
-    trilha = {"codigo": codigo, "nome": nome, "inicio": int(inicio), "fim": int(fim), "semanas": []}
+    trilha = {"codigo": codigo, "opcional": codigo in TRILHAS_OPCIONAIS, "nome": nome, "inicio": int(inicio), "fim": int(fim), "semanas": []}
     blocos = dividir(corpo, 4)
     filhos = [pagina_da_semana(t, c, trilha) for t, c in blocos[1:]]
 
@@ -209,6 +341,7 @@ def pagina_da_trilha(titulo, corpo):
 
 def montar():
     paginas.clear()
+    aulas.clear()
     secoes = {t: c for t, c in dividir(PLANO.read_text(encoding="utf-8"), 2) if t}
 
     def pegar(comeco):
@@ -237,7 +370,7 @@ def montar():
         trilhas.append(trilha)
         menu_trilhas.append(item)
 
-    tabela = mapa[0][1]
+    tabela = mapa[0][1].replace("#### Mapa até", "## Mapa até")
     for t in trilhas:
         tabela = tabela.replace(f"| {t['codigo']} |", f"| [{t['codigo']}]({t['codigo'].lower()}/index.md) |")
     criar("trilhas/index.md", "Mapa das trilhas", limpar(tabela) + "\n\n## Como ler os recursos\n\n" + limpar(partes[0][1]))
@@ -268,6 +401,7 @@ def montar():
         {"Início": "index.md"},
         {"Comece aqui": ["comece/como-ler.md", "comece/preparar-computador.md", "comece/regras.md", "comece/guia-git.md", "comece/blog-e-carreira.md"]},
         {"Trilhas": ["trilhas/index.md", *menu_fases, "trilhas/paralelas.md"]},
+        {"Curso": paginas_do_curso(trilhas)},
         {"Meu progresso": "progresso.md"},
         {"O projeto": menu_projeto},
         {"Apoio": ["apoio/glossario.md", "apoio/colas.md", "apoio/semana-31.md", "apoio/conectores.md"]},

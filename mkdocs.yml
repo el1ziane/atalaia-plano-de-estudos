@@ -1,5 +1,5 @@
 # Configuração do site. As páginas das semanas são criadas por ganchos/plano.py
-# a partir do arquivo plano/plano-de-estudos-atalaia.md.
+# a partir do arquivo plano/plano-de-estudos-atalaia.md e da pasta aulas/.
 site_name: Plano de estudos Atalaia
 site_description: Do zero em programação a uma plataforma open source de qualidade de dados, semana a semana.
 site_url: https://el1ziane.github.io/atalaia-plano-de-estudos/
@@ -56,6 +56,7 @@ hooks:
 
 watch:
   - plano
+  - aulas
   - ganchos
 
 extra_css:
@@ -74,6 +75,7 @@ markdown_extensions:
         kwds:
           case: lower
           normalize: NFKD
+  - pymdownx.details
   - pymdownx.highlight
   - pymdownx.superfences
   - pymdownx.tasklist:

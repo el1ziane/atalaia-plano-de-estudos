@@ -1,5 +1,5 @@
 ---
-description: Do zero em programação a uma plataforma open source de qualidade de dados, em 162 semanas.
+description: Do zero em programação a uma plataforma open source de qualidade de dados, em 182 semanas.
 hide:
   - navigation
   - toc
@@ -51,6 +51,15 @@ O plano que estou seguindo para aprender a programar do zero e construir o **Ata
 [Ver a trilha T21](trilhas/t21/index.md)
 
 </div>
+<div markdown>
+
+### Semanas 163 a 182
+
+**Nível sênior.** Perguntas aos dados com IA, MLOps, Spark, Kafka, Iceberg, nuvem e desenho de sistemas. Pode vir logo depois da versão 1.0.
+
+[Ver a trilha T23](trilhas/t23/index.md)
+
+</div>
 </div>
 
 ## Como é uma semana
@@ -60,7 +69,7 @@ São cerca de 10 horas, sempre na mesma ordem.
 | Etapa | Tempo | O que acontece |
 |---|---|---|
 | **Em palavras simples** | 5 min | A ideia da semana, sem termos difíceis |
-| **Tópicos de estudo** | 2 h | O que ler e assistir |
+| **Tópicos de estudo** | 2 h | O que ler e assistir, com [aulas opcionais](curso/index.md) nas semanas 1 a 10 |
 | **Exercícios** | 5 h | O que fazer com as mãos |
 | **Projeto no Git** | 2 h | O que publicar, com arquivos, commits e critério de pronto |
 | **Revisão** | 1 h | O diário de estudos e as perguntas para se testar |
@@ -69,6 +78,6 @@ São cerca de 10 horas, sempre na mesma ordem.
 
 1. [Prepare o computador](comece/preparar-computador.md): cerca de 1 hora, com os comandos prontos para Windows, macOS e Linux.
 2. [Veja como usar o plano](comece/como-ler.md): o ritmo, as semanas de folga e o que fazer quando travar.
-3. [Comece a semana 1](trilhas/t0/semana-001.md) e marque como concluída no fim da página.
+3. [Comece a semana 1](trilhas/t0/semana-001.md) e marque cada item que terminar. O tempo que falta aparece no topo.
 
 Travou em uma palavra? O [glossário](apoio/glossario.md) explica em uma linha. Quer só o comando? Vá às [colas rápidas](apoio/colas.md).

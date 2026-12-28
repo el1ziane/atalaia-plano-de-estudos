@@ -1,27 +1,39 @@
-// Guarda as semanas concluídas no navegador e desenha as barras de progresso.
+// Guarda o que foi concluído no navegador e mostra quanto falta do plano.
 (function () {
   "use strict";
 
   var CHAVE = "atalaia-progresso";
+  var CHAVE_RITMO = "atalaia-ritmo";
+  var SEMANAS_POR_MES = 365.25 / 12 / 7;
+  var FOLGA = 1.2; // o plano reserva 20% de semanas de folga
   // Endereço do site, calculado a partir deste próprio arquivo.
   var BASE = document.currentScript.src.replace(/assets\/js\/progresso\.js.*$/, "");
 
-  function ler() {
+  function lerChave(chave) {
     try {
-      var dados = JSON.parse(localStorage.getItem(CHAVE));
+      var dados = JSON.parse(localStorage.getItem(chave));
       return dados && typeof dados === "object" && !Array.isArray(dados) ? dados : {};
     } catch (erro) {
       return {};
     }
   }
 
-  function gravar(dados) {
+  function gravarChave(chave, dados) {
     try {
-      localStorage.setItem(CHAVE, JSON.stringify(dados));
+      localStorage.setItem(chave, JSON.stringify(dados));
       return true;
     } catch (erro) {
       return false;
     }
+  }
+
+  function ler() { return lerChave(CHAVE); }
+  function gravar(dados) { return gravarChave(CHAVE, dados); }
+
+  function ritmo() {
+    var r = lerChave(CHAVE_RITMO);
+    var horas = Number(r.horas);
+    return { horas: horas >= 1 && horas <= 60 ? horas : 10, opcionais: r.opcionais !== false };
   }
 
   function hoje() {
@@ -37,44 +49,110 @@
     return e;
   }
 
-  // Um item pode valer 1 ou 2 semanas (ex.: "Semanas 91 e 92").
+  // Soma os minutos do que já foi feito. Semana concluída vale por inteiro.
   function contar(semanas, feitas) {
-    var total = 0, prontas = 0;
+    var total = 0, prontos = 0, semanasTotal = 0, semanasProntas = 0;
     semanas.forEach(function (s) {
       var peso = s.fim - s.inicio + 1;
-      total += peso;
-      if (feitas[s.id]) prontas += peso;
+      semanasTotal += peso;
+      if (feitas[s.id]) semanasProntas += peso;
+      Object.keys(s.itens).forEach(function (id) {
+        total += s.itens[id];
+        if (feitas[s.id] || feitas[id]) prontos += s.itens[id];
+      });
     });
-    return { total: total, prontas: prontas };
+    return { total: total, prontos: prontos, semanas: semanasTotal, semanasProntas: semanasProntas };
   }
 
-  function barra(conta, rotulo) {
+  function numero(n) { return n.toLocaleString("pt-BR"); }
+
+  function plural(n, um, varios) { return numero(n) + " " + (n === 1 ? um : varios); }
+
+  function tempoRestante(minutos, horasPorSemana) {
+    var semanas = (minutos / 60 / horasPorSemana) * FOLGA;
+    var meses = semanas / SEMANAS_POR_MES;
+    if (semanas < 8) return "cerca de " + plural(Math.max(1, Math.ceil(semanas)), "semana", "semanas");
+    var inteiros = Math.ceil(meses);
+    if (inteiros < 24) return "cerca de " + inteiros + " meses";
+    var anos = Math.floor(inteiros / 12), resto = inteiros % 12;
+    return "cerca de " + inteiros + " meses (" + anos + " anos" + (resto ? " e " + plural(resto, "mês", "meses") : "") + ")";
+  }
+
+  function previsao(minutos, horasPorSemana) {
+    var d = new Date();
+    d.setDate(d.getDate() + Math.ceil((minutos / 60 / horasPorSemana) * FOLGA * 7));
+    return d.toLocaleDateString("pt-BR", { month: "long", year: "numeric" });
+  }
+
+  function porcento(conta) {
+    var p = conta.total ? (100 * conta.prontos) / conta.total : 0;
+    if (conta.prontos) p = Math.max(p, 0.1);
+    // Uma casa decimal: no começo, 1% leva quase duas semanas para aparecer.
+    return (conta.prontos < conta.total ? Math.min(p, 99.9) : 100).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + "%";
+  }
+
+  function barra(conta, rotulo, texto) {
     var caixa = criar("div", "barra");
     var trilho = criar("div", "barra-trilho");
     trilho.setAttribute("role", "progressbar");
     trilho.setAttribute("aria-valuemin", "0");
-    trilho.setAttribute("aria-valuemax", conta.total);
-    trilho.setAttribute("aria-valuenow", conta.prontas);
+    trilho.setAttribute("aria-valuemax", "100");
+    trilho.setAttribute("aria-valuenow", Math.floor((100 * conta.prontos) / (conta.total || 1)));
     trilho.setAttribute("aria-label", rotulo);
     var cheio = criar("div", "barra-cheia");
-    cheio.style.width = (100 * conta.prontas) / conta.total + "%";
+    cheio.style.width = (100 * conta.prontos) / (conta.total || 1) + "%";
     trilho.appendChild(cheio);
     caixa.appendChild(trilho);
-    caixa.appendChild(criar("span", "barra-texto", conta.prontas + " de " + conta.total + " semanas"));
+    caixa.appendChild(criar("span", "barra-texto", texto));
     return caixa;
+  }
+
+  function horas(minutos) {
+    var h = minutos / 60;
+    return h.toLocaleString("pt-BR", { maximumFractionDigits: h < 10 ? 1 : 0 }) + " h";
+  }
+
+  function semanasDoPlano(trilhas) {
+    var comOpcionais = ritmo().opcionais;
+    return trilhas.reduce(function (l, t) {
+      return t.opcional && !comOpcionais ? l : l.concat(t.semanas);
+    }, []);
+  }
+
+  function resumo(alvo, trilhas, feitas) {
+    var r = ritmo();
+    var conta = contar(semanasDoPlano(trilhas), feitas);
+    var falta = conta.total - conta.prontos;
+    var partes = [barra(conta, "Progresso total", porcento(conta) + " do plano")];
+    var linha = criar("p", "resumo-linha");
+    if (falta > 0) {
+      linha.appendChild(criar("span", "", "Faltam " + horas(falta) + ", " + tempoRestante(falta, r.horas)));
+      linha.appendChild(criar("span", "", "Previsão: " + previsao(falta, r.horas)));
+      var link = criar("a", "", "No ritmo de " + numero(r.horas) + " h por semana");
+      link.href = BASE + "progresso/#ritmo";
+      linha.appendChild(link);
+    } else {
+      linha.appendChild(criar("span", "", "Plano concluído. Parabéns!"));
+    }
+    partes.push(linha);
+    alvo.replaceChildren.apply(alvo, partes);
   }
 
   function desenhar(trilhas) {
     var feitas = ler();
-    var todas = trilhas.reduce(function (l, t) { return l.concat(t.semanas); }, []);
+    var todas = semanasDoPlano(trilhas);
 
-    document.querySelectorAll(".barra-geral").forEach(function (alvo) {
-      alvo.replaceChildren(barra(contar(todas, feitas), "Progresso total"));
-    });
+    document.querySelectorAll(".barra-geral").forEach(function (alvo) { resumo(alvo, trilhas, feitas); });
 
     document.querySelectorAll(".barra-trilha").forEach(function (alvo) {
       var t = trilhas.find(function (x) { return x.codigo === alvo.dataset.trilha; });
-      if (t) alvo.replaceChildren(barra(contar(t.semanas, feitas), "Progresso da trilha " + t.codigo));
+      if (!t) return;
+      var c = contar(t.semanas, feitas);
+      alvo.replaceChildren(barra(c, "Progresso da trilha " + t.codigo, horas(c.prontos) + " de " + horas(c.total) + " nesta trilha"));
+    });
+
+    document.querySelectorAll(".feito").forEach(function (caixa) {
+      caixa.checked = Boolean(feitas[caixa.dataset.item] || feitas[caixa.dataset.item.split(":")[0]]);
     });
 
     // Na capa, o botão principal leva à próxima semana ainda não concluída.
@@ -94,14 +172,17 @@
         var titulo = criar("h2", "", t.codigo + ": " + t.nome);
         titulo.id = t.codigo.toLowerCase();
         linha.appendChild(titulo);
-        linha.appendChild(barra(contar(t.semanas, feitas), "Progresso da trilha " + t.codigo));
+        var c = contar(t.semanas, feitas);
+        linha.appendChild(barra(c, "Progresso da trilha " + t.codigo, horas(c.prontos) + " de " + horas(c.total)));
         var lista = criar("ul", "quadros");
         t.semanas.forEach(function (s) {
           var item = criar("li");
-          var link = criar("a", feitas[s.id] ? "feita" : "", s.inicio === s.fim ? String(s.inicio) : s.inicio + "–" + s.fim);
+          var parte = contar([s], feitas);
+          var estado = feitas[s.id] ? "feita" : parte.prontos ? "comecada" : "";
+          var link = criar("a", estado, s.inicio === s.fim ? String(s.inicio) : s.inicio + "–" + s.fim);
           link.href = BASE + s.url;
           link.title = s.rotulo + ": " + s.tema;
-          link.setAttribute("aria-label", s.rotulo + ": " + s.tema + (feitas[s.id] ? " (concluída)" : ""));
+          link.setAttribute("aria-label", s.rotulo + ": " + s.tema + (estado === "feita" ? " (concluída)" : estado ? " (começada)" : ""));
           item.appendChild(link);
           lista.appendChild(item);
         });
@@ -112,38 +193,91 @@
     }
   }
 
-  function botaoDaSemana(trilhas) {
-    document.querySelectorAll(".concluir").forEach(function (alvo) {
-      var id = alvo.dataset.semana;
-      var botao = criar("button", "md-button");
-      var aviso = criar("span", "concluir-aviso");
-      aviso.setAttribute("role", "status");
-      botao.type = "button";
+  // Em toda página sem barra própria, mostra o resumo no topo.
+  function resumoNoTopo() {
+    if (document.querySelector(".barra-geral")) return;
+    var conteudo = document.querySelector(".md-content__inner");
+    if (conteudo && document.querySelector(".md-content__inner > h1")) {
+      conteudo.prepend(criar("div", "barra-geral resumo-topo"));
+    }
+  }
 
-      function atualizar() {
-        var data = ler()[id];
-        alvo.classList.toggle("feita", Boolean(data));
-        botao.textContent = data ? "Desmarcar" : "Marcar como concluída";
-        aviso.textContent = data
-          ? "Concluída em " + String(data).split("-").reverse().join("/") + "."
-          : "Publicou o projeto e escreveu no diário?";
-      }
+  function paginaDaSemana(trilhas) {
+    var alvo = document.querySelector(".concluir");
+    if (!alvo) return;
+    var id = alvo.dataset.semana;
+    var semana = trilhas.reduce(function (l, t) { return l.concat(t.semanas); }, [])
+      .find(function (s) { return s.id === id; });
+    if (!semana) return;
+    var ids = Object.keys(semana.itens);
+    var botao = criar("button", "md-button");
+    var aviso = criar("span", "concluir-aviso");
+    aviso.setAttribute("role", "status");
+    botao.type = "button";
 
-      botao.addEventListener("click", function () {
-        var dados = ler();
-        if (dados[id]) delete dados[id];
-        else dados[id] = hoje();
-        if (gravar(dados)) {
-          atualizar();
-          desenhar(trilhas);
-        } else {
-          aviso.textContent = "Este navegador não deixou salvar. Confira se a navegação está privada.";
-        }
-      });
+    function atualizar() {
+      var dados = ler(), data = dados[id], c = contar([semana], dados);
+      alvo.classList.toggle("feita", Boolean(data));
+      botao.textContent = data ? "Desmarcar a semana" : "Marcar tudo como concluído";
+      aviso.textContent = data
+        ? "Semana concluída em " + String(data).split("-").reverse().join("/") + "."
+        : c.prontos
+          ? "Nesta semana: " + horas(c.prontos) + " de " + horas(c.total) + "."
+          : "Marque cada item acima conforme terminar.";
+    }
 
-      alvo.append(aviso, botao);
+    function salvar(dados) {
+      var deu = gravar(dados);
+      desenhar(trilhas);
       atualizar();
+      if (!deu) aviso.textContent = "Este navegador não deixou salvar. Confira se a navegação está privada.";
+    }
+
+    botao.addEventListener("click", function () {
+      var dados = ler();
+      if (dados[id]) {
+        delete dados[id];
+        ids.forEach(function (i) { delete dados[i]; });
+      } else {
+        dados[id] = hoje();
+        ids.forEach(function (i) { dados[i] = dados[i] || dados[id]; });
+      }
+      salvar(dados);
     });
+
+    document.querySelectorAll(".feito").forEach(function (caixa) {
+      caixa.addEventListener("change", function () {
+        var dados = ler(), item = caixa.dataset.item;
+        if (caixa.checked) {
+          dados[item] = hoje();
+          if (ids.every(function (i) { return dados[i]; })) dados[id] = hoje();
+        } else {
+          // Semana marcada antes de existirem itens: preserva os outros.
+          if (dados[id]) ids.forEach(function (i) { dados[i] = dados[i] || dados[id]; });
+          delete dados[id];
+          delete dados[item];
+        }
+        salvar(dados);
+      });
+    });
+
+    alvo.append(aviso, botao);
+    atualizar();
+  }
+
+  function ajusteDoRitmo(trilhas) {
+    var campo = document.getElementById("ritmo-horas");
+    if (!campo) return;
+    var opcionais = document.getElementById("ritmo-opcionais");
+    campo.value = ritmo().horas;
+    opcionais.checked = ritmo().opcionais;
+    function mudar() {
+      gravarChave(CHAVE_RITMO, { horas: Number(campo.value), opcionais: opcionais.checked });
+      desenhar(trilhas);
+    }
+    campo.addEventListener("input", mudar);
+    campo.addEventListener("blur", function () { campo.value = ritmo().horas; });
+    opcionais.addEventListener("change", mudar);
   }
 
   function copiaDeSeguranca(trilhas) {
@@ -151,7 +285,12 @@
     if (!texto) return;
     var aviso = document.getElementById("copia-aviso");
     var conhecidas = {};
-    trilhas.forEach(function (t) { t.semanas.forEach(function (s) { conhecidas[s.id] = true; }); });
+    trilhas.forEach(function (t) {
+      t.semanas.forEach(function (s) {
+        conhecidas[s.id] = true;
+        Object.keys(s.itens).forEach(function (i) { conhecidas[i] = true; });
+      });
+    });
 
     document.getElementById("copia-copiar").addEventListener("click", function () {
       texto.select();
@@ -174,7 +313,7 @@
       });
       gravar(limpos);
       desenhar(trilhas);
-      aviso.textContent = "Restaurado: " + Object.keys(limpos).length + " páginas concluídas.";
+      aviso.textContent = "Restaurado: " + plural(Object.keys(limpos).length, "item", "itens") + ".";
     });
   }
 
@@ -184,7 +323,9 @@
       return r.json();
     })
     .then(function (trilhas) {
-      botaoDaSemana(trilhas);
+      resumoNoTopo();
+      paginaDaSemana(trilhas);
+      ajusteDoRitmo(trilhas);
       desenhar(trilhas);
       copiaDeSeguranca(trilhas);
     })

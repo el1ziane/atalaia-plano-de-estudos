@@ -7,7 +7,7 @@
 
 # Plano de estudos Atalaia
 
-**Do zero em programação a uma plataforma open source de qualidade de dados, em 162 semanas.**
+**Do zero em programação a uma plataforma open source de qualidade de dados, em 182 semanas.**
 
 [![Publicar o site](https://github.com/el1ziane/atalaia-plano-de-estudos/actions/workflows/publicar.yml/badge.svg)](https://github.com/el1ziane/atalaia-plano-de-estudos/actions/workflows/publicar.yml)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-12304D)](LICENSE)
@@ -22,9 +22,10 @@ Este é o plano que estou seguindo para aprender a programar e construir o **Ata
 
 ## ✨ Funcionalidades
 
-- 🗓️ 23 trilhas e 162 semanas, com uma página para cada etapa
+- 🗓️ 25 trilhas e 182 semanas, com uma página para cada etapa
 - 💡 Explicação "em palavras simples" em todas as semanas
-- ✅ Botão para marcar a semana como concluída e página de progresso
+- 🎓 Curso opcional com explicações, vídeos, leituras e laboratórios (semanas 1 a 10 no ar)
+- ✅ Caixa para marcar cada tópico e exercício, com horas e meses que faltam no topo
 - 🔎 Busca em português
 - 📚 Glossário e colas rápidas para quem está começando
 - 🌗 Tema claro e escuro
@@ -49,7 +50,7 @@ Abra <http://127.0.0.1:8000>. A página se atualiza sozinha quando você salva u
 
 ## ✏️ Como mudar o plano
 
-1. Edite **só** o arquivo [`plano/plano-de-estudos-atalaia.md`](plano/plano-de-estudos-atalaia.md).
+1. Para mudar o plano, edite [`plano/plano-de-estudos-atalaia.md`](plano/plano-de-estudos-atalaia.md). Para mudar uma aula, edite o arquivo dela em [`aulas/`](aulas/).
 2. Confira com `uv run mkdocs build --strict`, que avisa se algum link quebrou.
 3. Faça o commit e o push. O site é publicado sozinho em alguns minutos.
 
@@ -57,7 +58,8 @@ Abra <http://127.0.0.1:8000>. A página se atualiza sozinha quando você salva u
 
 ```text
 ├── plano/        # o plano completo, em um arquivo só (edite aqui)
-├── ganchos/      # script que transforma o plano em páginas
+├── aulas/        # aulas opcionais, uma por semana
+├── ganchos/      # script que transforma o plano e as aulas em páginas
 ├── docs/         # capa, página de progresso, imagens e estilos
 ├── tema/         # página de erro 404
 ├── mkdocs.yml    # configuração do site

@@ -4,7 +4,7 @@
 
 Plataforma **open source, local-first e muito rápida** de qualidade de dados, com testes plug and play e reutilizáveis, ML gratuito para sugerir testes e detectar anomalias, e editor visual de workflows (estilo Alteryx/KNIME), em **aplicativo desktop** e em **modo servidor self-hosted** (Docker, Kubernetes e Airflow), com catálogo, linhagem, governança, conectores e integração com dbt.
 
-Este plano parte do **zero em programação** e termina no projeto completo. Duração: **162 semanas de conteúdo, com ~10 h por semana, mais ~20% de semanas de folga (cerca de 195 semanas de calendário, ~3,75 anos)**, em três fases: **Fase 1 (semanas 1–90)**, motor e aplicativo desktop; **Fase 2 (91–144)**, plataforma servidor com Docker, Kubernetes, Airflow, dbt, catálogo, governança e conectores; **Fase 3 (145–162)**, trilhas avançadas opcionais. Se tiver menos tempo, mantenha a ordem e estique o calendário.
+Este plano parte do **zero em programação** e termina no projeto completo. Duração: **182 semanas de conteúdo, com ~10 h por semana, mais ~20% de semanas de folga (cerca de 218 semanas de calendário, ~4,2 anos)**, em quatro fases: **Fase 1 (semanas 1–90)**, motor e aplicativo desktop; **Fase 2 (91–144)**, plataforma servidor com Docker, Kubernetes, Airflow, dbt, catálogo, governança e conectores; **Fase 3 (145–162)**, trilhas avançadas opcionais; **Fase 4 (163–182)**, IA aplicada aos dados e engenharia de dados sênior. A Fase 4 pode vir logo depois da semana 144, antes da Fase 3. Se tiver menos tempo, mantenha a ordem e estique o calendário.
 
 **Objetivo de carreira:** este plano foi pensado como portfólio de longo prazo. Cada semana termina em um **mini-projeto público no GitHub**, cada trilha em um **post no blog** (seção 3.2), e a plataforma em si é o projeto principal. O ritmo é lento de propósito: o que conta é a evolução visível e o que você consegue explicar e reproduzir.
 
@@ -12,13 +12,14 @@ Este plano parte do **zero em programação** e termina no projeto completo. Dur
 
 ## Como ler este plano
 
-- O plano tem **23 trilhas** (T0 a T22), cada uma com semanas numeradas, mais cinco **trilhas paralelas** de +2 h por semana: **G** (qualidade e governança de dados), **D** (Docker), **C** (computação e algoritmos), **F** (linguagem de fórmulas) e **P** (produto e UX), na seção 3.1.
+- O plano tem **25 trilhas** (T0 a T24), cada uma com semanas numeradas, mais cinco **trilhas paralelas** de +2 h por semana: **G** (qualidade e governança de dados), **D** (Docker), **C** (computação e algoritmos), **F** (linguagem de fórmulas) e **P** (produto e UX), na seção 3.1.
 - **Toda semana tem um mini-projeto em repositório próprio.** A partir da T5, o mini-projeto é pequeno (até ~3 h) e o resto do tempo vai para o repositório principal (`atalaia`).
 - **Blog e carreira:** a seção 3.2 explica como transformar cada trilha em um post e cada marco em oportunidade.
 - Toda semana abre com **Em palavras simples** (a ideia principal, sem termos difíceis) e segue com três blocos: **Tópicos de estudo**, **Exercícios** (pelo menos três) e **Projeto no Git**. No fim de cada trilha há um **Checkpoint** e as **Perguntas para se testar**: se você consegue responder em voz alta, sem consultar, pode seguir.
 - Tempo por semana (~10 h): 2 h de estudo, 5 h de exercícios, 2 h de projeto Git (README, testes, publicação) e 1 h de revisão.
 - Cada trilha traz uma tabela-resumo e **recursos sugeridos**, marcados com 🎓 quando oferecem **certificado**.
 - Seções de apoio: **2** traz o modo servidor, o OpenMetadata × dbt e a comparação com Java; o **Apêndice A** detalha a semana 31, o **Apêndice B** lista os conectores, o **Apêndice C** é o glossário e o **Apêndice D** reúne as colas rápidas.
+- **Curso opcional:** as semanas 1 a 10 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
 - **Começando do zero?** Prepare o computador com a seção 1.2 antes da semana 1.
 - Em **Projeto no Git** cada semana indica repositório, commits esperados, conteúdo mínimo e versão. Nomes, estruturas, modelo de README, comandos e boas práticas estão na **seção 1.1**.
 
@@ -395,11 +396,11 @@ A resposta deve trazer o seu nome de usuário. **Nunca compartilhe o arquivo sem
 ```bash
 mkdir ola-atalaia
 cd ola-atalaia
-uv init
+uv init --no-package
 uv run main.py
 ```
 
-O `uv init` cria um projeto com um programa de exemplo, e o `uv run` executa. Abra a pasta no VS Code com `code .`, troque a mensagem, salve e rode de novo. Você acabou de programar.
+O `uv init` cria um projeto com um programa de exemplo (`--no-package` pede a versão simples, com o arquivo `main.py`), e o `uv run` executa. Abra a pasta no VS Code com `code .`, troque a mensagem, salve e rode de novo. Você acabou de programar.
 
 ### Extensões úteis do VS Code
 
@@ -442,7 +443,8 @@ Critérios: velocidade real, boa experiência para quem contribui, instaladores 
 | Troca de dados com a UI | HTTP/WebSocket para controle + **Arrow IPC** para dados | Sem converter para JSON; só trafega a janela visível | JSON com milhões de linhas |
 | Testes de qualidade | Especificação **YAML** validada por Pydantic, compilada para SQL | Declarativo, versionável no Git, executa onde os dados estão | Executar linha a linha em Python |
 | ML | **scikit-learn**, **PyOD**, **statsmodels**, **ruptures** | Isolation Forest, LOF, séries temporais, pontos de mudança; tudo gratuito e local | Serviços pagos na nuvem |
-| LLM opcional | **Ollama / llama.cpp** | Explicar falhas e sugerir regras 100% local | APIs pagas |
+| LLM opcional | **Ollama / llama.cpp** | Explicar falhas, sugerir regras e responder perguntas 100% local | APIs pagas |
+| Protótipos de telas de dados | **Streamlit** | Uma tela em poucas linhas de Python para testar ideias (semanas 30, 39, 45 e trilha T23) | Usar na interface final: ele roda o script de novo a cada interação, o que não combina com um editor visual e tabelas enormes |
 | Metadados do app | **SQLite** (modo WAL) | Zero configuração | Servidor de banco no desktop |
 | Histórico de métricas | **DuckDB + Parquet** | Consultas analíticas rápidas sobre séries | SQLite para séries longas |
 | Arquivos de workflow | **`.qflow` (JSON/YAML)** | Legível, diff no Git | Formato binário |
@@ -454,7 +456,7 @@ Critérios: velocidade real, boa experiência para quem contribui, instaladores 
 | Autenticação | **OIDC/OAuth 2.0** (Keycloak ou qualquer provedor) + RBAC | Padrão de mercado; integra com o SSO da empresa | Sistema de login próprio |
 | Fila e agendamento | Agendador interno + fila (avaliar Dramatiq, arq, Celery ou fila em PostgreSQL) e **Airflow** como orquestrador externo | Quem já usa Airflow não precisa trocar | Obrigar o uso do Airflow |
 | Busca | **PostgreSQL full-text** (início) e **OpenSearch** opcional | Sem dependência extra no começo | Elasticsearch obrigatório |
-| Objetos e artefatos | **Armazenamento compatível com S3** (MinIO em desenvolvimento) | Cache, artefatos do dbt e relatórios | Somente disco local |
+| Objetos e artefatos | **Armazenamento compatível com S3** (SeaweedFS em desenvolvimento) | Cache, artefatos do dbt e relatórios. O SeaweedFS tem licença Apache 2.0 | Somente disco local; MinIO (o repositório aberto foi arquivado em 2026) |
 | Contêineres | **Docker + Docker Compose** | Instalação com um comando | Instalação manual |
 | Kubernetes | **Helm chart** próprio | Produção e escala | YAML solto |
 | Integração com Airflow | **Provider** `airflow-provider-atalaia` + imagem para `KubernetesPodOperator` | Encaixa em DAGs existentes | Scripts soltos |
@@ -580,7 +582,7 @@ A plataforma passa a ter **dois modos de uso com o mesmo motor e a mesma API**:
 Navegador ──HTTPS──► Proxy/Ingress ──► UI (React, arquivos estáticos)
                           └──────────► API (FastAPI) ──► PostgreSQL (metadados, histórico, catálogo)
                                           │ ├──► Busca (PostgreSQL full-text; OpenSearch opcional)
-                                          │ ├──► Armazenamento de objetos (S3/MinIO: cache, artefatos, relatórios)
+                                          │ ├──► Armazenamento de objetos (S3/SeaweedFS: cache, artefatos, relatórios)
                                           │ └──► Agendador + fila ──► Workers (motor DuckDB/Polars)
 Airflow (o seu) ── provider/operators ──► API do Atalaia
 dbt (o seu) ── artefatos (S3/GCS/HTTP) ──► Ingestão de dbt
@@ -692,8 +694,32 @@ Ferramentas visuais costumam materializar o resultado de cada ferramenta (cada p
 | T20 | Operação em produção | 139–144 | **v1.0.0** |
 | T21 | Trilha avançada (opcional) | 145–154 | **v1.1.0** |
 | T22 | Ferramentas avançadas: espacial, relatórios, ML visual e macros (opcional) | 155–162 | **v1.2.0** |
+| T23 | IA aplicada aos dados: perguntas em português, RAG, sugestão de testes e MLOps | 163–170 | **v1.3.0** |
+| T24 | Engenharia de dados sênior: Spark, Kafka, Iceberg, nuvem e desenho de sistemas | 171–182 | `plataforma-de-dados-completa` |
 
-**Fases:** Fase 1 (T0–T12) entrega o motor e o aplicativo desktop; Fase 2 (T13–T20) transforma tudo em plataforma servidor; Fase 3 (T21 e T22) é opcional.
+**Fases:** Fase 1 (T0–T12) entrega o motor e o aplicativo desktop; Fase 2 (T13–T20) transforma tudo em plataforma servidor; Fase 3 (T21 e T22) é opcional; Fase 4 (T23 e T24) completa a formação sênior e pode ser feita antes da Fase 3.
+
+#### Mapa até o nível sênior
+
+Onde cada competência aparece no plano. A coluna da direita é a prova que você poderá mostrar.
+
+| Competência | Semanas | O que você terá para mostrar |
+|---|---|---|
+| Programação, testes e CI | 3–18 | Pacote Python testado e publicado |
+| SQL e desempenho | 19–24, 29 | Livro de receitas SQL com planos de execução explicados |
+| Modelagem de dados | 23, 171 | Modelo dimensional com histórico |
+| Processamento em uma máquina e distribuído | 25–30, 172–173 | Benchmarks de DuckDB, Polars e Spark |
+| Orquestração e transformação | 101–106, 113–118 | Provider do Airflow e projeto dbt |
+| Tempo real e CDC | 175–177 | Fluxo que sobrevive a quedas sem duplicar |
+| Lakehouse | 131–132, 174 | Tabelas Iceberg com manutenção |
+| Qualidade, catálogo e governança | 31–38, 119–126 | O próprio Atalaia |
+| Estatística, ML e IA | 39–46, 163–170 | Anomalias, sugestões e perguntas com avaliação |
+| Contêineres, nuvem e infraestrutura | 91–94, 107–112, 178–179 | Ambientes criados por código |
+| Segurança e privacidade | 34, 97–100, 141–142, 167 | Controle de acesso, auditoria e testes de ataque |
+| Operação e custo | 139–144, 181 | SLOs, roteiros e análise de incidente |
+| Desenho e liderança técnica | 31, 180, 182 | ADRs, propostas revisadas e apresentação |
+
+O estudo não substitui a experiência: títulos de senioridade dependem também de tempo com sistemas reais e equipe. O que este mapa garante é que você terá praticado cada assunto e saberá explicar suas escolhas.
 
 ### 3.1 Trilhas paralelas: qualidade e governança (G), Docker (D), computação (C), fórmulas (F) e produto (P)
 
@@ -758,7 +784,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 | Tipo de post | Quando | Tamanho | Para quê |
 |---|---|---|---|
 | Nota curta | Opcional, semanal | 5 a 10 linhas, tirada do `estudo-diario` | Manter o hábito de escrever |
-| Post de trilha | No fim de cada trilha (23 posts; o título sugerido está no fim de cada trilha) | 800 a 1.500 palavras | Mostrar resultado e domínio |
+| Post de trilha | No fim de cada trilha (25 posts; o título sugerido está no fim de cada trilha) | 800 a 1.500 palavras | Mostrar resultado e domínio |
 | Post técnico profundo | Um por fase ou por release, a cada 6 meses, aproximadamente | 1.500 palavras ou mais | Artigo de referência (ex.: o benchmark, o compilador de workflows) |
 
 **Estrutura de um post de trilha:** 1) o problema e o contexto; 2) o que você construiu (link do repositório e um GIF); 3) as decisões e as alternativas descartadas (ligue ao ADR); 4) números (benchmarks, antes e depois, **com a máquina e a metodologia**); 5) o que deu errado e o que aprendeu; 6) próximos passos; 7) créditos e recursos usados.
@@ -781,6 +807,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 | Semanas 62 a 74 | Interface, editor de workflows e compilador para SQL | Perfil que une dados e engenharia de software |
 | Semanas 84 a 90 | Aplicativo desktop lançado, com instaladores e documentação | Caso completo de produto, do código à divulgação |
 | Semana 118 em diante | Docker, Kubernetes, Airflow e dbt integrados | Perfil de engenharia de dados e plataforma |
+| Semanas 170 a 182 | Perguntas sobre dados com avaliação, Spark, Kafka, nuvem e uma plataforma completa | Preparar entrevistas de nível sênior com o projeto final e as análises de incidente |
 
 **Como apresentar no currículo:** uma linha por marco, com resultado verificável, por exemplo: "Criei o projeto X, plataforma open source de qualidade de dados (Python, DuckDB, React); 11 testes sobre 50 milhões de linhas em segundos em um notebook de 2 núcleos (benchmark público e reproduzível)". Só use números que você mediu e consegue reproduzir.
 
@@ -822,11 +849,13 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Instalar Git e Python (via `uv`)
 - Conta no GitHub e chave SSH
 - Caminhos: pasta atual (`.`), pasta de cima (`..`), caminho relativo e caminho absoluto
+- Juntar comandos: guardar a saída em arquivo (`>`), acrescentar (`>>`), encadear (`|`) e procurar texto (`grep`)
 
 **Exercícios**
 1. 20 comandos de terminal; primeiro commit e push
 2. Criar uma pasta de estudos com subpastas usando só o terminal
 3. Copiar, mover e apagar arquivos de teste apenas com comandos
+4. Contar quantas linhas de um arquivo têm uma palavra usando `grep` e `wc -l` em um só comando
 
 **Projeto no Git**
 - **Repositório:** `estudo-diario` e `terminal-cheatsheet` (novo: crie público, com README, licença e `.gitignore`)
@@ -852,6 +881,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Markdown
 - Resolução de conflitos
 - Desfazer com segurança: `git restore`, `git revert` e por que evitar `git reset --hard`
+- Guardar trabalho pela metade com `git stash`, marcar versões com `git tag` e entender o que é `rebase`
 
 **Exercícios**
 1. Criar 3 branches e um conflito proposital para resolver
@@ -915,12 +945,14 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Operadores
 - `f-strings` para montar textos com valores
 - Por que `0.1 + 0.2` não dá exatamente `0.3` (e quando usar `Decimal`)
+- Lógica de programação: entrada, processamento e saída; escrever o passo a passo em português antes do código
 
 **Exercícios**
 1. Conversor de unidades
 2. Calculadora de operações básicas com entrada do usuário
 3. Programa que calcula a média de 3 notas e imprime formatado
 4. Misturar `int` e `str` de propósito e anotar os erros no `estudo-diario`
+5. Escrever em português o passo a passo da calculadora e só depois programar
 
 **Projeto no Git**
 - **Repositório:** `py-01-calculadora` (novo: crie público, com README, licença e `.gitignore`)
@@ -948,6 +980,8 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - `for`
 - `range`
 - `break` e `continue`
+- Operadores lógicos: `and`, `or` e `not`
+- Sortear números com o módulo `random`
 
 **Exercícios**
 1. Jogo de adivinhar número com tentativas
@@ -982,6 +1016,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Escopo
 - Docstrings
 - Métodos de texto (`strip`, `split`, `replace`, `lower`) e fatiamento
+- Conferir uma função com `assert`: o primeiro teste automático
 
 **Exercícios**
 1. Biblioteca de utilidades de texto (limpar espaços, validar CPF, formatar telefone)
@@ -1017,6 +1052,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Conjuntos
 - Compreensões
 - Quando a cópia não é cópia: duas variáveis apontando para a mesma lista
+- Ordenar com `sorted` e contar com `collections.Counter`
 
 **Exercícios**
 1. Agenda de contatos em memória
@@ -1051,6 +1087,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Codificação de texto: UTF-8 e Latin-1 (por que aparecem caracteres como `Ã§`)
 - CSV à brasileira: separador `;` e vírgula decimal
 - Datas com `datetime` e o formato ISO (`2026-12-22`)
+- Receber o nome do arquivo pelo terminal com `sys.argv`
 
 **Exercícios**
 1. Ler um CSV e imprimir linhas, colunas e nulos por coluna
@@ -1083,6 +1120,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Depuração
 - `logging`
 - Expressões regulares básicas com `re` (encontrar data, nível e mensagem em uma linha)
+- Ler um *traceback*: onde o erro aconteceu e qual foi o caminho até lá
 
 **Exercícios**
 1. Analisador de arquivos de log
@@ -1149,6 +1187,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Revisão geral da trilha: funções, listas, dicionários, arquivos, exceções e módulos
 - Como estruturar um projeto pequeno (pastas, README, exemplos)
 - Mensagens de erro úteis para quem usa a ferramenta
+- Interface de linha de comando com `argparse`
 
 **Exercícios**
 1. Construir o `csv-doctor`: CLI que aponta problemas em um CSV (nulos, duplicados, tipos misturados, linhas malformadas)
@@ -1213,6 +1252,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - TDD
 - `parametrize`: o mesmo teste com várias entradas
 - Dados sintéticos com a biblioteca Faker e uma semente fixa (`seed`)
+- Substituir partes externas nos testes (*mocks*) e medir a cobertura sem transformá-la em meta
 
 **Exercícios**
 1. Reescrever o `csv-doctor` com testes primeiro
@@ -1240,6 +1280,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Objetos
 - Herança vs composição
 - **Leitura paralela C1 (+2 h): Complexidade e estruturas de dados.** Entender: Big-O, listas, dicionários, conjuntos e como o hashing funciona; medir com `timeit` por que uma busca em lista é lenta e em dicionário é rápida. Entregável: pasta `c1-...` no repositório `algo-lab` (seção 3.1).
+- Refatorar em passos pequenos: nomes claros, funções curtas e uma responsabilidade por vez
 
 **Exercícios**
 1. Modelar `Check`, `Result`, `Severity`
@@ -1362,6 +1403,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Logging estruturado
 - **Leitura paralela C3 (+2 h): Árvores e grafos.** Entender: árvores, grafos, BFS e DFS, ordenação topológica (base do executor de workflows). Entregável: pasta `c3-...` no repositório `algo-lab` (seção 3.1).
 - Códigos de saída (0 é sucesso, outro número é falha): é assim que a CI sabe se deu certo
+- Recursão: uma função que chama a si mesma, usada em árvores e pastas
 
 **Exercícios**
 1. CLI com subcomandos, cores e barras de progresso
@@ -1394,6 +1436,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - `ruff`
 - `pre-commit`
 - GitHub Actions
+- Revisão de código: ler um diff, comentar com clareza e responder a comentários
 
 **Exercícios**
 1. CI com lint, tipos e testes; publicar no TestPyPI
@@ -1520,6 +1563,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - `CASE`
 - Datas e textos
 - **Prática paralela D1 (+2 h):** instalar o Docker; imagens e contêineres (`run`, `ps`, `logs`, `exec`), portas e volumes; subir um PostgreSQL e consultá-lo com DuckDB (seção 3.1).
+- Datas com fuso horário: guardar em UTC e mostrar no horário de Brasília
 
 **Exercícios**
 1. 30 consultas de agregação
@@ -1571,11 +1615,13 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Subconsultas
 - Funções de janela
 - **Prática paralela D2 (+2 h):** `Dockerfile` do `csv-doctor`, `.dockerignore` e `compose.yaml` com PostgreSQL e pgAdmin (entrega: pasta `docker/` no `sql-lab`) (seção 3.1).
+- Comparar conjuntos: `UNION ALL`, `INTERSECT` e `EXCEPT`
 
 **Exercícios**
 1. Ranking, acumulados, comparação com dia anterior
 2. Remover duplicados mantendo só o registro mais recente com `ROW_NUMBER`
 3. Reescrever uma subconsulta difícil de ler como 3 CTEs com nomes claros
+4. Usar `EXCEPT` nos dois sentidos para achar as diferenças entre duas versões de uma tabela
 
 **Projeto no Git**
 - **Repositório:** `sql-lab` (já existe: trabalhe em uma branch `feat/semana-22` e abra um pull request, como na seção 1.1)
@@ -1599,11 +1645,13 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Tipos de dados
 - **Leitura paralela G3 (+2 h): Arquitetura de dados.** Entender: warehouse, lake, lakehouse, ELT, camadas bronze/silver/gold e onde os testes entram. Entregável: nota `G3` em `dados-governanca-notas` (seção 3.1).
 - Tabela fato, tabela dimensão e histórico de mudanças (SCD tipo 2)
+- Criar e alterar dados: `CREATE TABLE`, `INSERT`, `UPDATE`, `DELETE` e restrições (`NOT NULL`, `UNIQUE`, `CHECK`)
 
 **Exercícios**
 1. Modelar um banco de pedidos no SQLite e no Postgres (Docker)
 2. Desenhar o diagrama do banco de pedidos em Mermaid e publicá-lo no README
 3. Guardar o histórico de endereço de um cliente (SCD tipo 2) e consultar qual era o endereço em uma data passada
+4. Criar as tabelas com restrições e tentar inserir 5 linhas inválidas, anotando qual regra barrou cada uma
 
 **Projeto no Git**
 - **Repositório:** `modelagem-pedidos` (novo: crie público, com README, licença e `.gitignore`)
@@ -1630,11 +1678,13 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - `EXPLAIN`
 - Índices e planos de consulta
 - Carga incremental e idempotência: rodar duas vezes sem duplicar dados
+- Transações: tudo ou nada (`BEGIN`, `COMMIT`, `ROLLBACK`), ACID e noções de isolamento
 
 **Exercícios**
 1. Escrever 30 consultas de verificação de qualidade (nulos, duplicados, órfãos, formatos, outliers)
 2. Comparar o `EXPLAIN` de uma consulta no Postgres antes e depois de criar um índice
 3. Escrever uma carga que pode rodar duas vezes sem duplicar linhas e provar isso com uma consulta
+4. Interromper uma transferência entre duas contas no meio e provar que o `ROLLBACK` protegeu os dados
 
 **Projeto no Git**
 - **Repositório:** `sql-data-quality-cookbook` (novo: crie público, com README, licença e `.gitignore`)
@@ -1774,11 +1824,13 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 
 **Tópicos de estudo**
 - Arrow (tabelas, zero-copy, IPC)
+- NumPy e pandas: o essencial para conversar com o ecossistema, e por que o motor do Atalaia usa DuckDB e Polars
 
 **Exercícios**
 1. Mover dados entre DuckDB, Polars e Arrow sem copiar
 2. Gravar uma tabela em Arrow IPC, abri-la com `memory_map` e medir a memória usada
 3. Montar uma tabela mostrando em quais conversões houve cópia e como você descobriu
+4. Converter a mesma tabela entre pandas, Polars, Arrow e DuckDB e medir tempo e memória
 
 **Projeto no Git**
 - **Repositório:** `arrow-interop` (novo: crie público, com README, licença e `.gitignore`)
@@ -1837,12 +1889,14 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - Revisão de DuckDB, Arrow e Parquet
 - Quantis aproximados e `approx_count_distinct`
 - Como medir e registrar benchmarks
+- Streamlit: transformar um script Python em uma tela simples, e como funciona a reexecução do script a cada clique
 
 **Exercícios**
 1. Construir o `mini-profiler`: perfil completo de qualquer Parquet/CSV em uma única consulta (nulos, únicos, mínimo/máximo, quantis aproximados)
 2. Meta: 10 milhões de linhas em segundos
 3. Registrar os benchmarks no README
 4. Comparar `COUNT DISTINCT` exato e `approx_count_distinct` em 10 milhões de linhas (tempo e memória) e registrar a conclusão no README
+5. Criar uma tela em Streamlit que recebe um CSV ou Parquet e mostra o resultado do `mini-profiler`
 
 **Projeto no Git**
 - **Repositório:** `mini-profiler` (novo: crie público, com README, licença e `.gitignore`)
@@ -2188,11 +2242,15 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 - Desvio-padrão
 - Quantis
 - Distribuições
+- Notebooks Jupyter: quando ajudam e por que rodar tudo do zero antes de publicar
+- Gráficos para entender dados: histograma, caixa e dispersão
+- Probabilidade, amostra e população; correlação não é causa
 
 **Exercícios**
 1. Explorar 3 datasets com SQL e gráficos
 2. Criar uma coluna em que média e mediana sejam bem diferentes e explicar o motivo
 3. Calcular média, mediana e desvio-padrão em SQL e em Polars e conferir se batem
+4. Montar um painel em Streamlit para comparar histograma, média e mediana de qualquer coluna numérica
 
 **Projeto no Git**
 - **Repositório:** `estatistica-para-dados` (novo: crie público, com README, licença e `.gitignore`)
@@ -2247,6 +2305,8 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 - Treino/teste
 - Métricas
 - Risco de vazamento
+- Preparar dados para um modelo: valores faltantes, categorias, escala e `Pipeline`
+- Validação cruzada e ajuste de parâmetros
 
 **Exercícios**
 1. Um modelo supervisionado simples e avaliação
@@ -2275,6 +2335,7 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 - Isolation Forest
 - LOF
 - PyOD
+- Reduzir dimensões para enxergar anomalias (PCA, noções)
 
 **Exercícios**
 1. Detectar anomalias em dados tabulares sintéticos com defeitos injetados
@@ -2330,6 +2391,7 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 **Tópicos de estudo**
 - Pontos de mudança (`ruptures`)
 - Drift (PSI, teste KS)
+- Teste de hipótese, p-valor e tamanho do efeito: diferença detectável não é o mesmo que diferença importante
 
 **Exercícios**
 1. Detectar mudança de distribuição entre duas cargas
@@ -2358,11 +2420,13 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 **Tópicos de estudo**
 - Avaliação sem rótulos
 - Quando o palpite engana: regra que vale na amostra, mas não na tabela inteira
+- Do palpite ao produto: evidência, confiança, aceite da pessoa e registro das recusas
 
 **Exercícios**
 1. Sugestor de testes a partir do perfil (com nível de confiança) e avaliação com defeitos injetados
 2. Mostrar, junto de cada sugestão, a evidência em uma frase (ex.: "0 nulos em 2 milhões de linhas")
 3. Rodar o sugestor em 3 tabelas sintéticas e contar quantas sugestões você aceitaria
+4. Criar uma tela em Streamlit para aceitar, editar ou recusar cada sugestão, guardando a escolha
 
 **Projeto no Git**
 - **Mini-projeto da semana (repositório próprio, até ~3 h):** `atalaia-suggest-rules` (novo: crie público, com README, licença e `.gitignore`; tag `v0.1.0` ao concluir)
@@ -2390,6 +2454,7 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 - Métricas de monitoramento (volume, nulos, distribuição)
 - Séries de métricas em DuckDB/Parquet
 - Alertas: limites fixos vs. adaptativos
+- Guardar um modelo com sua versão, seus dados de treino e suas métricas (a base do MLOps da semana 169)
 
 **Exercícios**
 1. Comandos `profile`, `suggest` e `monitor`, histórico de métricas em DuckDB e alertas
@@ -2452,6 +2517,7 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 - HTML semântico
 - Formulários
 - Acessibilidade
+- Como a web funciona: DNS, HTTP, HTTPS e o que acontece entre digitar um endereço e ver a página
 
 **Exercícios**
 1. Página estática de documentação
@@ -3953,6 +4019,8 @@ Você já viu o básico de Docker nas semanas 20 e 22. Aqui você aprofunda e en
 - `.dockerignore`, redes, volumes e healthchecks
 - Docker Compose (serviços, dependências, perfis, `.env`)
 - Registries: GitHub Container Registry e Docker Hub
+- Linux para contêineres: usuários, permissões (`chmod`), processos, sinais e variáveis de ambiente
+- Script de shell que para no primeiro erro (`set -euo pipefail`)
 
 **Exercícios**
 1. Dockerfile multi-stage do motor (uv + Python 3.12), medindo o tamanho final da imagem
@@ -3990,7 +4058,7 @@ Você já viu o básico de Docker nas semanas 20 e 22. Aqui você aprofunda e en
 **Exercícios**
 1. Imagem do motor, usada pela API e pelos workers com comandos diferentes
 2. Imagem da UI servida por Nginx ou Caddy
-3. `deploy/docker/compose.yaml` com UI, API, worker, PostgreSQL e MinIO opcional
+3. `deploy/docker/compose.yaml` com UI, API, worker, PostgreSQL e SeaweedFS opcional
 4. Tutorial "do zero ao primeiro teste em 5 minutos", testado em máquina limpa
 
 **Projeto no Git**
@@ -4740,7 +4808,7 @@ A meta de cobrir a lista do OpenMetadata (Apêndice B) é de longo prazo. Esta t
 **Recursos sugeridos** (legenda no início desta seção):
 - 📘 Documentação do SQLAlchemy (dialetos), do ADBC e do DuckDB (scanners e extensões)
 - 📘 Documentação de conectores do OpenMetadata (como referência do que extrair)
-- 📘 Documentação de emuladores (LocalStack, MinIO, Azurite) e do Testcontainers
+- 📘 Documentação de emuladores (Floci, moto, SeaweedFS, Azurite; o LocalStack aberto foi arquivado em 2026) e do Testcontainers
 - Sem certificação específica: o portfólio de conectores é a prova
 
 | Semanas | Tema | Projeto no Git |
@@ -4834,12 +4902,12 @@ A meta de cobrir a lista do OpenMetadata (Apêndice B) é de longo prazo. Esta t
 **Exercícios**
 1. Conectores Snowflake, BigQuery, Redshift, Databricks, Unity Catalog, Trino, Presto, Athena, Glue, ClickHouse e DuckDB
 2. Data lakes S3, GCS e ADLS
-3. Testes com emuladores (LocalStack, MinIO, Azurite, fake-gcs-server) e contas gratuitas para validação manual
+3. Testes com emuladores (Floci ou moto, SeaweedFS, Azurite, fake-gcs-server) e contas gratuitas para validação manual
 4. Guia de custos e permissões por provedor
 
 **Projeto no Git**
 - **Mini-projeto da semana (repositório próprio, até ~3 h):** `atalaia-connectors-emuladores` (novo: crie público, com README, licença e `.gitignore`; tag `v0.1.0` ao concluir)
-  - **Descrição (About):** Conectores de armazenamento de objetos (S3, GCS e Azure) testados com MinIO e emuladores
+  - **Descrição (About):** Conectores de armazenamento de objetos (S3, GCS e Azure) testados com SeaweedFS e emuladores
   - **Tópicos (topics):** `connectors`, `s3`, `minio`
   - **Entregas:** 3 conectores de leitura; emuladores no Compose; testes sem conta paga
   - **Pronto quando:** Os testes rodam na CI sem credenciais reais.
@@ -4992,6 +5060,7 @@ A meta de cobrir a lista do OpenMetadata (Apêndice B) é de longo prazo. Esta t
 - Prometheus e Grafana
 - Logs estruturados em JSON e métricas de negócio (execuções, falhas, duração)
 - Testes de carga (k6 ou Locust) e dimensionamento
+- Escrever o que é "funcionar bem" antes do painel: SLI, SLO e alerta que pede ação
 
 **Exercícios**
 1. Dashboards Grafana prontos para operar a plataforma
@@ -5423,6 +5492,734 @@ Opcional, depois do **v1.1.0**. Aproxima a plataforma das ferramentas mais conhe
 
 ---
 
+### T23: IA aplicada aos dados (semanas 163–170)
+
+Aqui o Atalaia aprende a **responder perguntas sobre os dados**, a sugerir testes com ajuda de um modelo de linguagem e a cuidar de modelos em produção. A base vem da T6 (estatística e ML). Se quiser chegar logo ao nível sênior, faça esta trilha e a T24 logo depois da **v1.0.0** (semana 144) e deixe a T21 e a T22, que são opcionais, para o fim.
+
+**Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) (DataTalks.Club, gratuito, em inglês): RAG, busca vetorial e avaliação; o certificado só sai para quem entrega o projeto na turma ao vivo
+- 🎓 [MLOps Zoomcamp](https://datatalks.club/blog/mlops-zoomcamp.html) (DataTalks.Club, gratuito, em inglês) ❓
+- 🎓 [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) (Hugging Face, gratuito, em inglês), com certificado ❓
+- 📘 Documentação do [MLflow](https://mlflow.org/docs/latest/ml/model-registry/), do [Ollama](https://docs.ollama.com/capabilities/structured-outputs), da [busca vetorial do DuckDB](https://duckdb.org/docs/2.0/core_extensions/vss) e do [Streamlit](https://docs.streamlit.io/get-started/fundamentals/main-concepts.md)
+- 📘 [OWASP Top 10 para aplicações com LLM, edição de 2026](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters) (resumo)
+
+| Semana | Tema | Projeto no Git |
+|---|---|---|
+| 163 | Como um LLM funciona e como conversar com ele por código | `llm-saida-estruturada` |
+| 164 | Embeddings e busca por significado | `busca-semantica-catalogo` |
+| 165 | RAG: respostas com fonte | `rag-dicionario-de-dados` |
+| 166 | Perguntas em português que viram SQL | `pergunte-aos-dados` |
+| 167 | Avaliação e segurança das respostas | `pergunte-aos-dados` v0.2 |
+| 168 | Sugestão de testes com perfil e LLM | `sugestor-hibrido` |
+| 169 | MLOps: do notebook à produção | `mlops-anomalias` |
+| 170 (checkpoint) | Pergunte ao Atalaia | `atalaia` (módulo `ask`) |
+
+#### Semana 163: Como um LLM funciona e como conversar com ele por código
+
+**Em palavras simples:** Um modelo de linguagem completa textos: ele escolhe, pedaço por pedaço, a continuação mais provável. Ele não consulta a verdade, e por isso o seu programa precisa conferir o que ele responde.
+
+**Tópicos de estudo**
+- Tokens, janela de contexto e temperatura
+- Por que um LLM inventa respostas (alucinação)
+- Rodar um modelo aberto com Ollama e chamá-lo por HTTP
+- Instrução de sistema, exemplos no prompt e versionamento de prompts
+- Saída estruturada: exigir JSON que siga um esquema e validar com Pydantic
+
+**Exercícios**
+1. Enviar a mesma pergunta 10 vezes com temperatura 0 e com temperatura 1 e comparar as respostas
+2. Transformar a mensagem de erro de um teste em um JSON com `causa`, `gravidade` e `proximo_passo`, validado com Pydantic
+3. Provocar uma resposta fora do esquema e fazer o programa tentar de novo no máximo 2 vezes
+4. Medir tempo de resposta e memória de dois modelos de tamanhos diferentes na sua máquina
+
+**Projeto no Git**
+- **Repositório:** `llm-saida-estruturada` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Explica falhas de testes com LLM local e saída JSON validada
+- **Tópicos (topics):** `llm`, `ollama`, `pydantic`
+- **Arquivos principais:**
+  - `src/cliente.py`: chamada ao Ollama com tempo limite e novas tentativas
+  - `src/esquema.py`: modelo Pydantic da resposta
+  - `prompts/explicar_falha_v1.md`: prompt versionado
+  - `tests/`: testes com respostas gravadas, sem precisar do modelo
+- **O README deve destacar:**
+  - Tabela com modelo, tempo, memória e taxa de respostas válidas
+  - O que acontece quando a resposta vem errada
+- **Commits sugeridos:** `feat: chama o modelo local`, `feat: valida resposta com pydantic`, `test: usa respostas gravadas`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** 50 falhas sintéticas geram JSON válido ou um erro tratado, e os números estão no README.
+
+#### Semana 164: Embeddings e busca por significado
+
+**Em palavras simples:** Embedding é um endereço numérico para o significado de um texto. Textos parecidos moram perto, então dá para achar "faturamento" mesmo quando a pessoa digita "receita".
+
+**Tópicos de estudo**
+- O que é um vetor e o que é similaridade de cosseno
+- Gerar embeddings com um modelo local
+- Busca exata e busca aproximada com índice HNSW
+- Extensão `vss` do DuckDB: índice em memória e o aviso de que gravá-lo em disco ainda é experimental
+- Busca híbrida: palavra-chave somada ao significado
+
+**Exercícios**
+1. Calcular a similaridade de cosseno à mão, com NumPy, para 3 pares de frases
+2. Criar um catálogo sintético com 200 colunas e descrições e buscar por significado
+3. Comparar busca por palavra, por significado e híbrida em 20 perguntas, medindo em quantas a coluna certa aparece entre as 5 primeiras
+4. Comparar o tempo da busca exata e da busca com índice em 100 mil vetores
+
+**Projeto no Git**
+- **Repositório:** `busca-semantica-catalogo` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Busca por significado em um catálogo de dados sintético com DuckDB
+- **Tópicos (topics):** `embeddings`, `duckdb`, `search`
+- **Arquivos principais:**
+  - `src/catalogo.py`: gera o catálogo sintético
+  - `src/busca.py`: busca por palavra, por vetor e híbrida
+  - `avaliacao/perguntas.yml`: 20 perguntas com a resposta esperada
+  - `app.py`: tela em Streamlit para testar buscas
+- **O README deve destacar:**
+  - Tabela de acertos por tipo de busca
+  - Exemplo em que a busca por significado erra
+- **Commits sugeridos:** `feat: gera embeddings do catálogo`, `feat: adiciona busca híbrida`, `docs: publica avaliação`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** A avaliação roda com um comando e compara os três tipos de busca.
+
+#### Semana 165: RAG: respostas com fonte
+
+**Em palavras simples:** RAG é dar ao modelo uma prova com consulta. Antes de responder, o programa procura os trechos certos nos seus documentos e pede uma resposta baseada só neles.
+
+**Tópicos de estudo**
+- As etapas do RAG: dividir, indexar, buscar, montar o contexto e responder
+- Tamanho dos trechos e sobreposição
+- Citar a fonte e saber dizer "não encontrei"
+- Avaliar a busca separada da resposta
+- Permissões: a pessoa só pode receber trechos que já poderia ler
+
+**Exercícios**
+1. Montar um dicionário de dados sintético com 30 tabelas e regras de negócio
+2. Responder 20 perguntas citando o arquivo e a seção usados
+3. Fazer 10 perguntas sem resposta nos documentos e medir quantas vezes o sistema admite que não sabe
+4. Mudar o tamanho dos trechos e registrar o efeito nos acertos
+
+**Projeto no Git**
+- **Repositório:** `rag-dicionario-de-dados` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Responde perguntas sobre um dicionário de dados e cita a fonte
+- **Tópicos (topics):** `rag`, `llm`, `data-catalog`
+- **Arquivos principais:**
+  - `docs-sinteticos/`: dicionário de dados inventado
+  - `src/indexar.py` e `src/responder.py`
+  - `avaliacao/`: perguntas, gabarito e resultados
+- **O README deve destacar:**
+  - Desenho das etapas
+  - Resultados com e sem RAG
+  - Limitações
+- **Commits sugeridos:** `feat: indexa o dicionário`, `feat: responde com fonte`, `test: perguntas sem resposta`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Toda resposta cita a fonte e as perguntas sem resposta foram medidas.
+
+#### Semana 166: Perguntas em português que viram SQL
+
+**Em palavras simples:** A pessoa pergunta "quantos pedidos atrasaram em maio?", o modelo escreve o SQL e o banco calcula. O número vem sempre do banco, nunca da imaginação do modelo.
+
+**Tópicos de estudo**
+- Texto para SQL: enviar o esquema, descrições e exemplos certos
+- Camada semântica: definir uma vez o que é "receita" ou "cliente ativo"
+- Validar o SQL com SQLGlot: uma única instrução, só leitura e só tabelas permitidas
+- Conexão somente leitura, limite de linhas, tempo limite e bloqueio de acesso externo no DuckDB
+- Mostrar sempre o SQL e a explicação para a pessoa conferir
+- Streamlit para o protótipo: `st.chat_input`, `st.dataframe` e cache
+
+**Exercícios**
+1. Responder 20 perguntas sobre um banco sintético de pedidos, mostrando pergunta, SQL e resultado
+2. Bloquear `DELETE`, `DROP`, duas instruções juntas e leitura de arquivos externos, com um teste para cada caso
+3. Criar 5 métricas na camada semântica e comparar os acertos com e sem ela
+4. Fazer o sistema pedir esclarecimento quando a pergunta for ambígua ("os melhores clientes")
+
+**Projeto no Git**
+- **Repositório:** `pergunte-aos-dados` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Perguntas em português respondidas com SQL validado e somente leitura
+- **Tópicos (topics):** `text-to-sql`, `duckdb`, `streamlit`
+- **Arquivos principais:**
+  - `src/gerar_sql.py`: monta o contexto e chama o modelo
+  - `src/validar_sql.py`: regras de segurança com SQLGlot
+  - `semantica/metricas.yml`: métricas de negócio
+  - `app.py`: conversa em Streamlit
+- **O README deve destacar:**
+  - GIF da conversa
+  - Camadas de proteção
+  - Perguntas que o sistema ainda erra
+- **Commits sugeridos:** `feat: gera SQL a partir da pergunta`, `feat: valida SQL somente leitura`, `feat: tela de conversa`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Os comandos perigosos são bloqueados pelos testes e o SQL aparece em toda resposta.
+
+#### Semana 167: Avaliação e segurança das respostas
+
+**Em palavras simples:** "Parece bom" não é medida. Você monta uma prova com gabarito, aplica a cada mudança e descobre se o sistema melhorou ou piorou.
+
+**Tópicos de estudo**
+- Conjunto de referência: perguntas, SQL esperado e resultado esperado
+- Acurácia de execução: comparar o resultado das consultas, não o texto do SQL
+- Avaliação automática na CI e limite mínimo para aceitar uma mudança
+- LLM como avaliador: quando ajuda e por que precisa de amostra revisada por pessoas
+- Injeção de prompt, vazamento de dados e excesso de autonomia (OWASP para LLM)
+- Registrar pergunta, SQL, tempo e versão do prompt sem guardar dado pessoal
+
+**Exercícios**
+1. Montar 50 perguntas em três níveis de dificuldade, com gabarito conferido por você
+2. Comparar 2 prompts e 2 modelos na mesma prova e montar uma tabela
+3. Esconder uma instrução maliciosa na descrição de uma coluna e provar que ela não muda o comportamento permitido
+4. Classificar 10 erros por causa: esquema, junção, filtro, métrica ou pergunta ambígua
+
+**Projeto no Git**
+- **Repositório:** `pergunte-aos-dados` (já existe: trabalhe em uma branch `feat/semana-167` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `avaliacao/perguntas.yml`: 50 perguntas com gabarito
+  - `avaliacao/rodar.py`: calcula acertos e tempo
+  - `tests/test_seguranca.py`: ataques conhecidos
+  - `.github/workflows/avaliacao.yml`: prova na CI, com respostas gravadas
+- **O README deve destacar:**
+  - Tabela de resultados por versão
+  - Tipos de erro mais comuns
+- **Commits sugeridos:** `test: cria conjunto de referência`, `feat: mede acurácia de execução`, `test: cobre injeção de prompt`
+- **Tag/Release:** `v0.2.0` ao concluir
+- **Pronto quando:** Uma mudança que piora os acertos faz a CI falhar.
+
+#### Semana 168: Sugestão de testes com perfil e LLM
+
+**Em palavras simples:** As contas dizem que a coluna nunca teve nulos; o modelo entende que "cpf" pede uma validação própria. Juntos, eles sugerem testes melhores do que cada um sozinho.
+
+**Tópicos de estudo**
+- Revisão do sugestor por regras (semana 45) e seus limites
+- O que enviar ao modelo: nome, tipo e estatísticas, nunca linhas com dados pessoais
+- Gerar apenas testes que existem no Atalaia, validados pela especificação YAML
+- Confirmar cada sugestão rodando o teste em dados históricos
+- Aprender com a pessoa: guardar aceites e recusas para ordenar as próximas sugestões
+- Medir precisão e cobertura das sugestões
+
+**Exercícios**
+1. Comparar três sugestores (regras, LLM e híbrido) em 5 tabelas sintéticas com gabarito
+2. Descartar automaticamente sugestões que falham nos dados históricos
+3. Explicar cada sugestão em uma frase, com a evidência numérica
+4. Treinar um modelo simples que ordena as sugestões pelo histórico de aceites e comparar com a ordem original
+
+**Projeto no Git**
+- **Repositório:** `sugestor-hibrido` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Sugere testes de qualidade combinando estatística, regras e LLM local
+- **Tópicos (topics):** `data-quality`, `llm`, `profiling`
+- **Arquivos principais:**
+  - `src/regras.py`, `src/llm.py` e `src/combinar.py`
+  - `avaliacao/tabelas/`: tabelas sintéticas com gabarito
+  - `app.py`: tela em Streamlit para aceitar ou recusar sugestões
+- **O README deve destacar:**
+  - Precisão e cobertura dos três sugestores
+  - Que dados são enviados ao modelo
+- **Commits sugeridos:** `feat: combina regras e LLM`, `feat: confirma sugestão no histórico`, `docs: compara sugestores`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** A tabela compara os três métodos e nenhuma linha de dados sai do computador.
+
+#### Semana 169: MLOps: do notebook à produção
+
+**Em palavras simples:** Treinar um modelo é cozinhar uma vez; produção é servir todo dia com a mesma qualidade. MLOps é a receita anotada, a cozinha organizada e o aviso quando algo sai do ponto.
+
+**Tópicos de estudo**
+- Pipeline do scikit-learn: preparar os dados e prever como uma peça só
+- MLflow: experimentos, parâmetros, métricas e registro de modelos com apelidos (*aliases*)
+- Previsão em lote e previsão por API com FastAPI
+- Arquivo de modelo é código: por que nunca abrir um `pickle` de origem desconhecida
+- Monitorar entrada, previsão e desempenho; quando treinar de novo
+- Voltar para a versão anterior com segurança
+
+**Exercícios**
+1. Registrar 10 experimentos do detector de anomalias e escolher um com critério escrito antes
+2. Servir o modelo por API, com validação de entrada e teste
+3. Simular drift, disparar o alerta e treinar uma nova versão
+4. Promover a versão nova, encontrar um problema e voltar para a anterior em menos de 5 minutos
+
+**Projeto no Git**
+- **Repositório:** `mlops-anomalias` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Ciclo de vida completo de um detector de anomalias com MLflow e FastAPI
+- **Tópicos (topics):** `mlops`, `mlflow`, `fastapi`
+- **Arquivos principais:**
+  - `src/treinar.py`, `src/prever.py` e `src/monitorar.py`
+  - `api/main.py`: serviço de previsão
+  - `compose.yaml`: API e MLflow
+  - `docs/ficha-do-modelo.md`: uso previsto, dados, métricas e limites
+- **O README deve destacar:**
+  - Desenho do ciclo de vida
+  - Como promover e como voltar uma versão
+- **Commits sugeridos:** `feat: registra experimentos`, `feat: serve o modelo por API`, `feat: monitora drift`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Outra pessoa treina, serve e volta uma versão seguindo só o README.
+
+#### Semana 170: Pergunte ao Atalaia (checkpoint)
+
+**Em palavras simples:** Você junta as peças: a pessoa pergunta, o Atalaia busca o contexto, calcula, mostra a conta e avisa se a qualidade do dado usado está ruim.
+
+**Tópicos de estudo**
+- Arquitetura do módulo `ask`: catálogo, camada semântica, validação e execução
+- Juntar a resposta com a qualidade: avisar quando a tabela usada tem teste falhando
+- Trocar de modelo sem reescrever o sistema (interface de provedor)
+- Quando usar agentes e quando um fluxo fixo basta
+- Do protótipo em Streamlit para a tela em React
+
+**Exercícios**
+1. Integrar o módulo `ask` ao motor, com o SQL sempre visível
+2. Avisar quando a resposta usa uma tabela com falha recente de qualidade
+3. Rodar a prova de 50 perguntas da semana 167 no módulo integrado
+4. Pedir a 3 pessoas que usem o protótipo e anotar onde elas não confiaram na resposta
+
+**Projeto no Git**
+- **Contribuição ao repositório principal:** `atalaia` (já existe: trabalhe em uma branch `feat/semana-170` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `engine/src/atalaia/ask/`: perguntas, validação e execução
+  - `engine/tests/ask/`: avaliação e segurança
+  - `examples/streamlit-ask/app.py`: protótipo
+  - `docs/adr/`: decisão sobre modelo local, provedores e limites
+- **O README deve destacar:**
+  - Seção 'Pergunte ao Atalaia' com GIF
+  - Resultado da avaliação e limitações conhecidas
+- **Commits sugeridos:** `feat(ask): responde perguntas com SQL validado`, `feat(ask): avisa sobre qualidade da fonte`, `test(ask): conjunto de referência`
+- **Tag/Release:** `v1.3.0` ao concluir
+- **Pronto quando:** O módulo passa na prova definida, bloqueia escrita e mostra a origem de cada número.
+
+**Perguntas para se testar**
+- Por que o número da resposta precisa vir do banco, e não do modelo?
+- Como você prova que uma mudança no prompt melhorou o sistema?
+- O que precisa ser monitorado depois que um modelo vai para produção?
+- Que proteções continuam valendo mesmo se o modelo for enganado?
+
+**Checkpoint:** v1.3.0 perguntas sobre os dados
+
+**Post no blog:** "Perguntas em português que viram SQL: o que acertou, o que errou e como medi" (seção 3.2).
+
+---
+
+### T24: Engenharia de dados sênior (semanas 171–182)
+
+O Atalaia processa muito em uma máquina só. Esta trilha cobre o que ele não exige, mas que uma pessoa sênior precisa dominar: dados distribuídos, tempo real, nuvem, desenho de sistemas e decisões em equipe. **Estudo e projetos dão a base; a senioridade se completa com tempo de trabalho real**, com sistemas em uso, incidentes e pessoas dependendo de você. Por isso, os exercícios simulam essas situações.
+
+**Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) (DataTalks.Club, gratuito, em inglês), com certificado para quem entrega o projeto na turma ao vivo ❓
+- 📘 Livro *Fundamentals of Data Engineering* (Reis e Housley) e livro *Designing Data-Intensive Applications* (Kleppmann)
+- 📘 [Técnicas de modelagem dimensional](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling/) (Kimball Group)
+- 📘 [Documentação do Apache Spark](https://spark.apache.org/docs/latest/), do [Apache Kafka](https://kafka.apache.org/44/design/design/), do [Apache Iceberg](https://iceberg.apache.org/) e do [Debezium](https://debezium.io/documentation/)
+- 📘 [Curso PySpark para Humanos](https://www.youtube.com/playlist?list=PLJg-54gewWI4JUOCIQLWm8SWWTl0OcTVw) (vídeos)
+- 📘 [Livro de SRE do Google](https://sre.google/sre-book/table-of-contents/) (gratuito on-line)
+
+| Semana | Tema | Projeto no Git |
+|---|---|---|
+| 171 | Modelagem dimensional a fundo | `dw-vendas-sintetico` |
+| 172 | Spark: fundamentos | `spark-lab` (pasta `01-fundamentos`) |
+| 173 | Spark: desempenho | `spark-lab` (pasta `02-desempenho`) |
+| 174 | Tabelas abertas: Iceberg e Delta | `lakehouse-iceberg` |
+| 175 | Kafka na prática | `eventos-kafka` |
+| 176 | Processamento em tempo real | `eventos-kafka` v0.2 |
+| 177 | CDC e reprocessamento | `cdc-postgres` |
+| 178 | Nuvem para dados | `nuvem-dados-lab` |
+| 179 | Infraestrutura como código e entrega contínua | `nuvem-dados-lab` v0.2 |
+| 180 | Desenho de sistemas de dados | `desenhos-de-sistemas` |
+| 181 | Confiabilidade, incidentes e custo | `operacao-de-dados` |
+| 182 (checkpoint) | Projeto final e liderança técnica | `plataforma-de-dados-completa` |
+
+#### Semana 171: Modelagem dimensional a fundo
+
+**Em palavras simples:** Modelar é decidir o que cada linha significa. Se a linha da tabela de vendas é "um item de um pedido", todas as contas seguintes dependem dessa frase.
+
+**Tópicos de estudo**
+- Processo de negócio, grão, dimensões e fatos, nessa ordem
+- Tipos de fato: transação, foto periódica e foto acumulada
+- Medidas aditivas, semiaditivas e não aditivas
+- Dimensões conformadas, chave substituta e histórico (SCD tipos 1, 2 e 3)
+- Fato que chega atrasado e membro desconhecido
+- Data Vault e tabela larga: quando considerar
+
+**Exercícios**
+1. Escrever o grão de 5 processos em uma frase cada, antes de criar qualquer tabela
+2. Carregar uma dimensão de clientes com SCD tipo 2 e provar que uma venda antiga continua ligada ao endereço antigo
+3. Tratar uma venda que chega antes do cadastro do cliente
+4. Mostrar por que somar saldo diário ao longo do mês dá um número errado
+
+**Projeto no Git**
+- **Repositório:** `dw-vendas-sintetico` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Modelo dimensional de vendas com dbt, DuckDB e histórico SCD tipo 2
+- **Tópicos (topics):** `dimensional-modeling`, `dbt`, `duckdb`
+- **Arquivos principais:**
+  - `gerador/`: dados sintéticos com mudanças ao longo do tempo
+  - `models/`: camadas de preparação, dimensões e fatos
+  - `docs/grao.md`: grão e medidas de cada fato
+  - `tests/`: unicidade do grão e integridade referencial
+- **O README deve destacar:**
+  - Diagrama estrela
+  - 5 perguntas de negócio respondidas
+- **Commits sugeridos:** `docs: define o grão dos fatos`, `feat: dimensão de clientes com histórico`, `test: garante o grão`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Todos os testes de grão passam e o histórico de um cliente pode ser reconstruído.
+
+#### Semana 172: Spark: fundamentos
+
+**Em palavras simples:** O Spark divide uma tabela enorme em fatias e manda cada fatia para um trabalhador. Compensa quando os dados não cabem bem em uma máquina; em arquivos menores, o DuckDB costuma ser mais simples.
+
+**Tópicos de estudo**
+- Driver, executors, jobs, stages e tasks
+- DataFrame, Spark SQL e avaliação preguiçosa
+- Partições e transformações estreitas e largas
+- Ler e gravar Parquet particionado
+- Funções nativas no lugar de UDFs em Python
+- Quando escolher Spark e quando ficar com DuckDB ou Polars
+
+**Exercícios**
+1. Refazer 10 consultas do `sql-lab` em PySpark e conferir se os resultados batem
+2. Abrir a Spark UI e localizar jobs, stages e tasks de uma consulta
+3. Rodar a mesma agregação com UDF em Python e com função nativa e medir
+4. Comparar Spark local e DuckDB em 3 tamanhos de dados e escrever a conclusão
+
+**Projeto no Git**
+- **Repositório:** `spark-lab` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Exercícios de PySpark, dos fundamentos ao ajuste de desempenho
+- **Tópicos (topics):** `spark`, `pyspark`, `data-engineering`
+- **Arquivos principais:**
+  - `01-fundamentos/`: consultas e testes
+  - `dados/gerar.py`: dados sintéticos em três tamanhos
+  - `compose.yaml`: ambiente reproduzível
+- **O README deve destacar:**
+  - Tabela Spark e DuckDB, com máquina e método
+  - Imagem da Spark UI comentada
+- **Commits sugeridos:** `feat: consultas básicas em pyspark`, `perf: compara udf e função nativa`, `docs: quando usar spark`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** As consultas têm teste e o README explica a escolha de motor com números.
+
+#### Semana 173: Spark: desempenho
+
+**Em palavras simples:** Quase toda lentidão no Spark é mudança de casa: dados viajando entre máquinas. Seu trabalho é viajar menos e dividir a carga por igual.
+
+**Tópicos de estudo**
+- Shuffle: por que `join` e `groupBy` custam caro
+- Broadcast join
+- Dados desbalanceados (*skew*) e como enxergá-los na Spark UI
+- Execução adaptativa (AQE)
+- Número e tamanho de partições; problema dos arquivos pequenos
+- Cache, memória e derramamento em disco
+
+**Exercícios**
+1. Criar uma chave com 80% das linhas e observar a task lenta
+2. Corrigir o desbalanceamento de duas formas e comparar
+3. Trocar um join comum por broadcast e explicar os dois planos com `explain()`
+4. Gravar 10 mil arquivos pequenos, medir a leitura, compactar e medir de novo
+
+**Projeto no Git**
+- **Repositório:** `spark-lab` (já existe: trabalhe em uma branch `feat/semana-173` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `02-desempenho/skew.py`, `joins.py` e `arquivos_pequenos.py`
+  - `02-desempenho/relatorio.md`: hipótese, medida e conclusão de cada caso
+- **O README deve destacar:**
+  - Antes e depois de cada otimização
+  - Uma tentativa que não ajudou
+- **Commits sugeridos:** `perf: corrige chave desbalanceada`, `perf: usa broadcast join`, `docs: relatório de desempenho`
+- **Tag/Release:** `v0.2.0` ao concluir
+- **Pronto quando:** Cada ganho tem plano de execução e tempo antes e depois.
+
+#### Semana 174: Tabelas abertas: Iceberg e Delta
+
+**Em palavras simples:** Um data lake é uma pasta cheia de arquivos. Iceberg e Delta acrescentam um caderno de registros que diz quais arquivos formam a tabela agora e como ela era ontem.
+
+**Tópicos de estudo**
+- Metadados, snapshots e manifestos
+- Transações, evolução de esquema e viagem no tempo
+- Particionamento oculto do Iceberg
+- Atualizar e apagar linhas: cópia na escrita e junção na leitura
+- Manutenção: compactar arquivos e expirar snapshots
+- Catálogos e leitura da mesma tabela por mais de um motor
+
+**Exercícios**
+1. Gravar 5 versões de uma tabela, consultar a segunda e desfazer uma carga ruim
+2. Adicionar e renomear uma coluna sem reescrever os dados
+3. Ler a mesma tabela com Spark e com DuckDB
+4. Simular duas escritas ao mesmo tempo e explicar o resultado
+
+**Projeto no Git**
+- **Repositório:** `lakehouse-iceberg` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Lakehouse local com Iceberg: histórico, manutenção e dois motores
+- **Tópicos (topics):** `iceberg`, `lakehouse`, `spark`
+- **Arquivos principais:**
+  - `compose.yaml`: armazenamento compatível com S3, catálogo e Spark
+  - `jobs/`: carga, correção e manutenção
+  - `docs/anatomia.md`: o que muda nos arquivos a cada operação
+- **O README deve destacar:**
+  - Linha do tempo das versões
+  - Comparação curta entre Iceberg e Delta
+- **Commits sugeridos:** `feat: cria tabela iceberg`, `feat: desfaz carga ruim`, `chore: agenda manutenção`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Uma carga errada é desfeita com um comando documentado.
+
+#### Semana 175: Kafka na prática
+
+**Em palavras simples:** O Kafka é um diário de acontecimentos: quem produz escreve no fim, e cada grupo de leitores marca a página em que parou.
+
+**Tópicos de estudo**
+- Tópico, partição, offset, réplica e retenção
+- Chave da mensagem e ordem dentro da partição
+- Grupos de consumidores e atraso (*lag*)
+- Entrega no máximo uma vez, pelo menos uma vez e exatamente uma vez
+- Contrato de evento, Avro ou JSON Schema e compatibilidade
+- Mensagens com defeito: fila de descarte (*dead letter*)
+
+**Exercícios**
+1. Produzir 1 milhão de eventos sintéticos de pedidos e medir a vazão
+2. Derrubar um consumidor no meio e provar que nenhum pedido foi perdido
+3. Tornar o consumidor idempotente e provar que repetição não duplica resultado
+4. Publicar uma versão incompatível do contrato e fazer a CI recusar
+
+**Projeto no Git**
+- **Repositório:** `eventos-kafka` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Eventos de pedidos com Kafka, contratos e consumidor idempotente
+- **Tópicos (topics):** `kafka`, `streaming`, `data-contracts`
+- **Arquivos principais:**
+  - `produtor/` e `consumidor/`
+  - `contratos/pedido.v1.json`
+  - `tests/`: queda, repetição e mensagem inválida
+- **O README deve destacar:**
+  - Garantia de entrega escolhida e por quê
+  - Resultado do teste de queda
+- **Commits sugeridos:** `feat: produz eventos de pedidos`, `feat: consumidor idempotente`, `test: queda do consumidor`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Queda e repetição não mudam o total final de pedidos.
+
+#### Semana 176: Processamento em tempo real
+
+**Em palavras simples:** Em tempo real, os dados chegam fora de ordem, como cartas atrasadas. Você define até quando espera antes de fechar a conta de cada janela.
+
+**Tópicos de estudo**
+- Hora do evento e hora do processamento
+- Janelas fixas, deslizantes e de sessão
+- Marca d'água (*watermark*) e dados atrasados
+- Estado, checkpoint e recuperação
+- Spark Structured Streaming; Flink: noções e quando considerar
+- Testes de qualidade em fluxo: volume, atraso e esquema por janela
+
+**Exercícios**
+1. Contar pedidos por janela de 5 minutos com eventos fora de ordem
+2. Variar a marca d'água e registrar quantos eventos ficam de fora
+3. Reiniciar o processamento e conferir se o total continua certo
+4. Emitir alerta quando uma janela vier com volume anormal
+
+**Projeto no Git**
+- **Repositório:** `eventos-kafka` (já existe: trabalhe em uma branch `feat/semana-176` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `fluxo/janelas.py`: agregação por janela
+  - `fluxo/qualidade.py`: testes por janela
+  - `painel/app.py`: acompanhamento em Streamlit
+- **O README deve destacar:**
+  - Desenho da linha do tempo com um evento atrasado
+  - Efeito da marca d'água nos resultados
+- **Commits sugeridos:** `feat: agrega por janela de evento`, `feat: testa qualidade por janela`, `docs: explica dados atrasados`
+- **Tag/Release:** `v0.2.0` ao concluir
+- **Pronto quando:** O total após reiniciar é igual ao total sem interrupção.
+
+#### Semana 177: CDC e reprocessamento
+
+**Em palavras simples:** CDC é acompanhar o diário do banco e copiar só o que mudou, inclusive o que foi apagado, sem reler a tabela inteira.
+
+**Tópicos de estudo**
+- Carga completa, incremental por data e captura de mudanças (CDC)
+- Log do PostgreSQL e Debezium
+- Foto inicial, atualizações e exclusões
+- `MERGE` idempotente no destino
+- Reprocessar um período (*backfill*) sem parar o dia a dia
+- Conciliação entre origem e destino
+
+**Exercícios**
+1. Mostrar uma exclusão que a carga por data não percebe e o CDC percebe
+2. Aplicar o mesmo lote duas vezes e provar que nada muda
+3. Reprocessar 30 dias em fatias, com registro de progresso
+4. Conciliar origem e destino por contagem, soma e amostra
+
+**Projeto no Git**
+- **Repositório:** `cdc-postgres` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Captura de mudanças do PostgreSQL até um lakehouse, com conciliação
+- **Tópicos (topics):** `cdc`, `debezium`, `postgresql`
+- **Arquivos principais:**
+  - `compose.yaml`: PostgreSQL, Kafka e Debezium
+  - `jobs/aplicar_mudancas.py` e `jobs/reprocessar.py`
+  - `conciliacao/`: comparação entre origem e destino
+- **O README deve destacar:**
+  - Caminho de uma linha alterada, do banco ao destino
+  - Roteiro de reprocessamento
+- **Commits sugeridos:** `feat: captura mudanças`, `feat: aplica merge idempotente`, `feat: concilia origem e destino`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Inserção, atualização e exclusão chegam ao destino e a conciliação fecha.
+
+#### Semana 178: Nuvem para dados
+
+**Em palavras simples:** Nuvem é alugar computadores e serviços por uso. O segredo sênior é dar só a permissão necessária e saber quanto custa antes de ligar.
+
+**Tópicos de estudo**
+- Regiões, zonas, redes, sub-redes e pontos de acesso privados
+- Armazenamento de objetos: classes, ciclo de vida e versionamento
+- Identidade e permissões: menor privilégio, papéis e credenciais temporárias
+- Warehouses gerenciados e preço por consulta ou por tempo
+- Alerta de orçamento e etiquetas de custo
+- Equivalências entre AWS, Google Cloud e Azure
+
+**Exercícios**
+1. Escolher uma nuvem, ativar o alerta de orçamento **antes** de criar qualquer recurso e registrar os limites da conta gratuita
+2. Criar um armazenamento privado e uma permissão que só lê uma pasta
+3. Estimar o custo mensal de guardar 1 TB e consultar 100 GB por dia, com a fonte dos preços
+4. Testar o mesmo código contra um emulador local, como Floci ou `moto`, e anotar o que ele não reproduz
+
+**Projeto no Git**
+- **Repositório:** `nuvem-dados-lab` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Laboratório de dados na nuvem com menor privilégio e custo controlado
+- **Tópicos (topics):** `cloud`, `iam`, `finops`
+- **Arquivos principais:**
+  - `src/`: carga para o armazenamento de objetos
+  - `docs/permissoes.md`: quem acessa o quê
+  - `docs/custos.md`: estimativa e fontes
+- **O README deve destacar:**
+  - Desenho da arquitetura
+  - Como apagar tudo no fim
+- **Commits sugeridos:** `feat: envia dados ao armazenamento`, `docs: matriz de permissões`, `docs: estimativa de custo`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Não há chave no repositório, o alerta de orçamento existe e os recursos foram apagados.
+
+#### Semana 179: Infraestrutura como código e entrega contínua
+
+**Em palavras simples:** Em vez de clicar no painel da nuvem, você descreve o ambiente em arquivos. Assim ele pode ser revisado, repetido e desfeito.
+
+**Tópicos de estudo**
+- Terraform e OpenTofu: provedores, recursos, variáveis e módulos
+- Estado remoto, trava e segredos no estado
+- `plan` no pull request e `apply` com aprovação
+- Ambientes de desenvolvimento, homologação e produção
+- Entrega de pipelines: teste de dados, publicação gradual e volta atrás
+- Desvio entre o código e o ambiente real (*drift* de infraestrutura)
+
+**Exercícios**
+1. Recriar o ambiente da semana 178 por código e apagá-lo com um comando
+2. Transformar o armazenamento em um módulo usado por dois ambientes
+3. Mudar algo no painel e encontrar a diferença com `plan`
+4. Montar a CI que mostra o plano e exige aprovação
+
+**Projeto no Git**
+- **Repositório:** `nuvem-dados-lab` (já existe: trabalhe em uma branch `feat/semana-179` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `infra/modulos/` e `infra/ambientes/`
+  - `.github/workflows/infra.yml`: verificação e plano
+  - `docs/voltar-atras.md`: como desfazer uma publicação
+- **O README deve destacar:**
+  - Como criar e destruir o ambiente
+  - Fluxo de aprovação
+- **Commits sugeridos:** `feat: cria módulo de armazenamento`, `ci: mostra plano no pull request`, `docs: roteiro para voltar atrás`
+- **Tag/Release:** `v0.2.0` ao concluir
+- **Pronto quando:** O ambiente nasce e morre só com código, sem segredo versionado.
+
+#### Semana 180: Desenho de sistemas de dados
+
+**Em palavras simples:** Desenhar um sistema é fazer boas perguntas antes de escolher ferramentas: quanto dado, com que pressa, quem usa e o que acontece quando falha.
+
+**Tópicos de estudo**
+- Requisitos: volume, frescor, consistência, privacidade e orçamento
+- Contas de estimativa: linhas por dia, armazenamento e vazão
+- Lote, tempo real e desenho misto
+- Replicação, particionamento e consistência
+- Pontos únicos de falha e degradação controlada
+- Documento de desenho: alternativas, riscos e plano de migração
+
+**Exercícios**
+1. Estimar armazenamento e vazão de 50 milhões de eventos por dia, mostrando as contas
+2. Desenhar 3 sistemas: vendas diárias, fraude em segundos e catálogo de uma empresa
+3. Para cada desenho, defender uma alternativa mais simples
+4. Explicar um dos desenhos em 45 minutos, em voz alta, e revisar o que ficou confuso
+
+**Projeto no Git**
+- **Repositório:** `desenhos-de-sistemas` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Estudos de desenho de sistemas de dados, com contas e alternativas
+- **Tópicos (topics):** `system-design`, `data-engineering`, `architecture`
+- **Arquivos principais:**
+  - `01-vendas.md`, `02-fraude.md` e `03-catalogo.md`
+  - `modelo-documento-de-desenho.md`
+- **O README deve destacar:**
+  - Índice com o problema de cada caso
+  - O que mudou depois da revisão
+- **Commits sugeridos:** `docs: desenho do caso de vendas`, `docs: compara lote e tempo real`, `docs: aplica revisão`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Cada caso tem contas, falhas previstas e uma alternativa recusada com motivo.
+
+#### Semana 181: Confiabilidade, incidentes e custo
+
+**Em palavras simples:** Sistemas falham. A diferença está em combinar o que é aceitável, perceber cedo, consertar com calma e mudar algo para não repetir.
+
+**Tópicos de estudo**
+- SLI, SLO e margem de erro aplicados a frescor e qualidade
+- Alertas que pedem ação e roteiros de operação
+- Papéis e comunicação em um incidente
+- Análise pós-incidente sem culpados
+- Custo por pipeline, por consulta e por equipe (FinOps)
+- Recuperação de desastre: quanto se pode perder (RPO) e em quanto tempo voltar (RTO)
+
+**Exercícios**
+1. Definir 3 SLOs para uma tabela importante e calcular a margem de erro mensal
+2. Simular uma carga duplicada, medir o tempo até perceber e escrever a análise
+3. Restaurar um backup em ambiente vazio e cronometrar
+4. Encontrar o pipeline mais caro de um conjunto sintético e propor corte com o efeito esperado
+
+**Projeto no Git**
+- **Repositório:** `operacao-de-dados` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** SLOs, roteiros, simulação de incidentes e custo de pipelines
+- **Tópicos (topics):** `sre`, `data-observability`, `finops`
+- **Arquivos principais:**
+  - `slos/`: definição e cálculo
+  - `roteiros/`: carga atrasada, duplicada e com esquema quebrado
+  - `incidentes/2026-exemplo.md`: análise de um incidente simulado
+- **O README deve destacar:**
+  - Linha do tempo do incidente
+  - Ações com responsável e prazo
+- **Commits sugeridos:** `docs: define SLOs`, `docs: roteiro de carga duplicada`, `docs: análise do incidente simulado`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Outra pessoa resolve a falha simulada usando só o roteiro.
+
+#### Semana 182: Projeto final e liderança técnica (checkpoint)
+
+**Em palavras simples:** Você fecha o ciclo com uma plataforma de ponta a ponta e com o que mais diferencia uma pessoa sênior: explicar escolhas, ouvir e fazer outras pessoas avançarem.
+
+**Tópicos de estudo**
+- Proposta técnica (RFC): problema, opções, decisão e consequências
+- Revisão de código e de desenho com respeito e clareza
+- Dividir um projeto grande em entregas pequenas
+- Traduzir problema técnico em impacto para o negócio
+- Mentoria e documentação que evita interrupções
+- Entrevista sênior: histórias com situação, ação e resultado medido
+
+**Exercícios**
+1. Integrar eventos, CDC, lakehouse, dbt, Airflow, Atalaia e um painel em Streamlit em um ambiente reproduzível
+2. Injetar 5 falhas e mostrar como o Atalaia percebe cada uma
+3. Pedir revisão do documento de desenho a 2 pessoas e responder a cada comentário
+4. Preparar uma apresentação de 15 minutos para quem não programa
+
+**Projeto no Git**
+- **Repositório:** `plataforma-de-dados-completa` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Plataforma de dados de ponta a ponta com qualidade medida pelo Atalaia
+- **Tópicos (topics):** `data-platform`, `data-engineering`, `portfolio`
+- **Arquivos principais:**
+  - `docs/desenho.md`: proposta, alternativas e riscos
+  - `compose.yaml` e `infra/`
+  - `pipelines/`, `modelos/` e `qualidade/`
+  - `falhas/`: roteiro para injetar cada defeito
+- **O README deve destacar:**
+  - Desenho da arquitetura e vídeo de até 3 minutos
+  - Falha, detecção e tempo de resposta
+  - Custos e limites
+- **Commits sugeridos:** `docs: proposta da plataforma`, `feat: integra fluxo de ponta a ponta`, `test: injeta cinco falhas`
+- **Tag/Release:** `v1.0.0` ao concluir
+- **Pronto quando:** Sobe com um comando, detecta as 5 falhas e o desenho foi revisado por outra pessoa.
+
+**Perguntas para se testar**
+- Quando Spark é a escolha errada?
+- O que garante que reprocessar um dia não duplica dados?
+- Como você explicaria a uma diretora por que um painel ficou errado?
+- Que parte do seu desenho falha primeiro se o volume crescer 10 vezes?
+
+**Checkpoint:** `plataforma-de-dados-completa`
+
+**Post no blog:** "Do primeiro comando a uma plataforma de dados completa: decisões, falhas e números" (seção 3.2).
+
+---
+
 ## 5. Marcos do produto
 
 | Versão | Conteúdo | Semana |
@@ -5441,6 +6238,7 @@ Opcional, depois do **v1.1.0**. Aproxima a plataforma das ferramentas mais conhe
 | v1.0.0 | Plataforma pronta para produção | 144 |
 | v1.1.0 | Trilha avançada concluída | 154 |
 | v1.2.0 | Ferramentas avançadas (espacial, relatórios, ML visual, macros) | 162 |
+| v1.3.0 | Pergunte ao Atalaia: perguntas em português com SQL validado | 170 |
 
 ---
 
@@ -5450,7 +6248,7 @@ Opcional, depois do **v1.1.0**. Aproxima a plataforma das ferramentas mais conhe
 
 **Mini-projeto da semana:** toda semana termina com um repositório publicado. Até a T4 ele ocupa a maior parte da prática. A partir da T5, o mini-projeto fica em até ~3 h e o restante vai para o `atalaia`. Se a semana apertar, entregue um mini-projeto menor, nunca nenhum, e adie a contribuição ao `atalaia` para a semana de folga.
 
-**Semana de folga:** a cada 5 semanas de conteúdo, reserve 1 semana sem conteúdo novo (+20%, daí as ~195 semanas de calendário). Use para recuperar atraso, revisar READMEs, escrever o post da trilha, descansar e responder issues. Se não precisar dela para atraso, aproveite para ler código de projetos parecidos.
+**Semana de folga:** a cada 5 semanas de conteúdo, reserve 1 semana sem conteúdo novo (+20%, daí as ~218 semanas de calendário). Use para recuperar atraso, revisar READMEs, escrever o post da trilha, descansar e responder issues. Se não precisar dela para atraso, aproveite para ler código de projetos parecidos.
 
 **Blog:** o post de cada trilha (seção 3.2) leva de 3 a 4 h; escreva na semana de folga mais próxima do checkpoint.
 
@@ -5477,7 +6275,7 @@ Opcional, depois do **v1.1.0**. Aproxima a plataforma das ferramentas mais conhe
 | Código customizado inseguro | Começar só com SQL e expressões; Python custom isolado na trilha T21 |
 | Dependências desatualizadas | Dependabot e revisão trimestral das versões |
 | Estimativas otimistas | 20% de folga embutida; revisar o plano a cada checkpoint e ajustar o que não coube |
-| Desgaste ao longo de 3 a 4 anos | Marcos públicos, blog, comunidade e pausas planejadas; o mini-projeto semanal mantém a sensação de progresso |
+| Desgaste ao longo de 4 anos ou mais | Marcos públicos, blog, comunidade e pausas planejadas; o mini-projeto semanal mantém a sensação de progresso |
 | Mudança do mercado e das ferramentas | Revisão trimestral; os ADRs registram o porquê de cada decisão, para poder rever |
 | Afirmar desempenho sem medir | Toda afirmação de velocidade ou memória tem benchmark reproduzível no repositório (semanas 34 e 74) |
 | Falta de contribuidores | `good first issue`, documentação clara, respostas rápidas |
@@ -5651,7 +6449,7 @@ São mais de 100 conectores. O OpenMetadata construiu isso ao longo de anos, com
 3. **Prioridade** pelo que a comunidade realmente usa.
 4. O restante vira issues `good first issue` com um template de conector e testes de contrato.
 5. **Critério de aceite de cada conector:** testar conexão, extrair metadados, tipos e chaves, *profiling* (quando houver), linhagem (quando houver), documentação e testes de contrato (contêiner Docker ou emulador quando existir).
-6. **Sem acesso a serviços pagos:** use emuladores (LocalStack, MinIO, Azurite, fake-gcs-server), contas gratuitas e respostas gravadas (VCR) em testes.
+6. **Sem acesso a serviços pagos:** use emuladores (Floci ou moto, SeaweedFS, Azurite, fake-gcs-server), contas gratuitas e respostas gravadas (VCR) em testes.
 
 > **Licenças:** antes de reaproveitar qualquer trecho de código do OpenMetadata ou de outro projeto, confira a licença no repositório. Se for permissiva, mantenha os avisos de copyright; se não for, reimplemente a partir da documentação do serviço de origem. Em caso de dúvida, consulte um advogado.
 
@@ -5729,6 +6527,13 @@ Volte aqui sempre que uma palavra travar a leitura. As definições são curtas 
 | **Perfil (*profiling*)** | O resumo de uma tabela: vazios, únicos, mínimo e máximo |
 | ***Pushdown*** | Filtrar já na origem, para trazer menos dados |
 | **Schema (esquema)** | A estrutura da tabela: quais colunas e de que tipo |
+| **Embedding** | Lista de números que representa o significado de um texto, para comparar textos parecidos |
+| **RAG** | Buscar trechos de documentos antes de pedir a resposta ao modelo de linguagem |
+| **Camada semântica** | Lugar único onde se define o que cada métrica de negócio significa |
+| **Shuffle** | Dados trocando de máquina no meio de um cálculo distribuído; costuma ser a parte cara |
+| **CDC** | Copiar só o que mudou em um banco, inclusive o que foi apagado |
+| **SLO** | Meta combinada de funcionamento, como "tabela pronta até as 8h em 99% dos dias" |
+| **Infraestrutura como código** | Descrever servidores e serviços em arquivos, para criar e apagar com um comando |
 
 ### Interface, servidores e operação
 
@@ -5846,7 +6651,7 @@ WHERE c.id IS NULL;
 
 | Quero | Comando |
 |---|---|
-| Começar um projeto | `uv init meu-projeto` |
+| Começar um projeto simples | `uv init --no-package meu-projeto` |
 | Adicionar uma biblioteca | `uv add duckdb` |
 | Adicionar uma só para desenvolvimento | `uv add --dev pytest ruff` |
 | Rodar um programa | `uv run main.py` |
