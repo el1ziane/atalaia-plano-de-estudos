@@ -223,7 +223,7 @@ def tabela_de_estudo(aula, endereco):
     # Só os links entram na tabela; os comentários ficam na aula.
     so_links = lambda itens: "<br>".join(
         link for item in itens for link in re.findall(r"\[[^\]]+\]\([^)]+\)(?: \(\d{4}\))?", item)
-    ) or "Reveja os vídeos anteriores"
+    ) or "Sem vídeo só sobre este assunto"
     linhas = [
         f"| [{a['titulo']}]({endereco}#{a['ancora']}) | {so_links(a['videos'])} | {so_links(a['leituras'])} |"
         for a in aula["assuntos"]

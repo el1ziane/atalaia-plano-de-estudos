@@ -603,3 +603,95 @@ R: Rode duas vezes com o mesmo lote e compare a contagem e a soma. Nada pode mud
 ### Transações
 P: O programa caiu entre o débito e o crédito de uma transferência. O que salva o dinheiro?
 R: Os dois comandos na mesma transação. Sem o `COMMIT`, o banco desfaz tudo.
+
+## Semana 25
+
+### Linha vs coluna
+P: Por que o Parquet é mais rápido que o CSV quando a consulta usa poucas colunas?
+R: Ele guarda coluna por coluna, então lê só as pedidas. No CSV, é preciso passar por todas as linhas inteiras.
+
+### CSV vs Parquet
+P: Quando usar CSV, Parquet e Arrow?
+R: CSV para trocar com quem só abre planilha. Parquet para guardar. Arrow para passar dados entre programas na memória.
+
+### Compressão
+P: Por que a compressão funciona melhor em um formato por coluna?
+R: Porque valores do mesmo tipo e parecidos ficam lado a lado, e repetição se comprime bem.
+
+### **Leitura paralela G4
+P: Quais são os cinco sinais da observabilidade de dados?
+R: Frescor, volume, esquema, distribuição e linhagem.
+
+## Semana 26
+
+### DuckDB em Python
+P: No DuckDB em Python, por que passar valores com `?` em vez de juntar textos?
+R: Porque o valor nunca vira código. Isso impede a injeção de SQL e evita erros com aspas.
+
+### **Leitura paralela C4
+P: Por que `approx_count_distinct` gasta menos memória que `COUNT(DISTINCT)`?
+R: O exato precisa lembrar de todos os valores já vistos. O aproximado guarda só um resumo de tamanho fixo.
+
+## Semana 27
+
+### Polars
+P: Qual é a diferença entre `read_parquet` e `scan_parquet`?
+R: O `read` carrega tudo na hora. O `scan` só anota os passos; o Polars melhora o plano e lê apenas o necessário no `collect()`.
+
+### **Leitura paralela G5
+P: O que Great Expectations, Soda e os testes do dbt têm em comum, e o que muda?
+R: Todos conferem regras sobre os dados. Muda o ponto de partida: Python, YAML ou as transformações em SQL.
+
+## Semana 28
+
+### Arrow
+P: Como provar que uma conversão foi *zero-copy*?
+R: Comparando o endereço do bloco de memória antes e depois. Se for o mesmo, nada foi copiado.
+
+### NumPy e pandas
+P: O que acontece no pandas com uma coluna de inteiros que ganha um vazio?
+R: Ela vira decimal. Números muito grandes, como códigos, podem perder os últimos dígitos.
+
+## Semana 29
+
+### `EXPLAIN ANALYZE`
+P: Ao abrir um plano com tempos, qual etapa você olha primeiro?
+R: A que gastou mais tempo. Melhorar as outras quase não muda o total.
+
+### Pushdown
+P: O que é *pushdown*, e como você o enxerga no plano?
+R: É levar o filtro e a escolha de colunas para a leitura. Eles aparecem dentro da caixa que lê o arquivo.
+
+### Particionamento
+P: Por que não particionar por cliente?
+R: Porque cria milhares de arquivos minúsculos, e abrir cada um custa. Prefira poucas partições grandes, como mês.
+
+### Memória
+P: Quais operações gastam mais memória?
+R: As que precisam lembrar de muita coisa: `GROUP BY` com muitos grupos, `JOIN`, `ORDER BY` e `COUNT(DISTINCT)`.
+
+### Amostragem
+P: Por que uma amostra não serve para testar se um `id` se repete?
+R: Porque a repetição é rara e quase sempre fica fora da amostra. Unicidade se confere em tudo.
+
+### **Leitura paralela G6
+P: Dê um exemplo de metadado técnico, um de negócio e um operacional.
+R: Tipo da coluna; definição de "cliente ativo"; hora da última carga.
+
+## Semana 30
+
+### Revisão de DuckDB
+P: Por que o `mini-profiler` monta uma consulta só para todas as colunas?
+R: Para ler o arquivo uma vez. Uma consulta por medida leria tudo de novo a cada vez.
+
+### Quantis
+P: O perfil aproximado diz que uma coluna tem 3 valores diferentes. Você já cria o teste?
+R: Não. O aproximado pode errar, e com poucos valores errar por um é muito. Confirme com a conta exata.
+
+### Como medir
+P: O que registrar junto de um benchmark?
+R: Máquina, versões, tamanho e origem dos dados, número de repetições e que medida foi usada.
+
+### Streamlit
+P: Por que uma variável comum volta ao valor inicial a cada clique no Streamlit?
+R: Porque o script roda inteiro de novo. Para lembrar, use `st.session_state`.
