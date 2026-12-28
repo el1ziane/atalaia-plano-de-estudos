@@ -126,7 +126,7 @@
     var partes = [barra(conta, "Progresso total", porcento(conta) + " do plano")];
     var linha = criar("p", "resumo-linha");
     if (falta > 0) {
-      linha.appendChild(criar("span", "", "Faltam " + horas(falta) + ", " + tempoRestante(falta, r.horas)));
+      linha.appendChild(criar("span", "", "Faltam " + horas(falta) + ", " + tempoRestante(falta, r.horas) + " com 20% de folga"));
       linha.appendChild(criar("span", "", "Previsão: " + previsao(falta, r.horas)));
       var link = criar("a", "", "No ritmo de " + numero(r.horas) + " h por semana");
       link.href = BASE + "progresso/#ritmo";

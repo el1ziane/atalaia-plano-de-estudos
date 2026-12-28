@@ -6,7 +6,7 @@ hide:
 
 # Meu progresso
 
-Em cada semana, marque a caixa de cada tópico e exercício quando terminar. O tempo que falta é calculado com base nas horas previstas no plano, mais 20% de semanas de folga.
+Em cada semana, marque a caixa de cada tópico e exercício quando terminar. O tempo que falta parte das horas previstas no plano, divididas pelo seu ritmo, mais 20% de folga para férias, imprevistos e revisões. Exemplo: 1.874 h a 10 h por semana são 188 semanas de estudo (43 meses); com a folga, 52 meses.
 
 <div class="barra-geral"></div>
 
