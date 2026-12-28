@@ -467,3 +467,139 @@ R: `tottime` é o tempo gasto dentro da própria função. `cumtime` soma també
 ### `timeit`
 P: Por que repetir uma medição muitas vezes?
 R: Porque o computador faz outras coisas ao mesmo tempo. Repetir e usar a mediana reduz o efeito das pausas.
+
+## Semana 19
+
+### `SELECT`
+P: Por que evitar `SELECT *` em uma consulta que vai ficar guardada?
+R: Com os nomes escritos, a consulta fica clara, não muda se a tabela ganhar colunas, e o DuckDB lê só o que precisa.
+
+### `WHERE`
+P: Em SQL, qual é a diferença entre aspas simples e aspas duplas?
+R: As simples marcam textos, como `'Recife'`. As duplas marcam nomes de colunas e tabelas.
+
+### `ORDER BY`
+P: Sem `ORDER BY`, em que ordem as linhas voltam?
+R: Em nenhuma ordem garantida. Pode parecer sempre igual e mudar sem aviso.
+
+### `LIMIT`
+P: O que falta em "as 10 maiores vendas" escrito só com `LIMIT 10`?
+R: O `ORDER BY valor DESC`, com uma coluna de desempate. Sem ele, vêm 10 linhas quaisquer.
+
+### `NULL` não é zero
+P: Por que `WHERE cupom <> 'VERAO'` esconde os pedidos sem cupom?
+R: Comparar com `NULL` dá "desconhecido", e o `WHERE` só deixa passar o verdadeiro. Acrescente `OR cupom IS NULL`.
+
+### **Leitura paralela G1
+P: Cite quatro dimensões da qualidade de dados, com um exemplo de falha em cada uma.
+R: Completude (campo vazio), unicidade (linha repetida), validade (data impossível) e integridade (pedido de cliente que não existe), por exemplo.
+
+## Semana 20
+
+### `GROUP BY`
+P: Quais colunas podem aparecer no `SELECT` de uma consulta com `GROUP BY`?
+R: As que estão no `GROUP BY` e as que passam por uma função, como `SUM` ou `COUNT`.
+
+### `HAVING`
+P: Qual é a diferença entre `WHERE` e `HAVING`?
+R: `WHERE` filtra linhas antes de agrupar. `HAVING` filtra grupos depois.
+
+### `CASE`
+P: Por que testar o `NULL` primeiro em um `CASE`?
+R: Porque nenhuma comparação com `NULL` é verdadeira, e ele cairia no `ELSE` como se fosse um valor comum.
+
+### Datas e textos
+P: Por que limpar com `trim` e `lower` antes de agrupar por cidade?
+R: Porque `Recife` e ` recife ` são textos diferentes e virariam dois grupos.
+
+### **Prática paralela D1
+P: O que acontece com os dados do PostgreSQL se você apagar o contêiner sem ter criado um volume com nome?
+R: Você perde o caminho até eles. O volume com nome guarda os dados fora do contêiner, para o próximo usar.
+
+### Datas com fuso
+P: Por que converter para o horário de Brasília antes de agrupar por dia?
+R: Porque as vendas da noite já são do dia seguinte em UTC e cairiam no dia errado.
+
+## Semana 21
+
+### `JOIN`
+P: Qual `JOIN` mostra também os clientes que nunca compraram?
+R: `LEFT JOIN`, com `clientes` à esquerda. As colunas do pedido vêm `NULL`.
+
+### Cardinalidade
+P: Por que um join pode aumentar o número de linhas e estragar uma soma?
+R: Se a chave se repete do outro lado, cada linha aparece várias vezes, e o valor é somado em dobro. Resuma antes de juntar.
+
+### **Leitura paralela G2
+P: Qual é a diferença entre SLI, SLO e SLA?
+R: SLI é o que se mede, SLO é a meta interna, e SLA é o acordo com quem usa, com consequência se não for cumprido.
+
+## Semana 22
+
+### CTEs
+P: Quando trocar uma subconsulta por uma CTE?
+R: Quando a leitura fica de dentro para fora ou a etapa merece um nome. A CTE deixa a consulta de cima para baixo.
+
+### Subconsultas
+P: Como achar os pedidos acima do valor médio?
+R: `WHERE valor > (SELECT AVG(valor) FROM pedidos)`: a consulta de dentro devolve um número só.
+
+### Funções de janela
+P: Como ficar só com o registro mais recente de cada cliente?
+R: Numere com `ROW_NUMBER() OVER (PARTITION BY cliente ORDER BY data DESC)` e fique com o número 1. Inclua um desempate.
+
+### **Prática paralela D2
+P: No Compose, qual é o endereço do banco para outro contêiner do mesmo arquivo?
+R: O nome do serviço, como `banco`. `localhost` seria o próprio contêiner.
+
+### Comparar conjuntos
+P: Por que usar `EXCEPT` nos dois sentidos ao comparar duas tabelas?
+R: Porque ele só mostra o que há na primeira e falta na segunda. O sentido contrário mostra o resto. Compare também a contagem de linhas.
+
+## Semana 23
+
+### Normalização
+P: Resuma a normalização em uma frase.
+R: Cada fato em um lugar só: um valor por célula, e cada coluna depende da chave, da chave inteira e de nada mais.
+
+### Chaves primárias
+P: O que uma chave estrangeira impede?
+R: Que uma linha aponte para algo que não existe, como um pedido de um cliente sem cadastro.
+
+### Modelo estrela
+P: Para que serve o modelo estrela, se o normalizado já está certo?
+R: Para analisar com poucos joins: uma tabela de fatos no centro e dimensões em volta. O normalizado é melhor para gravar.
+
+### Tipos de dados
+P: Qual tipo usar para dinheiro e para CEP?
+R: `NUMERIC` para dinheiro, que não erra centavos. `TEXT` para CEP, que pode começar com zero.
+
+### **Leitura paralela G3
+P: O que se testa em cada camada: bronze, silver e gold?
+R: Na bronze, se chegou e tem as colunas. Na silver, nulos, chaves e formatos. Na gold, se os totais batem com a origem.
+
+### Tabela fato
+P: Como a SCD tipo 2 guarda uma mudança de endereço?
+R: Fecha a versão atual com a data do fim e cria uma linha nova com o endereço novo. A venda antiga continua ligada ao endereço antigo.
+
+### Criar e alterar dados
+P: Por que `CHECK (preco > 0)` não basta para garantir que há preço?
+R: O `CHECK` aceita `NULL`, porque "não sei" não é falso. Acrescente `NOT NULL`.
+
+## Semana 24
+
+### `EXPLAIN`
+P: Qual é o cuidado com `EXPLAIN ANALYZE` em um `DELETE`?
+R: Ele executa de verdade e apaga. Rode dentro de uma transação e termine com `ROLLBACK`.
+
+### Índices
+P: Por que não criar índice em todas as colunas?
+R: Cada um ocupa espaço e atrasa as gravações. E o banco ignora o índice quando a consulta traz boa parte da tabela.
+
+### Carga incremental
+P: Como saber se uma carga é idempotente?
+R: Rode duas vezes com o mesmo lote e compare a contagem e a soma. Nada pode mudar.
+
+### Transações
+P: O programa caiu entre o débito e o crédito de uma transferência. O que salva o dinheiro?
+R: Os dois comandos na mesma transação. Sem o `COMMIT`, o banco desfaz tudo.

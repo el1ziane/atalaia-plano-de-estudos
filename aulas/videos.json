@@ -36,6 +36,29 @@
   "publicado": "31 de mar. de 2020",
   "visualizacoes": 30111
  },
+ "0c-uDB_hiZA": {
+  "ano": 2024,
+  "canal": "Artigo Tech",
+  "curtidas": 10,
+  "publicado": "12 de set. de 2024",
+  "visualizacoes": 138
+ },
+ "1COGnFy0UMU": {
+  "ano": 2026,
+  "canal": "Alberto Gaytan",
+  "curtidas": 23,
+  "idioma": "en",
+  "publicado": "7 de mai. de 2026",
+  "visualizacoes": 781
+ },
+ "1JswR_4XUdU": {
+  "ano": 2026,
+  "canal": "SleekData",
+  "curtidas": 90,
+  "idioma": "en",
+  "publicado": "23 de abr. de 2026",
+  "visualizacoes": 6448
+ },
  "31llNGKWDdo": {
   "ano": 2017,
   "canal": "Curso em Vídeo",
@@ -44,6 +67,13 @@
   "publicado": "3 de abr. de 2017",
   "visualizacoes": 5418159
  },
+ "5gILJVRVdIs": {
+  "ano": 2023,
+  "canal": "Tiago Linhares",
+  "curtidas": 27,
+  "publicado": "25 de fev. de 2023",
+  "visualizacoes": 1514
+ },
  "6FS0I4CUbK4": {
   "ano": 2020,
   "canal": "Bóson Treinamentos",
@@ -51,6 +81,21 @@
   "motivo": "o git revert não mudou, e não achei um mais novo em português só sobre ele",
   "publicado": "6 de fev. de 2020",
   "visualizacoes": 25879
+ },
+ "6M-jFECiHog": {
+  "ano": 2023,
+  "canal": "Hashtag Programação",
+  "curtidas": 3985,
+  "publicado": "30 de out. de 2023",
+  "visualizacoes": 109338
+ },
+ "6VaX68aAztg": {
+  "ano": 2020,
+  "canal": "Inovação com dados em nuvem",
+  "curtidas": 279,
+  "motivo": "a modelagem dimensional é a mesma, e os outros que achei em português eram presos a uma ferramenta",
+  "publicado": "21 de dez. de 2020",
+  "visualizacoes": 5753
  },
  "6WTl_AFDDcE": {
   "ano": 2026,
@@ -65,6 +110,13 @@
   "curtidas": 767,
   "publicado": "12 de fev. de 2024",
   "visualizacoes": 7936
+ },
+ "7dw7D6j8TzI": {
+  "ano": 2025,
+  "canal": "Paulo Cordeiro | Governança de Dados e IA",
+  "curtidas": 48,
+  "publicado": "5 de jun. de 2025",
+  "visualizacoes": 1572
  },
  "7id535KPHK8": {
   "ano": 2025,
@@ -88,6 +140,20 @@
   "idioma": "en",
   "publicado": "29 de mai. de 2025",
   "visualizacoes": 3200
+ },
+ "9YvgXpESeuk": {
+  "ano": 2025,
+  "canal": "Erudio",
+  "curtidas": 12,
+  "publicado": "7 de jun. de 2025",
+  "visualizacoes": 171
+ },
+ "9cAKQWodpvM": {
+  "ano": 2026,
+  "canal": "Stack Mobile",
+  "curtidas": 10947,
+  "publicado": "19 de fev. de 2026",
+  "visualizacoes": 188161
  },
  "Ad6934NXn4A": {
   "ano": 2025,
@@ -126,6 +192,13 @@
   "publicado": "21 de out. de 2021",
   "visualizacoes": 1588
  },
+ "C2WNp2eRF70": {
+  "ano": 2024,
+  "canal": "Iury Rosal (Apoena Stack)",
+  "curtidas": 220,
+  "publicado": "18 de mar. de 2024",
+  "visualizacoes": 4156
+ },
  "CwaHM-KLKC8": {
   "ano": 2021,
   "canal": "Programador Lhama",
@@ -133,6 +206,13 @@
   "motivo": "é curto, direto e bem visto, e o assert não mudou",
   "publicado": "7 de mar. de 2021",
   "visualizacoes": 24563
+ },
+ "DUYnl5CS0Po": {
+  "ano": 2022,
+  "canal": "Programação Dinâmica",
+  "curtidas": 6529,
+  "publicado": "22 de fev. de 2022",
+  "visualizacoes": 100977
  },
  "EV7Idm_mkxo": {
   "ano": 2023,
@@ -163,12 +243,33 @@
   "publicado": "1 de out. de 2024",
   "visualizacoes": 1775
  },
+ "GkMJJkWRgBQ": {
+  "ano": 2022,
+  "canal": "Fabricio Veronez",
+  "curtidas": 706,
+  "publicado": "24 de mar. de 2022",
+  "visualizacoes": 10216
+ },
  "HuAc85cLRx0": {
   "ano": 2025,
   "canal": "Otávio Miranda",
   "curtidas": 826,
   "publicado": "11 de jun. de 2025",
   "visualizacoes": 14236
+ },
+ "Iv6pcRV2kZs": {
+  "ano": 2025,
+  "canal": "O Mestre dos Dados",
+  "curtidas": 20,
+  "publicado": "9 de mai. de 2025",
+  "visualizacoes": 264
+ },
+ "JQTaWPEE80w": {
+  "ano": 2023,
+  "canal": "Fabricio Veronez",
+  "curtidas": 381,
+  "publicado": "9 de nov. de 2023",
+  "visualizacoes": 4517
  },
  "Ju2J9cYzKSA": {
   "ano": 2024,
@@ -215,6 +316,13 @@
   "publicado": "26 de jun. de 2019",
   "visualizacoes": 12435
  },
+ "MGhHHuD07Io": {
+  "ano": 2024,
+  "canal": "DATA DT",
+  "curtidas": 65,
+  "publicado": "14 de out. de 2024",
+  "visualizacoes": 8072
+ },
  "MjQCvJmc31A": {
   "ano": 2021,
   "canal": "Eduardo Mendes",
@@ -222,6 +330,13 @@
   "motivo": "é uma segunda opção, longa e a mais vista em português sobre pytest nesta lista",
   "publicado": "7 de jun. de 2021",
   "visualizacoes": 34372
+ },
+ "Nf3PXc3GVaI": {
+  "ano": 2023,
+  "canal": "Ronan Vico",
+  "curtidas": 259,
+  "publicado": "8 de ago. de 2023",
+  "visualizacoes": 4834
  },
  "NpfwjtYfNTM": {
   "ano": 2026,
@@ -267,6 +382,15 @@
   "publicado": "4 de jul. de 2025",
   "visualizacoes": 7896
  },
+ "P7EUFtjeAmI": {
+  "ano": 2021,
+  "canal": "Hussein Nasser",
+  "curtidas": 1049,
+  "idioma": "en",
+  "motivo": "o jeito de ler um plano não mudou, e os mais novos que achei tinham poucas visualizações",
+  "publicado": "17 de mar. de 2021",
+  "visualizacoes": 35166
+ },
  "PGAOqAWuwC0": {
   "ano": 2022,
   "canal": "Eduardo Mendes",
@@ -281,6 +405,13 @@
   "idioma": "en",
   "publicado": "9 de abr. de 2023",
   "visualizacoes": 565
+ },
+ "QEY4BsW1GoA": {
+  "ano": 2025,
+  "canal": "Leonardo Zamariola",
+  "curtidas": 229,
+  "publicado": "2 de set. de 2025",
+  "visualizacoes": 3242
  },
  "QXwefd3z8IU": {
   "ano": 2024,
@@ -312,6 +443,13 @@
   "publicado": "1 de out. de 2022",
   "visualizacoes": 2709
  },
+ "S9EFegGpQ8E": {
+  "ano": 2026,
+  "canal": "Techt4lks",
+  "curtidas": 45,
+  "publicado": "18 de jun. de 2026",
+  "visualizacoes": 922
+ },
  "SBV5QxoNUkw": {
   "ano": 2022,
   "canal": "I love Python",
@@ -325,6 +463,14 @@
   "curtidas": 2018,
   "publicado": "5 de set. de 2022",
   "visualizacoes": 26299
+ },
+ "TOFZQ5wm1UI": {
+  "ano": 2020,
+  "canal": "DesCOMPlica, Oliba!",
+  "curtidas": 4889,
+  "motivo": "as formas normais não mudam, e a aula é bem vista e bem aprovada",
+  "publicado": "22 de jun. de 2020",
+  "visualizacoes": 100109
  },
  "UCOJWSnKCT0": {
   "ano": 2019,
@@ -342,6 +488,13 @@
   "publicado": "13 de abr. de 2020",
   "visualizacoes": 19825
  },
+ "VRPsBvN4hyY": {
+  "ano": 2022,
+  "canal": "Programação Dinâmica",
+  "curtidas": 2097,
+  "publicado": "7 de abr. de 2022",
+  "visualizacoes": 30730
+ },
  "Vw6gLypRKmY": {
   "ano": 2017,
   "canal": "Curso em Vídeo",
@@ -358,12 +511,27 @@
   "publicado": "19 de jul. de 2025",
   "visualizacoes": 732
  },
+ "WXufalEBaII": {
+  "ano": 2021,
+  "canal": "DesCOMPlica, Oliba!",
+  "curtidas": 244,
+  "motivo": "foi o mais completo que achei em português sobre datas no PostgreSQL, e essas funções não mudaram",
+  "publicado": "28 de jan. de 2021",
+  "visualizacoes": 6901
+ },
  "XGtNomRje6o": {
   "ano": 2026,
   "canal": "Leandro Hirt",
   "curtidas": 342,
   "publicado": "19 de abr. de 2026",
   "visualizacoes": 7255
+ },
+ "XXT8GOdnLmY": {
+  "ano": 2022,
+  "canal": "Programação Dinâmica",
+  "curtidas": 1795,
+  "publicado": "4 de ago. de 2022",
+  "visualizacoes": 21414
  },
  "Y6D2XaFV3Cc": {
   "ano": 2024,
@@ -429,6 +597,13 @@
   "publicado": "26 de out. de 2026",
   "visualizacoes": 285
  },
+ "eIkNcP8KMfM": {
+  "ano": 2024,
+  "canal": "datalib - Banco, Ciência e Engenharia de Dados, IA",
+  "curtidas": 5,
+  "publicado": "21 de nov. de 2024",
+  "visualizacoes": 199
+ },
  "ecXzb6az1rg": {
   "ano": 2025,
   "canal": "Microsoft Reactor",
@@ -465,6 +640,14 @@
   "motivo": "a sintaxe não mudou, e a aprovação é alta: 311 curtidas em 2 mil visualizações",
   "publicado": "15 de jun. de 2021",
   "visualizacoes": 2527
+ },
+ "fTcx4jY2iu0": {
+  "ano": 2026,
+  "canal": "The Data and AI Guy",
+  "curtidas": 116,
+  "idioma": "en",
+  "publicado": "28 de ago. de 2026",
+  "visualizacoes": 6170
  },
  "fYEQ1hH87Io": {
   "ano": 2024,
@@ -552,6 +735,13 @@
   "publicado": "22 de nov. de 2023",
   "visualizacoes": 1979
  },
+ "kkYpqKZ4dUU": {
+  "ano": 2023,
+  "canal": "Statplace",
+  "curtidas": 33,
+  "publicado": "18 de mai. de 2023",
+  "visualizacoes": 1311
+ },
  "lGRPOiO_4_A": {
   "ano": 2025,
   "canal": "Eduardo Mendes",
@@ -636,6 +826,14 @@
   "publicado": "24 de abr. de 2019",
   "visualizacoes": 253290
  },
+ "sbIT5UXTEg8": {
+  "ano": 2017,
+  "canal": "Bóson Treinamentos",
+  "curtidas": 11524,
+  "motivo": "o conceito de chave não mudou, e a aula tem 11 mil curtidas",
+  "publicado": "31 de ago. de 2017",
+  "visualizacoes": 207735
+ },
  "sowW5RgMjqA": {
   "ano": 2020,
   "canal": "Alura",
@@ -643,6 +841,14 @@
   "motivo": "o conceito de rebase não mudou, e a explicação da Alura vai direto a ele",
   "publicado": "30 de nov. de 2020",
   "visualizacoes": 17278
+ },
+ "uxR7xyHMR0A": {
+  "ano": 2020,
+  "canal": "Aprendiz Moderno",
+  "curtidas": 340,
+  "motivo": "as funções de janela são as mesmas, e não achei um mais novo em português dedicado a elas",
+  "publicado": "22 de set. de 2020",
+  "visualizacoes": 6569
  },
  "vvAnhZ4Mo34": {
   "ano": 2024,
@@ -716,6 +922,13 @@
   "curtidas": 50,
   "publicado": "2 de jun. de 2025",
   "visualizacoes": 534
+ },
+ "zUkPNun2wlM": {
+  "ano": 2022,
+  "canal": "Wallace Camargo",
+  "curtidas": 131,
+  "publicado": "6 de mar. de 2022",
+  "visualizacoes": 3737
  },
  "zUwZNb5Vc1U": {
   "ano": 2022,
