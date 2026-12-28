@@ -358,3 +358,32 @@
   opacity: 0.5;
   cursor: default;
 }
+
+/* Cartão da revisão */
+.cartao {
+  max-width: 34rem;
+  padding: 1rem 1.2rem;
+  border-radius: 0.5rem;
+  background: var(--campo);
+  color: var(--tinta);
+}
+
+.md-typeset .cartao h2 {
+  margin: 0.2rem 0 0.6rem;
+  font-size: 1rem;
+}
+
+.md-typeset .cartao-nota {
+  margin: 0;
+  font-size: 0.7rem;
+}
+
+.cartao-resposta {
+  margin-top: 0.8rem;
+  outline: none;
+}
+
+.cartao-botoes {
+  display: flex;
+  gap: 0.6rem;
+}

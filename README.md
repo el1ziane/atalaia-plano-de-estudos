@@ -27,6 +27,7 @@ Este é o plano que estou seguindo para aprender a programar e construir o **Ata
 - 🎓 Curso opcional com explicações, vídeos, leituras e laboratórios (semanas 1 a 10 no ar)
 - ✅ Caixa para marcar cada tópico e exercício, com horas e meses que faltam no topo
 - ☁️ Progresso salvo na branch `progresso` por uma GitHub Action, a partir de uma issue aberta pela conta dona do repositório
+- 🔁 Revisão espaçada: cada tópico concluído volta como pergunta 2, 7, 21 e 60 dias depois
 - 🔎 Busca em português
 - 📚 Glossário e colas rápidas para quem está começando
 - 🌗 Tema claro e escuro

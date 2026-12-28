@@ -131,6 +131,121 @@
     return { total: total, prontos: prontos, semanas: semanasTotal, semanasProntas: semanasProntas };
   }
 
+  // ---------- Revisão espaçada ----------
+  // Um tópico concluído volta depois de 2, 7, 21 e 60 dias. Se a pessoa
+  // esqueceu, ele volta para a primeira etapa.
+  var INTERVALOS = [2, 7, 21, 60];
+  var POR_SESSAO = 10;
+
+  function somarDias(data, dias) {
+    var p = data.split("-").map(Number);
+    var d = new Date(Date.UTC(p[0], p[1] - 1, p[2] + dias));
+    return d.toISOString().slice(0, 10);
+  }
+
+  // Tópicos concluídos que ainda têm revisão marcada, do mais antigo ao mais novo.
+  function revisoes(trilhas, feitas) {
+    var lista = [];
+    trilhas.forEach(function (t) {
+      t.semanas.forEach(function (s) {
+        s.topicos.forEach(function (item) {
+          var feito = feitas[item] || feitas[s.id];
+          if (!feito) return;
+          var guardado = String(feitas["revisao:" + item] || feito + ":0").split(":");
+          var etapa = Number(guardado[1]);
+          if (etapa < INTERVALOS.length) lista.push({ item: item, etapa: etapa, quando: somarDias(guardado[0], INTERVALOS[etapa]) });
+        });
+      });
+    });
+    return lista.sort(function (a, b) { return a.quando < b.quando ? -1 : a.quando > b.quando ? 1 : 0; });
+  }
+
+  function paraHoje(lista) {
+    var dia = hoje();
+    return lista.filter(function (r) { return r.quando <= dia; });
+  }
+
+  // Texto do plano com `código`, sem interpretar HTML.
+  function comCodigo(tag, texto) {
+    var e = criar(tag);
+    texto.split("`").forEach(function (parte, i) {
+      e.appendChild(i % 2 ? criar("code", "", parte) : document.createTextNode(parte));
+    });
+    return e;
+  }
+
+  function dataCurta(data) { return data.split("-").reverse().join("/"); }
+
+  function paginaDeRevisao(trilhas) {
+    var alvo = document.getElementById("painel-revisao");
+    if (!alvo) return Promise.resolve();
+    return fetch(BASE + "assets/revisao.json").then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (cartoes) {
+      var respondidas = 0;
+
+      function responder(r, lembrou) {
+        var dados = ler();
+        dados["revisao:" + r.item] = hoje() + ":" + (lembrou ? r.etapa + 1 : 0);
+        gravar(dados);
+        respondidas += 1;
+        desenhar(trilhas);
+        mostrarNuvem();
+        proxima();
+      }
+
+      function fim(lista) {
+        var texto = respondidas ? "Pronto por hoje: " + plural(respondidas, "revisão feita", "revisões feitas") + "." : "Nada para revisar hoje.";
+        texto += lista.length ? " A próxima é em " + dataCurta(lista[0].quando) + "." : " Os tópicos aparecem aqui 2 dias depois de você marcá-los como concluídos.";
+        alvo.replaceChildren(criar("p", "", texto));
+      }
+
+      function proxima(continuar) {
+        var lista = revisoes(trilhas, ler()), vencidas = paraHoje(lista);
+        if (!vencidas.length) return fim(lista);
+        if (respondidas && respondidas % POR_SESSAO === 0 && !continuar) {
+          var mais = criar("button", "md-button", "Continuar");
+          mais.type = "button";
+          mais.addEventListener("click", function () { proxima(true); });
+          alvo.replaceChildren(
+            criar("p", "", "Você já fez " + respondidas + ". " + (vencidas.length === 1 ? "Falta 1, que pode" : "Faltam " + vencidas.length + ", que podem") + " esperar até amanhã."), mais);
+          return;
+        }
+        var r = vencidas[0], c = cartoes[r.item];
+        var cartao = criar("div", "cartao");
+        cartao.appendChild(criar("p", "cartao-nota", "Semana " + c.semana + ", revisão " + (r.etapa + 1) + " de " + INTERVALOS.length + ". " + (vencidas.length === 1 ? "É a última de hoje." : "Restam " + vencidas.length + " hoje.")));
+        cartao.appendChild(comCodigo("h2", c.topico));
+        cartao.appendChild(comCodigo("p", c.pergunta || "Explique este tópico em voz alta, com um exemplo, sem consultar nada."));
+        var ver = criar("button", "md-button md-button--primary", c.resposta ? "Ver a resposta" : "Já expliquei");
+        ver.type = "button";
+        cartao.appendChild(ver);
+        ver.addEventListener("click", function () {
+          ver.remove();
+          var resposta = criar("div", "cartao-resposta");
+          resposta.setAttribute("tabindex", "-1");
+          resposta.appendChild(comCodigo("p", c.resposta || "Confira na página da semana se faltou algo importante."));
+          var link = criar("a", "", "Rever a semana " + c.semana);
+          link.href = BASE + c.url;
+          resposta.appendChild(link);
+          cartao.appendChild(resposta);
+          var botoes = criar("p", "cartao-botoes");
+          [["Lembrei", true, " md-button--primary"], ["Esqueci", false, ""]].forEach(function (b) {
+            var botao = criar("button", "md-button" + b[2], b[0]);
+            botao.type = "button";
+            botao.addEventListener("click", function () { responder(r, b[1]); });
+            botoes.appendChild(botao);
+          });
+          cartao.appendChild(botoes);
+          resposta.focus();
+        });
+        alvo.replaceChildren(cartao);
+      }
+
+      proxima();
+    }).catch(function () { alvo.textContent = "Não foi possível carregar a revisão. Recarregue a página."; });
+  }
+
   function numero(n) { return n.toLocaleString("pt-BR"); }
 
   function plural(n, um, varios) { return numero(n) + " " + (n === 1 ? um : varios); }
@@ -200,6 +315,12 @@
       linha.appendChild(link);
     } else {
       linha.appendChild(criar("span", "", "Plano concluído. Parabéns!"));
+    }
+    var vencidas = paraHoje(revisoes(trilhas, feitas)).length;
+    if (vencidas) {
+      var revisar = criar("a", "", plural(vencidas, "tópico", "tópicos") + " para revisar hoje");
+      revisar.href = BASE + "revisao/";
+      linha.appendChild(revisar);
     }
     partes.push(linha);
     alvo.replaceChildren.apply(alvo, partes);
@@ -341,7 +462,7 @@
       var dados = ler();
       if (dados[id]) {
         delete dados[id];
-        ids.forEach(function (i) { delete dados[i]; });
+        ids.forEach(function (i) { delete dados[i]; delete dados["revisao:" + i]; });
         salvar(dados);
       } else {
         dados[id] = hoje();
@@ -368,6 +489,7 @@
           if (dados[id]) ids.forEach(function (i) { dados[i] = dados[i] || dados[id]; });
           delete dados[id];
           delete dados[item];
+          delete dados["revisao:" + item];
         }
         salvar(dados);
       });
@@ -392,10 +514,13 @@
     opcionais.addEventListener("change", mudar);
   }
 
+  var mostrarNuvem = function () {}; // trocada quando a página tem o painel
+
   function painelDoGitHub(trilhas) {
     var aviso = document.getElementById("nuvem-aviso");
     if (!aviso) return;
-    var salvar = document.getElementById("nuvem-salvar");
+    var salvar = document.getElementById("nuvem-salvar"), carregar = document.getElementById("nuvem-ler");
+    mostrarNuvem = mostrar;
 
     function mostrar(texto) {
       var n = pendencias().length;
@@ -409,7 +534,7 @@
       salvarNoGitHub("marcações de " + hoje().split("-").reverse().join("/"));
       mostrar("Envie a issue no GitHub. Em até 5 minutos o progresso aparece como salvo.");
     });
-    document.getElementById("nuvem-ler").addEventListener("click", function () {
+    if (carregar) carregar.addEventListener("click", function () {
       lerDoGitHub().then(function () { desenhar(trilhas); mostrar(); }, function () {
         mostrar("Não foi possível ler o GitHub agora. Nada foi alterado.");
       });
@@ -425,7 +550,7 @@
     trilhas.forEach(function (t) {
       t.semanas.forEach(function (s) {
         conhecidas[s.id] = true;
-        Object.keys(s.itens).forEach(function (i) { conhecidas[i] = true; });
+        Object.keys(s.itens).forEach(function (i) { conhecidas[i] = conhecidas["revisao:" + i] = true; });
       });
     });
 
@@ -446,7 +571,7 @@
       }
       var limpos = {};
       Object.keys(dados).forEach(function (id) {
-        if (conhecidas[id] && /^\d{4}-\d{2}-\d{2}$/.test(dados[id])) limpos[id] = dados[id];
+        if (conhecidas[id] && (id.startsWith("revisao:") ? /^\d{4}-\d{2}-\d{2}:[0-4]$/ : /^\d{4}-\d{2}-\d{2}$/).test(dados[id])) limpos[id] = dados[id];
       });
       gravar(limpos);
       desenhar(trilhas);
@@ -471,6 +596,7 @@
       desenhar(trilhas);
       copiaDeSeguranca(trilhas);
       painelDoGitHub(trilhas);
+      return paginaDeRevisao(trilhas);
     })
     .catch(function () {
       var painel = document.getElementById("painel-progresso");

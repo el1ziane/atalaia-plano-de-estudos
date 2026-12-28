@@ -53,6 +53,8 @@ REFERENCIAS = {
 
 paginas: dict[str, str] = {}
 aulas: dict[str, dict] = {}
+revisao: dict[str, dict] = {}
+perguntas: dict[int, list] = {}
 
 
 # ---------- Ajudantes de texto ----------
@@ -214,6 +216,35 @@ def paginas_do_curso(trilhas):
     return menu
 
 
+# ---------- Revisão espaçada ----------
+
+def ler_perguntas():
+    """Lê aulas/revisao.md e devolve {semana: [(começo do tópico, pergunta, resposta)]}."""
+    texto = (AULAS / "revisao.md").read_text(encoding="utf-8")
+    saida = {}
+    for titulo, corpo in dividir(texto, 2)[1:]:
+        saida[int(titulo.removeprefix("Semana "))] = [
+            (topico, re.search(r"(?m)^P: (.+)$", c)[1], re.search(r"(?m)^R: (.+)$", c)[1])
+            for topico, c in dividir(corpo, 3)[1:]
+        ]
+    return saida
+
+
+def cartoes_da_semana(topicos, escritas, numero, url):
+    """Um cartão de revisão por tópico, com a pergunta escrita ou uma geral."""
+    sobras = list(escritas)
+    for chave, texto in topicos.items():
+        cartao = {"topico": re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", texto).replace("**", ""), "semana": numero, "url": url}
+        for item in sobras:
+            if texto.startswith(item[0]):
+                cartao |= {"pergunta": item[1], "resposta": item[2]}
+                sobras.remove(item)
+                break
+        revisao[chave] = cartao
+    if sobras:
+        raise PluginError(f"revisao.md, semana {numero}: tópico não encontrado no plano: {sobras[0][0]}")
+
+
 # ---------- Itens que dá para marcar ----------
 
 def repartir(total, partes):
@@ -224,7 +255,7 @@ def repartir(total, partes):
 
 def marcar_itens(corpo, nome, semanas):
     """Põe uma caixa em cada tópico e exercício. Devolve o texto e os minutos por item."""
-    itens = {}
+    itens, topicos = {}, {}
 
     def caixa(texto, minutos):
         codigo = hashlib.sha1(texto.encode()).hexdigest()[:8]
@@ -246,7 +277,10 @@ def marcar_itens(corpo, nome, semanas):
 
         def trocar(m):
             tempo = MINUTOS_PARALELA if "paralela" in m[2] else next(tempos)
-            return m[1] + caixa(m[2], tempo)
+            texto_marcado = caixa(m[2], tempo)
+            if ancora == "topicos":
+                topicos[next(reversed(itens))] = m[2]
+            return m[1] + texto_marcado
 
         return texto[:inicio] + re.sub(padrao, trocar, trecho) + texto[fim:]
 
@@ -257,7 +291,7 @@ def marcar_itens(corpo, nome, semanas):
         f"- {caixa('Publiquei o projeto no Git', MINUTOS['projeto'] * semanas)}\n"
         f"- {caixa('Escrevi no diário de estudos e revisei a semana', MINUTOS['revisao'] * semanas)}\n"
     )
-    return corpo, itens, fechamento
+    return corpo, itens, fechamento, topicos
 
 
 # ---------- Páginas de trilhas e semanas ----------
@@ -281,7 +315,7 @@ def pagina_da_semana(titulo, corpo, trilha):
     corpo = re.sub(r"(?m)^\*\*Checkpoint:\*\* (.*)$", r'!!! success "Checkpoint da trilha"\n    \1', corpo)
     corpo = re.sub(r"(?m)^\*\*Post no blog:\*\* (.*)$", r'!!! note "Post no blog"\n    \1', corpo)
 
-    corpo, itens, fechamento = marcar_itens(corpo, nome, fim - inicio + 1)
+    corpo, itens, fechamento, topicos = marcar_itens(corpo, nome, fim - inicio + 1)
     aula = ler_aula(nome)
     if aula:
         aulas[nome] = aula
@@ -298,8 +332,9 @@ def pagina_da_semana(titulo, corpo, trilha):
     corpo = limpar(corpo) + fechamento + f'\n\n<div class="concluir" data-semana="{nome}"></div>'
     caminho = f"trilhas/{codigo.lower()}/{nome}.md"
     criar(caminho, f"{rotulo}: {tema}", corpo, simples[1], topo)
+    cartoes_da_semana(topicos, perguntas.get(inicio, []), inicio, caminho[:-3] + "/")
     trilha["semanas"].append(
-        {"id": nome, "rotulo": rotulo, "tema": tema, "url": caminho[:-3] + "/", "inicio": inicio, "fim": fim, "itens": itens}
+        {"id": nome, "rotulo": rotulo, "tema": tema, "url": caminho[:-3] + "/", "inicio": inicio, "fim": fim, "itens": itens, "topicos": list(topicos)}
     )
     return {f"{inicio}. {tema}" if inicio == fim else f"{inicio}–{fim}. {tema}": caminho}
 
@@ -342,6 +377,9 @@ def pagina_da_trilha(titulo, corpo):
 def montar():
     paginas.clear()
     aulas.clear()
+    revisao.clear()
+    perguntas.clear()
+    perguntas.update(ler_perguntas())
     secoes = {t: c for t, c in dividir(PLANO.read_text(encoding="utf-8"), 2) if t}
 
     def pegar(comeco):
@@ -394,6 +432,7 @@ def montar():
     criar("apoio/conectores.md", "Lista de conectores", subir_titulos(pegar("Apêndice B")))
 
     # Usado pela barra de progresso (docs/assets/js/progresso.js)
+    paginas["assets/revisao.json"] = json.dumps(revisao, ensure_ascii=False)
     paginas["assets/trilhas.json"] = json.dumps(trilhas, ensure_ascii=False)
 
     menu_fases = [{nome: menu_trilhas[a : b + 1]} for nome, a, b in FASES]
@@ -402,6 +441,7 @@ def montar():
         {"Comece aqui": ["comece/como-ler.md", "comece/preparar-computador.md", "comece/regras.md", "comece/guia-git.md", "comece/blog-e-carreira.md"]},
         {"Trilhas": ["trilhas/index.md", *menu_fases, "trilhas/paralelas.md"]},
         {"Curso": paginas_do_curso(trilhas)},
+        {"Revisão": "revisao.md"},
         {"Meu progresso": "progresso.md"},
         {"O projeto": menu_projeto},
         {"Apoio": ["apoio/glossario.md", "apoio/colas.md", "apoio/semana-31.md", "apoio/conectores.md"]},
