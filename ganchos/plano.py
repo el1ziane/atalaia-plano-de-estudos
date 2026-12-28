@@ -202,6 +202,8 @@ def ler_aula(nome):
             corpo = texto
             continue
         videos = re.findall(r"(?m)^- 🎬 (.*)$", texto)
+        if any(not v.strip() or v.strip() == "VIDEO" for v in videos):
+            raise PluginError(f"{arquivo.name}: vídeo por escolher em '{titulo}'")
         leituras = re.findall(r"(?m)^- 📄 (.*)$", texto)
         if "Laboratório" in titulo or titulo.startswith("🗼"):
             ancora = "sua-vez" if titulo.startswith("🗼") else "laboratorio"

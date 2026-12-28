@@ -795,3 +795,127 @@ R: 2.0.0. Mudar o nome de um campo quebra os arquivos que as pessoas já têm.
 ### **Leitura paralela G10
 P: Quais são os quatro princípios do data mesh?
 R: Domínios donos dos dados, dado como produto, plataforma self-service e governança federada.
+
+## Semana 39
+
+### Média
+P: Por que a mediana é chamada de robusta?
+R: Porque um valor enorme quase não a muda. Ele puxa a média, mas a mediana é só quem está no meio da fila.
+
+### Desvio-padrão
+P: Duas ferramentas deram desvios-padrão diferentes para os mesmos 3 números. Qual a causa provável?
+R: Uma divide por n (todos os dados) e a outra por n − 1 (amostra).
+
+### Quantis
+P: O percentil 99 do tempo de espera é 40 segundos. O que isso quer dizer?
+R: Que 1 em cada 100 esperas passa de 40 segundos. A média esconde essas pessoas.
+
+### Notebooks Jupyter
+P: O que fazer com um notebook antes de publicar? Por quê?
+R: Rodar tudo do zero, porque a tela pode mostrar o resultado de uma célula que mudou ou já foi apagada.
+
+### Gráficos para entender
+P: Que formato de dados o gráfico de caixa esconde?
+R: Dois montes. O histograma mostra.
+
+### Probabilidade, amostra
+P: A correlação entre duas colunas deu zero. Elas não têm relação?
+R: Podem ter. A correlação só enxerga linha reta. Olhe o gráfico.
+
+## Semana 40
+
+### Outliers
+P: Por que o z-score com limite 3 nunca aponta nada em uma tabela de 10 linhas?
+R: Porque o próprio valor estranho aumenta o desvio-padrão. Com 10 linhas, a nota não passa de 3.
+
+### **Prática paralela P1
+P: O que está errado na pergunta "você usaria esta ferramenta"?
+R: Ela pede um palpite sobre o futuro, e as pessoas são gentis. Pergunte sobre a última vez em que o problema aconteceu.
+
+## Semana 41
+
+### Treino/teste
+P: Por que não avaliar o modelo com os mesmos dados do treino?
+R: Porque ele pode só ter decorado. É dar a prova com o gabarito na mão.
+
+### Métricas
+P: Um detector de fraude acerta 99%. Por que isso pode não valer nada?
+R: Se só 1% é fraude, dizer "não é" para tudo acerta 99%. Olhe precisão e revocação.
+
+### Risco de vazamento
+P: O que é vazamento de dados em um modelo?
+R: Quando o treino usa uma informação que não existiria na hora de prever. A nota sobe e é falsa.
+
+### Preparar dados
+P: Além de organizar, de que o Pipeline protege?
+R: Do vazamento: cada passo do preparo aprende só com o treino.
+
+### Validação cruzada
+P: Por que não embaralhar os dias ao validar uma previsão de vendas?
+R: Porque o modelo treinaria com o futuro para adivinhar o passado.
+
+## Semana 42
+
+### Isolation Forest
+P: Qual a ideia do Isolation Forest em uma frase?
+R: Cortes sorteados separam rápido as linhas raras; quem fica sozinho cedo é suspeito.
+
+### LOF
+P: Por que ajustar a escala das colunas antes do LOF?
+R: Porque ele usa distância. A coluna com números maiores dominaria a conta.
+
+### Reduzir dimensões
+P: Os dois primeiros componentes do PCA guardam 98% da variação. As anomalias aparecem neles?
+R: Nem sempre. Podem estar justo nos 2% que sobraram, onde os dados normais quase não variam.
+
+## Semana 43
+
+### Séries temporais
+P: Por que comparar a terça com as últimas terças, e não com a média de todos os dias?
+R: Porque a semana tem ritmo. O que é normal no domingo pode ser um defeito na terça.
+
+## Semana 44
+
+### Pontos de mudança
+P: O que acontece se a multa (`pen`) do `ruptures` for pequena demais?
+R: Ele vê uma mudança em qualquer barulho.
+
+### Drift
+P: O PSI deu 0,2 em cargas de 100 linhas. Os dados mudaram?
+R: Não dá para dizer. Com poucas linhas, o PSI passa de 0,1 mesmo sem mudança nenhuma.
+
+### Teste de hipótese
+P: Com 1 milhão de linhas, o p-valor deu 0,0001. A mudança é importante?
+R: Não necessariamente. Com muitos dados, qualquer diferença mínima é detectada. Olhe o tamanho do efeito.
+
+## Semana 45
+
+### Avaliação sem rótulos
+P: Cite dois jeitos de avaliar um sugestor de testes sem ter a lista certa.
+R: Rodar as sugestões em um período bom que ele não viu, injetar defeitos conhecidos, ou perguntar às pessoas quantas aceitariam.
+
+### Quando o palpite engana
+P: Você viu 1.000 linhas sorteadas sem nenhum vazio. Quantos vazios ainda pode haver?
+R: Até perto de 0,3%, pela regra dos três: 3 dividido por 1.000.
+
+### Do palpite ao produto
+P: O que uma boa sugestão mostra além da regra?
+R: A evidência e em que situação ela estaria errada.
+
+## Semana 46
+
+### Métricas de monitoramento
+P: Por que começar a guardar métricas antes de saber como usar?
+R: Porque custam pouco e o histórico não pode ser criado depois.
+
+### Séries de métricas
+P: Qual a vantagem de uma tabela comprida, com uma linha por medida?
+R: Uma métrica nova não muda o formato da tabela.
+
+### Alertas
+P: Qual o ponto fraco de um limite que se adapta sozinho?
+R: Ele se acostuma. Um problema que continua vira o novo normal, e o alarme se cala.
+
+### Guardar um modelo
+P: Por que não abrir um modelo salvo com `joblib` que veio de um desconhecido?
+R: Porque abrir o arquivo pode executar código.
