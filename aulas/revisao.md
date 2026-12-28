@@ -695,3 +695,103 @@ R: Máquina, versões, tamanho e origem dos dados, número de repetições e que
 ### Streamlit
 P: Por que uma variável comum volta ao valor inicial a cada clique no Streamlit?
 R: Porque o script roda inteiro de novo. Para lembrar, use `st.session_state`.
+
+## Semana 31
+
+### Documentos de decisão
+P: Você mudou de ideia sobre uma decisão já registrada em um ADR aceito. O que faz?
+R: Cria um ADR novo, que substitui o antigo, e liga um ao outro. O antigo não se reescreve, porque ele conta a história.
+
+### Organização de monorepo
+P: Qual a diferença entre monorepo e monólito?
+R: Monorepo é um repositório com vários projetos separados por fronteiras claras. Monólito é um programa só, com tudo misturado.
+
+### Modelo de domínio
+P: Qual a diferença entre "o teste falhou" e "o teste deu erro"?
+R: Falhou: conferiu e os dados estão ruins. Erro: nem conseguiu conferir, por exemplo porque a tabela não existe.
+
+## Semana 32
+
+### Desenho de uma DSL
+P: Por que recusar campos desconhecidos no YAML?
+R: Porque um campo com letra trocada passaria em silêncio, e a pessoa acharia que configurou algo.
+
+### **Leitura paralela G7
+P: Qual a diferença entre o dono e o guardião (steward) de um dado?
+R: O dono responde pelo dado e aprova as regras. O guardião cuida do significado e da qualidade no dia a dia.
+
+## Semana 33
+
+### Jinja e SQLGlot
+P: O SQLGlot traduziu a consulta sem reclamar. Ela está certa?
+R: Não dá para saber. Ele pode gerar uma função que o outro banco não tem. A prova é rodar nos dois e comparar os resultados.
+
+## Semana 34
+
+### Agregações condicionais
+P: Como provar que várias regras rodaram em uma leitura só?
+R: Olhando o plano com `EXPLAIN` e contando quantas vezes a leitura da tabela aparece.
+
+### Custo do `COUNT DISTINCT`
+P: Por que não usar o `approx_count_distinct` para reprovar uma coluna por ter repetidos?
+R: Porque ele erra por volta de 1%. Em uma coluna grande sem nenhuma repetição, ele pode indicar milhares.
+
+### **Leitura paralela G8
+P: Trocar o CPF por um hash anonimiza o dado?
+R: Não. Dá para calcular o hash de todos os CPFs possíveis e descobrir qual é. É pseudonimização, e o dado continua sendo pessoal.
+
+## Semana 35
+
+### Agregações condicionais
+P: Você criou uma regra nova com `@registrar`, em um arquivo novo, e ela não aparece. Qual a causa mais provável?
+R: Ninguém importou o arquivo. O decorador só roda na importação.
+
+### Severidade
+P: Como conferir "até 0,3% de falhas" sem erro de arredondamento e sem dividir por zero?
+R: Com `Decimal` criado a partir do texto e uma multiplicação: `falhas * 100 <= limite * total`.
+
+### Integridade referencial
+P: Por que `NOT IN (SELECT id FROM autores)` é perigoso para achar órfãos?
+R: Se houver um único `NULL` na lista, ele não devolve nada, e o teste passa sempre. Use `ANTI JOIN`.
+
+## Semana 36
+
+### ADBC
+P: O que o ADBC faz de diferente do jeito antigo de ler um banco?
+R: Entrega os dados em colunas, no formato Arrow, sem transformar cada valor em um objeto Python.
+
+### Conectores do DuckDB
+P: Como provar que o filtro rodou no PostgreSQL, e não na sua máquina?
+R: Ligando o registro de consultas do PostgreSQL e lendo o texto que chegou a ele.
+
+### Docker
+P: Para que serve o `healthcheck` no arquivo do Compose?
+R: Para esperar o banco responder antes de começar os testes. Sem ele, o primeiro teste pode chegar cedo demais.
+
+### **Leitura paralela G9
+P: Você quer apagar uma coluna. Que pergunta a linhagem responde?
+R: Quem usa essa coluna, e portanto quem quebraria. É a análise de impacto.
+
+## Semana 37
+
+### Pluggy e entry points
+P: Como o programa principal encontra um plugin sem citar o nome dele?
+R: O plugin deixa um entry point registrado na instalação. O programa lê todos os registros daquele grupo.
+
+## Semana 38
+
+### Formatos de relatório
+P: Por que ligar o `autoescape` no relatório HTML e não nos modelos de SQL?
+R: No HTML, um dado com `<script>` seria executado no navegador. No SQL, ele estragaria os sinais `<` e `>`.
+
+### Modelagem do histórico
+P: Por que gravar uma execução inteira dentro de uma transação?
+R: Para gravar tudo ou nada. Uma execução pela metade daria uma ideia errada dos dados.
+
+### Versionamento semântico
+P: Você corrigiu um bug e, na mesma versão, mudou o nome de um campo do YAML. O projeto está na 1.4.2. Qual a próxima versão?
+R: 2.0.0. Mudar o nome de um campo quebra os arquivos que as pessoas já têm.
+
+### **Leitura paralela G10
+P: Quais são os quatro princípios do data mesh?
+R: Domínios donos dos dados, dado como produto, plataforma self-service e governança federada.

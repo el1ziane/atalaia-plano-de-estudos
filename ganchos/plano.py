@@ -203,8 +203,8 @@ def ler_aula(nome):
             continue
         videos = re.findall(r"(?m)^- 🎬 (.*)$", texto)
         leituras = re.findall(r"(?m)^- 📄 (.*)$", texto)
-        if "Laboratório" in titulo:
-            ancora = "laboratorio"
+        if "Laboratório" in titulo or titulo.startswith("🗼"):
+            ancora = "sua-vez" if titulo.startswith("🗼") else "laboratorio"
         else:
             ancora = f"assunto-{len(assuntos) + 1}"
             if not videos or not leituras:

@@ -10,10 +10,12 @@ Cada aula explica os tópicos de uma semana do plano, com vídeos, leituras e um
 4. Faça o laboratório e publique o repositório.
 5. Volte à semana e marque o que concluiu.
 
+A partir da semana 31 você constrói o Atalaia. As aulas passam a ter a parte "🗼 No `atalaia`: sua vez", com perguntas, testes e pistas, mas **sem a solução pronta**: o motor é seu.
+
 ## De onde vem o conteúdo
 
 - As explicações foram escritas com ajuda de IA e se baseiam nas leituras 📄 de cada assunto, quase sempre a documentação oficial. Se algo parecer diferente, vale a documentação.
-- Os exemplos em Python e em SQL foram executados, e os testes dos laboratórios passam com as soluções mostradas. Os exemplos com Docker e os que dependem de digitação ou da internet tiveram só a escrita conferida.
+- Os exemplos em Python e em SQL foram executados, e os testes dos laboratórios passam com as soluções mostradas ou, a partir da semana 31, com uma solução de conferência que não aparece na aula. Os exemplos com Docker e os que dependem de digitação ou da internet tiveram só a escrita conferida.
 - Os vídeos foram escolhidos por quatro critérios: **assunto, data, visualizações e curtidas**. Ao lado de cada um aparecem o canal, o ano e o público, consultados em dezembro de 2026. Se o vídeo é anterior a 2022, a aula diz por que ele ficou. Quando havia pouca opção sobre um assunto, o mais próximo do tema ganhou do mais visto.
 - Os vídeos não foram assistidos do começo ao fim: a escolha usou título, descrição, capítulos e esses números. Se um link sair do ar ou não ajudar, [abra uma issue](https://github.com/el1ziane/atalaia-plano-de-estudos/issues).
 
