@@ -19,9 +19,25 @@ Em cada semana, marque a caixa de cada tópico e exercício quando terminar. O t
 
 <div id="painel-progresso"><p>Carregando…</p></div>
 
-## Levar para outro computador
+## Salvar no GitHub { #github }
 
-O progresso fica guardado **só neste navegador**. Para não perder, copie o texto abaixo e guarde no seu `estudo-diario`. Em outro computador, cole aqui e clique em **Restaurar**.
+Ao marcar um tópico, um exercício ou a semana, você pode salvar o progresso no repositório na hora ou deixar para depois. O que ficar para depois vai junto no próximo envio. O GitHub abre com o texto pronto, você clica em **Create**, e uma action grava as marcações na branch `progresso`. A issue se fecha sozinha.
+
+Em outro computador, clique em **Carregar do GitHub** uma vez. Daí em diante, o site busca o progresso sozinho ao abrir.
+
+<div class="copia">
+<p>
+<button type="button" class="md-button md-button--primary" id="nuvem-salvar">Salvar no GitHub</button>
+<button type="button" class="md-button" id="nuvem-ler">Carregar do GitHub</button>
+</p>
+<p id="nuvem-aviso" role="status"></p>
+</div>
+
+Só funciona com a conta dona do repositório, e o progresso salvo é público. Quer usar o plano com o seu progresso? Use a cópia manual abaixo.
+
+## Cópia manual
+
+Sem o GitHub, o progresso fica guardado **só neste navegador**. Para não perder, copie o texto abaixo e guarde no seu `estudo-diario`. Em outro computador, cole aqui e clique em **Restaurar**.
 
 <div class="copia">
 <label for="copia-texto">Cópia do progresso</label>

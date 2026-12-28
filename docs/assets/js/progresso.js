@@ -4,6 +4,9 @@
 
   var CHAVE = "atalaia-progresso";
   var CHAVE_RITMO = "atalaia-ritmo";
+  var CHAVE_NUVEM = "atalaia-nuvem"; // última cópia lida do GitHub, quando ligado
+  var REPO = "el1ziane/atalaia-plano-de-estudos";
+  var LIMITE_ENDERECO = 6000; // acima disso, o GitHub recusa o endereço
   var SEMANAS_POR_MES = 365.25 / 12 / 7;
   var FOLGA = 1.2; // o plano reserva 20% de semanas de folga
   // Endereço do site, calculado a partir deste próprio arquivo.
@@ -34,6 +37,70 @@
     var r = lerChave(CHAVE_RITMO);
     var horas = Number(r.horas);
     return { horas: horas >= 1 && horas <= 60 ? horas : 10, opcionais: r.opcionais !== false };
+  }
+
+  // ---------- Cópia no GitHub ----------
+  // O site não tem senha nenhuma: ele abre uma issue preenchida, e uma action
+  // do repositório grava as marcações na branch "progresso".
+
+  function nuvem() {
+    var n = lerChave(CHAVE_NUVEM);
+    return { ligada: n.ligada === true, salvo: n.salvo || {} };
+  }
+
+  // Semana concluída vale por todos os seus itens, então só ela é enviada.
+  function compactar(dados) {
+    var saida = {};
+    Object.keys(dados).forEach(function (id) {
+      var semana = id.split(":")[0];
+      if (id === semana || !dados[semana]) saida[id] = dados[id];
+    });
+    return saida;
+  }
+
+  function pendencias() {
+    var meu = compactar(ler()), salvo = nuvem().salvo, linhas = [];
+    Object.keys(salvo).forEach(function (id) { if (!meu[id]) linhas.push("- " + id); });
+    Object.keys(meu).forEach(function (id) {
+      if (meu[id] !== salvo[id]) linhas.push("+ " + id + " " + meu[id]);
+    });
+    return linhas;
+  }
+
+  function enderecoDaIssue(titulo) {
+    var base = "https://github.com/" + REPO + "/issues/new?title=" + encodeURIComponent("Progresso: " + titulo) + "&body=";
+    var corpo = "";
+    pendencias().some(function (linha) {
+      var maior = corpo + encodeURIComponent(linha + "\n");
+      if (base.length + maior.length > LIMITE_ENDERECO) return true; // o resto vai no próximo envio
+      corpo = maior;
+      return false;
+    });
+    return base + corpo;
+  }
+
+  function salvarNoGitHub(titulo) {
+    gravarChave(CHAVE_NUVEM, { ligada: true, salvo: nuvem().salvo });
+    window.open(enderecoDaIssue(titulo), "_blank", "noopener");
+  }
+
+  // Junta a cópia do GitHub com a deste navegador. O que mudou aqui desde a
+  // última leitura vence; o resto segue o GitHub.
+  function lerDoGitHub() {
+    return fetch("https://raw.githubusercontent.com/" + REPO + "/progresso/progresso.json", { cache: "no-store" })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.json();
+      })
+      .then(function (remoto) {
+        var antes = nuvem().salvo, meu = compactar(ler()), junto = {};
+        Object.keys(Object.assign({}, remoto, meu)).forEach(function (id) {
+          var valor = meu[id] !== antes[id] ? meu[id] : remoto[id];
+          if (valor) junto[id] = valor;
+        });
+        gravarChave(CHAVE_NUVEM, { ligada: true, salvo: remoto });
+        gravar(junto);
+      });
   }
 
   function hoje() {
@@ -202,6 +269,32 @@
     }
   }
 
+  // Pergunta antes de marcar. Chama responder("github" | "aqui" | "").
+  function confirmar(pergunta, detalhe, responder) {
+    var janela = criar("dialog", "confirmar md-typeset");
+    var titulo = criar("h2", "", pergunta);
+    titulo.id = "confirmar-titulo";
+    janela.setAttribute("aria-labelledby", titulo.id);
+    janela.appendChild(titulo);
+    janela.appendChild(criar("p", "", detalhe));
+    janela.appendChild(criar("p", "confirmar-nota", "Ao salvar, o GitHub abre com o texto pronto e você clica em Create. Só vale para a conta dona do repositório, e o progresso salvo é público. O que ficar para depois vai junto no próximo envio."));
+    var botoes = criar("div", "confirmar-botoes");
+    [["github", "Marcar e salvar no GitHub", "md-button md-button--primary"],
+     ["aqui", "Marcar e salvar depois", "md-button"],
+     ["", "Ainda não", "md-button"]].forEach(function (b) {
+      var botao = criar("button", b[2], b[1]);
+      botao.type = "button";
+      // A resposta sai no próprio clique, para o navegador não bloquear a nova aba.
+      botao.addEventListener("click", function () { janela.close(); responder(b[0]); });
+      botoes.appendChild(botao);
+    });
+    janela.appendChild(botoes);
+    janela.addEventListener("close", function () { janela.remove(); });
+    janela.addEventListener("cancel", function () { responder(""); }); // tecla Esc
+    document.body.appendChild(janela);
+    janela.showModal();
+  }
+
   function paginaDaSemana(trilhas) {
     var alvo = document.querySelector(".concluir");
     if (!alvo) return;
@@ -226,6 +319,17 @@
           : "Marque cada item acima conforme terminar.";
     }
 
+    function perguntar(pergunta, detalhe, titulo, dados) {
+      confirmar(pergunta, detalhe, function (escolha) {
+        if (!escolha) {
+          salvar(ler()); // devolve as caixas ao que estava guardado
+          return;
+        }
+        salvar(dados);
+        if (escolha === "github") salvarNoGitHub(titulo);
+      });
+    }
+
     function salvar(dados) {
       var deu = gravar(dados);
       desenhar(trilhas);
@@ -238,11 +342,14 @@
       if (dados[id]) {
         delete dados[id];
         ids.forEach(function (i) { delete dados[i]; });
+        salvar(dados);
       } else {
         dados[id] = hoje();
         ids.forEach(function (i) { dados[i] = dados[i] || dados[id]; });
+        perguntar("Concluir a " + semana.rotulo.toLowerCase() + "?",
+          "Todos os tópicos, os exercícios e o projeto ficam marcados.",
+          semana.rotulo + " concluída", dados);
       }
-      salvar(dados);
     });
 
     document.querySelectorAll(".feito").forEach(function (caixa) {
@@ -250,7 +357,12 @@
         var dados = ler(), item = caixa.dataset.item;
         if (caixa.checked) {
           dados[item] = hoje();
-          if (ids.every(function (i) { return dados[i]; })) dados[id] = hoje();
+          var fechou = ids.every(function (i) { return dados[i]; });
+          if (fechou) dados[id] = hoje();
+          perguntar("Você concluiu este item?",
+            caixa.parentElement.textContent.trim() + (fechou ? " (é o último: a semana fica concluída)" : ""),
+            fechou ? semana.rotulo + " concluída" : "item da " + semana.rotulo.toLowerCase(), dados);
+          return;
         } else {
           // Semana marcada antes de existirem itens: preserva os outros.
           if (dados[id]) ids.forEach(function (i) { dados[i] = dados[i] || dados[id]; });
@@ -278,6 +390,31 @@
     campo.addEventListener("input", mudar);
     campo.addEventListener("blur", function () { campo.value = ritmo().horas; });
     opcionais.addEventListener("change", mudar);
+  }
+
+  function painelDoGitHub(trilhas) {
+    var aviso = document.getElementById("nuvem-aviso");
+    if (!aviso) return;
+    var salvar = document.getElementById("nuvem-salvar");
+
+    function mostrar(texto) {
+      var n = pendencias().length;
+      aviso.textContent = texto || (!nuvem().ligada
+        ? "A cópia no GitHub está desligada neste navegador."
+        : n ? "Há " + plural(n, "mudança", "mudanças") + " ainda não salvas no GitHub." : "Tudo salvo no GitHub.");
+      salvar.disabled = !n;
+    }
+
+    salvar.addEventListener("click", function () {
+      salvarNoGitHub("marcações de " + hoje().split("-").reverse().join("/"));
+      mostrar("Envie a issue no GitHub. Em até 5 minutos o progresso aparece como salvo.");
+    });
+    document.getElementById("nuvem-ler").addEventListener("click", function () {
+      lerDoGitHub().then(function () { desenhar(trilhas); mostrar(); }, function () {
+        mostrar("Não foi possível ler o GitHub agora. Nada foi alterado.");
+      });
+    });
+    mostrar();
   }
 
   function copiaDeSeguranca(trilhas) {
@@ -323,11 +460,17 @@
       return r.json();
     })
     .then(function (trilhas) {
+      if (!nuvem().ligada) return trilhas;
+      // Sem internet ou com o GitHub fora do ar, segue com o que está aqui.
+      return lerDoGitHub().catch(function () {}).then(function () { return trilhas; });
+    })
+    .then(function (trilhas) {
       resumoNoTopo();
       paginaDaSemana(trilhas);
       ajusteDoRitmo(trilhas);
       desenhar(trilhas);
       copiaDeSeguranca(trilhas);
+      painelDoGitHub(trilhas);
     })
     .catch(function () {
       var painel = document.getElementById("painel-progresso");

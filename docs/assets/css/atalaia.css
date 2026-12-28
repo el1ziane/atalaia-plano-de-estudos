@@ -320,3 +320,41 @@
   color: var(--md-default-fg-color);
   font: inherit;
 }
+
+/* Pergunta ao concluir a semana */
+.confirmar {
+  max-width: 28rem;
+  padding: 1.2rem 1.4rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  box-shadow: 0 0.6rem 2rem rgb(0 0 0 / 35%);
+}
+
+.confirmar::backdrop {
+  background: rgb(0 0 0 / 50%);
+}
+
+.md-typeset.confirmar h2 {
+  margin: 0 0 0.6rem;
+}
+
+.confirmar-nota {
+  font-size: 0.7rem;
+}
+
+.confirmar-botoes {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.md-typeset .confirmar-botoes .md-button {
+  margin: 0;
+  text-align: center;
+}
+
+.md-typeset .md-button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
