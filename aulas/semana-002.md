@@ -2,7 +2,7 @@ O Git parece uma lista de comandos para decorar, mas é um modelo simples: fotos
 
 ## O ciclo do Git: `init`, `add` e `commit`
 
-- 🎬 [O que é Git? O que é versionamento?](https://www.youtube.com/watch?v=xEKo29OWILE) (Curso em Vídeo)
+- 🎬 [Curso completo de Git e GitHub, parte sobre o primeiro commit](https://www.youtube.com/watch?v=LeAEMvHEx4o)
 - 📄 [Gravando alterações no repositório](https://git-scm.com/book/pt-br/v2/Fundamentos-do-Git-Gravando-Altera%C3%A7%C3%B5es-no-Reposit%C3%B3rio) (Pro Git, em português)
 
 Pense em uma sessão de fotos. Você arruma quem vai aparecer (`git add`) e depois tira a foto (`git commit`). O lugar onde as pessoas se arrumam se chama **área de preparação** (*staging*). Ela existe para você escolher o que entra em cada foto.
@@ -20,7 +20,7 @@ O `git status` diz em que etapa cada arquivo está. Rode-o antes e depois de cad
 
 ## `.gitignore`
 
-- 🎬 [Instalações e configurações importantes](https://www.youtube.com/watch?v=gMh6lrXibWY) (Curso em Vídeo, sobre a preparação geral do Git)
+- 🎬 [Curso completo de Git e GitHub, parte sobre o arquivo .gitignore](https://www.youtube.com/watch?v=LeAEMvHEx4o)
 - 📄 [Gravando alterações, parte "Ignorando arquivos"](https://git-scm.com/book/pt-br/v2/Fundamentos-do-Git-Gravando-Altera%C3%A7%C3%B5es-no-Reposit%C3%B3rio) (Pro Git, em português)
 
 O `.gitignore` lista o que o Git deve fingir que não viu: arquivos gerados pelo computador, segredos e dados pesados.
@@ -38,7 +38,8 @@ __pycache__/
 
 ## Branches e merge
 
-- 🎬 [Git Branches de forma fácil e com exemplo](https://www.youtube.com/watch?v=xAOBQtSVI_k) (Curso em Vídeo)
+- 🎬 [Curso completo de Git e GitHub, parte sobre branches e merge](https://www.youtube.com/watch?v=LeAEMvHEx4o)
+- 🎬 [Git Branches de forma fácil e com exemplo](https://www.youtube.com/watch?v=xAOBQtSVI_k)
 - 📄 [Branches em poucas palavras](https://git-scm.com/book/pt-br/v2/Ramifica%C3%A7%C3%A3o-Branching-no-Git-Branches-em-Poucas-Palavras) (Pro Git, em português)
 - 📄 [Ramificação e mesclagem básicas](https://git-scm.com/book/pt-br/v2/Ramifica%C3%A7%C3%A3o-Branching-no-Git-Ramifica%C3%A7%C3%A3o-Branching-e-Mesclagem-Merging-B%C3%A1sicas) (Pro Git, em português)
 
@@ -79,8 +80,8 @@ Acima do `=======` está a versão da sua branch atual; abaixo, a que está cheg
 
 ## Pull request e fork
 
-- 🎬 [Como Fazer um Pull Request no GitHub (e como aceitar)](https://www.youtube.com/watch?v=xM-bZSDGjzA)
-- 🎬 [Como fazer Fork no GitHub](https://www.youtube.com/watch?v=jSFkCqMCuLE)
+- 🎬 [Como fazer um pull request no GitHub (e como aceitar)](https://www.youtube.com/watch?v=xM-bZSDGjzA)
+- 🎬 [Como fazer fork no GitHub](https://www.youtube.com/watch?v=jSFkCqMCuLE)
 - 📄 [Contribuindo para um projeto](https://git-scm.com/book/pt-br/v2/GitHub-Contribuindo-para-um-Projeto) (Pro Git, em português)
 
 O **pull request** é um convite: "olhem esta branch antes de juntá-la". Ele existe no GitHub, não no Git. O **fork** é a sua cópia de um repositório alheio, usada quando você não tem permissão para escrever no original.
@@ -91,7 +92,7 @@ Mesmo trabalhando sozinha, abrir pull requests ajuda: você revê o próprio tra
 
 ## Markdown
 
-- 🎬 [O básico de Markdown para um bom README](https://www.youtube.com/watch?v=zCon6aMzYB8)
+- 🎬 [Como fazer uma boa documentação (README.md) nos seus projetos](https://www.youtube.com/watch?v=ef-78uxqFig)
 - 📄 [Sintaxe básica de escrita e formatação](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) (GitHub, em português)
 
 Markdown é texto comum com sinais simples: `#` para título, `-` para lista, `**` para negrito. Esta página inteira foi escrita assim.
@@ -100,7 +101,7 @@ Markdown é texto comum com sinais simples: `#` para título, `-` para lista, `*
 
 ## Desfazer com segurança
 
-- 🎬 [Como reverter commits com git revert](https://www.youtube.com/watch?v=6FS0I4CUbK4) (Curso de Git, aula 10)
+- 🎬 [Como reverter commits com git revert](https://www.youtube.com/watch?v=6FS0I4CUbK4)
 - 📄 [Desfazendo coisas](https://git-scm.com/book/pt-br/v2/Fundamentos-do-Git-Desfazendo-Coisas) (Pro Git, em português)
 
 | Situação | Comando | O que acontece |
@@ -116,7 +117,7 @@ O `revert` é o mais seguro para o que já foi publicado, porque acrescenta hist
 ## Stash, tags e rebase
 
 - 🎬 [Como utilizar o git stash e o git stash pop](https://www.youtube.com/watch?v=OtyNfSxpgoI)
-- 🎬 [Como o rebase funciona?](https://www.youtube.com/watch?v=sowW5RgMjqA) (Git e GitHub para Sobrevivência)
+- 🎬 [Como o rebase funciona?](https://www.youtube.com/watch?v=sowW5RgMjqA)
 - 📄 [Fazendo stash e limpando](https://git-scm.com/book/pt-br/v2/Ferramentas-do-Git-Fazendo-Stash-e-Limpando), [Criando tags](https://git-scm.com/book/pt-br/v2/Fundamentos-do-Git-Criando-Tags) e [Rebase](https://git-scm.com/book/pt-br/v2/Ramifica%C3%A7%C3%A3o-Branching-no-Git-Rebase-Rebasing) (Pro Git, em português)
 
 - **Stash** é uma gaveta: `git stash` guarda o trabalho pela metade e limpa a mesa; `git stash pop` devolve.

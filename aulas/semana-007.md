@@ -2,7 +2,7 @@ Esta é a semana em que você começa a trabalhar com dados de verdade: ler um a
 
 ## Ler e gravar arquivos
 
-- 🎬 [Como criar, ler e escrever arquivos com Python](https://www.youtube.com/watch?v=UCOJWSnKCT0) (Otávio Miranda)
+- 🎬 [Como criar, ler e escrever arquivos com Python](https://www.youtube.com/watch?v=UCOJWSnKCT0)
 - 📄 [Lendo e escrevendo arquivos](https://docs.python.org/pt-br/3/tutorial/inputoutput.html#reading-and-writing-files) (tutorial oficial, em português)
 
 ```python
@@ -24,7 +24,7 @@ O `for` lê **uma linha por vez**. Assim, um arquivo maior que a memória també
 ## Caminhos com `pathlib`
 
 - 🎬 [Manipulando caminhos, pastas e arquivos com pathlib](https://www.youtube.com/watch?v=T17BTNKBeJY)
-- 🎬 [pathlib: Live de Python 199](https://www.youtube.com/watch?v=E_hox7iZjOE) (Eduardo Mendes; aula longa, para aprofundar)
+- 🎬 [pathlib: Live de Python 199](https://www.youtube.com/watch?v=E_hox7iZjOE) (aula longa, para aprofundar)
 - 📄 [Módulo `pathlib`](https://docs.python.org/pt-br/3/library/pathlib.html) (documentação oficial, em português)
 
 `Path` representa um caminho e funciona igual em Windows, Mac e Linux. O sinal `/` junta as partes:
@@ -85,7 +85,7 @@ O `io.StringIO` finge ser um arquivo, o que é prático para treinar. Três fato
 
 ## CSV à brasileira
 
-- 🎬 [Leitura e escrita de arquivos CSV na prática](https://www.youtube.com/watch?v=EcI5Tk_568g)
+- 🎬 [Como ler e criar arquivos CSV com Python](https://www.youtube.com/watch?v=huxF43B5_U4) (o mesmo do tópico anterior; a parte brasileira está no texto abaixo)
 - 📄 [Parâmetros de formatação do `csv`](https://docs.python.org/pt-br/3/library/csv.html#dialects-and-formatting-parameters) (documentação oficial, em português)
 
 Como no Brasil a vírgula separa os centavos, muitas planilhas exportam colunas separadas por `;`. É preciso avisar o leitor e converter os números:
@@ -119,7 +119,7 @@ No caminho contrário, ler Latin-1 como UTF-8 costuma dar `UnicodeDecodeError`, 
 
 ## JSON
 
-- 🎬 [Armazenamento de dados: json](https://www.youtube.com/watch?v=eHfO65A70LY) (Aulas Python, 77)
+- 🎬 [Como trabalhar com dados JSON em Python: leitura, escrita e consumo de APIs](https://www.youtube.com/watch?v=z04UFxhm2w8)
 - 📄 [Gravando dados estruturados com `json`](https://docs.python.org/pt-br/3/tutorial/inputoutput.html#saving-structured-data-with-json) (tutorial oficial, em português)
 
 O JSON guarda listas e dicionários em texto, e quase toda linguagem sabe ler.
@@ -137,7 +137,8 @@ print(json.loads(texto) == resumo)  # → True
 
 ## Datas
 
-- 🎬 [datetime em Python: data e hora sem dor de cabeça](https://www.youtube.com/watch?v=OFYsvnsOK9w)
+- 🎬 [Datetime: manipulando datas com Python](https://www.youtube.com/watch?v=oIwRnMT6A6o)
+- 🎬 [Datetime: Live de Python 203](https://www.youtube.com/watch?v=BImF-dZYass) (aula longa, para aprofundar)
 - 📄 [Módulo `datetime`](https://docs.python.org/pt-br/3/library/datetime.html) (documentação oficial, em português)
 
 `03/04/2026` é 3 de abril no Brasil e 4 de março nos Estados Unidos. Guarde sempre no formato ISO, ano-mês-dia: ele não tem dúvida e fica em ordem certa até como texto.

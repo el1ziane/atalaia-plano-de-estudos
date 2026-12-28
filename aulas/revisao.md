@@ -283,3 +283,187 @@ R: O que aconteceu, onde (arquivo, linha ou coluna) e o que a pessoa pode fazer.
 ### Interface de linha de comando
 P: O que o `argparse` faz que `sys.argv` não faz?
 R: Confere os argumentos, converte os tipos e gera a ajuda do `--help`.
+
+## Semana 11
+
+### Pytest
+P: Como o pytest descobre quais funções são testes?
+R: Pelo nome: arquivos `test_*.py` e funções que começam com `test_`.
+
+### Fixtures
+P: O que é uma fixture, e o que `tmp_path` entrega?
+R: É uma função que prepara algo para o teste, pedida pelo nome. `tmp_path` é uma pasta temporária nova para cada teste.
+
+### TDD
+P: Quais são os três passos do TDD?
+R: Vermelho (teste que falha), verde (o código mais simples que passa) e refatorar com os testes passando.
+
+### `parametrize`
+P: Por que `parametrize` é melhor que um laço dentro do teste?
+R: Cada entrada vira um teste separado. Se uma falhar, as outras continuam rodando e você vê qual foi.
+
+### Dados sintéticos
+P: Para que serve fixar a semente do Faker?
+R: Para sortear sempre os mesmos dados e poder repetir uma falha.
+
+### Substituir partes externas
+P: Um teste com 100% de cobertura garante que o código está certo?
+R: Não. Cobertura mostra que a linha rodou, não que o resultado foi conferido.
+
+## Semana 12
+
+### Classes
+P: O que são `__init__` e `self`?
+R: `__init__` prepara o objeto quando ele é criado. `self` é o próprio objeto em uso.
+
+### Objetos
+P: Dois objetos da mesma classe dividem os atributos criados com `self.x`?
+R: Não, cada um tem os seus. Só os atributos escritos direto na classe são compartilhados.
+
+### Herança vs composição
+P: Que perguntas ajudam a escolher entre herança e composição?
+R: "É um tipo de?" aponta para herança; "tem um" ou "usa um" aponta para composição. Na dúvida, composição.
+
+### **Leitura paralela C1
+P: Por que `x in lista` fica lento e `x in conjunto` não?
+R: A lista é conferida item por item, O(n). O conjunto usa o hash para ir direto ao lugar, O(1) em média.
+
+### Refatorar em passos pequenos
+P: O que nunca muda em uma refatoração?
+R: O que o programa faz. Os testes passam antes e depois de cada passo.
+
+## Semana 13
+
+### Type hints
+P: O que acontece ao rodar `somar("a", "b")` se a função pede `int`?
+R: O Python roda mesmo assim. As anotações só são conferidas por ferramentas como o Pyright.
+
+### `dataclass`
+P: O que `@dataclass(frozen=True)` faz por você?
+R: Cria `__init__`, comparação e um texto legível, e impede trocar os campos depois.
+
+### `Enum`
+P: Que problema um `Enum` evita?
+R: Valores digitados errado, como `"eror"`. Só passa o que está na lista.
+
+### `Protocol`
+P: Qual é a diferença entre herdar de uma classe base e seguir um `Protocol`?
+R: No `Protocol`, basta ter os métodos certos. Quem escreve a classe não precisa herdar nem conhecer a sua base.
+
+### Pyright
+P: O Pyright avisa que um valor pode ser `None`. O que fazer?
+R: Tratar o caso com um `if`. Depois dele, o Pyright sabe que o valor existe.
+
+## Semana 14
+
+### Pydantic v2
+P: Quando usar Pydantic e quando usar `dataclass`?
+R: Pydantic para dados que vêm de fora e precisam ser conferidos. `dataclass` para dados criados pelo seu próprio código.
+
+### Validação
+P: Para que serve `extra="forbid"`?
+R: Para recusar campos desconhecidos. Assim, um nome digitado errado vira erro, em vez de ser ignorado.
+
+### YAML
+P: Por que usar `yaml.safe_load`, e o que `pais: no` vira?
+R: `safe_load` só aceita dados simples, sem risco de executar código. `no` vira `False`; use aspas para ser texto.
+
+### **Leitura paralela C2
+P: O que a busca binária exige, e quantos passos ela leva em 1 milhão de itens?
+R: Exige dados ordenados. Leva no máximo 20 passos, porque descarta metade a cada um.
+
+## Semana 15
+
+### Iteradores
+P: Você somou um iterador duas vezes e a segunda deu zero. Por quê?
+R: Ele só anda para a frente e já tinha chegado ao fim.
+
+### Geradores
+P: O que `yield` faz que `return` não faz?
+R: Entrega um valor e pausa a função, que continua do mesmo ponto no próximo pedido. Só um item fica na memória.
+
+### Gerenciadores de contexto
+P: O que o `with` garante?
+R: Que a etapa final aconteça, como fechar um arquivo, mesmo se der erro no meio.
+
+### Decoradores
+P: O que `@timer` em cima de `def f()` quer dizer? E para que serve `@wraps`?
+R: É um atalho para `f = timer(f)`. `@wraps` mantém o nome e a docstring da função original.
+
+## Semana 16
+
+### Typer
+P: No Typer, o que torna um parâmetro obrigatório ou opcional?
+R: Sem valor padrão, é um argumento obrigatório. Com valor padrão, vira uma opção com `--`.
+
+### Rich
+P: Por que mandar a barra de progresso para a saída de erro?
+R: Para que o resultado na saída padrão fique limpo e possa ir para um arquivo ou outro programa.
+
+### Logging estruturado
+P: O que se ganha com logs em JSON?
+R: Dá para filtrar e contar por campo, como todos os erros de um check. Nunca registre senhas nem dados de clientes.
+
+### **Leitura paralela C3
+P: O que é um DAG e para que serve a ordenação topológica?
+R: É um grafo com direção e sem ciclos. A ordenação dá uma sequência em que nada roda antes do que precisa.
+
+### Códigos de saída
+P: O que significa o código de saída 0? Quem lê esse número?
+R: Sucesso. Quem lê são outros programas, como a CI e o Airflow.
+
+### Recursão
+P: Quais são as duas partes de uma função recursiva?
+R: O caso base, que para, e o passo, que chama a função com um problema menor.
+
+## Semana 17
+
+### `pyproject.toml`
+P: No versionamento `MAIOR.MENOR.CORREÇÃO`, qual número sobe quando algo antigo deixa de funcionar?
+R: O primeiro, `MAIOR`.
+
+### Build
+P: Quais arquivos o `uv build` cria, e como provar que o pacote está completo?
+R: Um `.whl` e um `.tar.gz`. Instale o `.whl` em um ambiente limpo, fora da pasta do projeto, e rode.
+
+### `ruff`
+P: Qual é a diferença entre `ruff check` e `ruff format`?
+R: `check` aponta defeitos prováveis. `format` arruma a aparência do código.
+
+### `pre-commit`
+P: Por que não pôr todos os testes no `pre-commit`?
+R: Ele roda a cada commit. Se demorar, as pessoas desligam. Testes demorados ficam na CI.
+
+### GitHub Actions
+P: Passou no seu computador e falhou na CI. O que pensar primeiro?
+R: Em algo que só existe no seu: um arquivo que não foi no commit, uma biblioteca fora do `pyproject.toml` ou outra versão do Python.
+
+### Revisão de código
+P: Como transformar "isso está errado" em um bom comentário?
+R: Diga em que caso falha e sugira um caminho: "com a lista vazia, divide por zero; que tal um teste?".
+
+## Semana 18
+
+### Threads
+P: Em que tipo de tarefa as threads ajudam em Python?
+R: Nas que passam a maior parte do tempo esperando, como baixar páginas ou consultar um banco.
+
+### Processos
+P: Quando vale usar processos, e qual é o custo?
+R: Em cálculos pesados feitos em Python. O custo é criar os processos e copiar os dados entre eles.
+
+### `asyncio`
+P: O que acontece se você chamar `time.sleep(5)` dentro de uma função `async`?
+R: Todo o programa para por 5 segundos, porque há uma thread só. Use `await asyncio.sleep(5)`.
+
+### GIL
+P: O que é o GIL, e por que o DuckDB não sofre com ele?
+R: É uma trava que deixa só uma thread rodar código Python por vez. O DuckDB faz o trabalho pesado fora do Python.
+
+### `cProfile`
+P: No `cProfile`, qual é a diferença entre `tottime` e `cumtime`?
+R: `tottime` é o tempo gasto dentro da própria função. `cumtime` soma também as funções que ela chamou.
+
+### `timeit`
+P: Por que repetir uma medição muitas vezes?
+R: Porque o computador faz outras coisas ao mesmo tempo. Repetir e usar a mediana reduz o efeito das pausas.

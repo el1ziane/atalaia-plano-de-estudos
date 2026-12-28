@@ -9,7 +9,7 @@ Um valor por variável não basta quando você tem mil contatos. As coleções g
 
 ## Listas
 
-- 🎬 [Listas, parte 1](https://www.youtube.com/watch?v=N1hTsbW50eM) (Curso em Vídeo, aula 17)
+- 🎬 [Aprenda Python do zero absoluto, parte "Listas"](https://www.youtube.com/watch?v=XGtNomRje6o&t=4361s)
 - 📄 [Mais sobre listas](https://docs.python.org/pt-br/3/tutorial/datastructures.html#more-on-lists) (tutorial oficial, em português)
 
 A contagem das posições começa em **zero**, e posições negativas contam do fim:
@@ -37,7 +37,7 @@ for posicao, nome in enumerate(["ana", "bia"], start=1):
 
 ## Tuplas
 
-- 🎬 [Tuplas](https://www.youtube.com/watch?v=0LB3FSfjvao) (Curso em Vídeo, aula 16)
+- 🎬 [Aprenda Python do zero absoluto, parte "Tuplas"](https://www.youtube.com/watch?v=XGtNomRje6o&t=5122s)
 - 📄 [Tuplas e sequências](https://docs.python.org/pt-br/3/tutorial/datastructures.html#tuples-and-sequences) (tutorial oficial, em português)
 
 A tupla é uma sequência que não pode ser alterada. Serve para coisas que andam juntas, como cidade e estado, e permite "desempacotar":
@@ -50,7 +50,8 @@ print(f"{cidade}/{estado}")  # → Recife/PE
 
 ## Dicionários
 
-- 🎬 [Dicionários](https://www.youtube.com/watch?v=ZWj8o692qGY) (Curso em Vídeo, aula 19)
+- 🎬 [Aprenda Python do zero absoluto, parte "Dicionários"](https://www.youtube.com/watch?v=XGtNomRje6o&t=5391s)
+- 🎬 [Dicionários e estruturas de dados](https://www.youtube.com/watch?v=fYEQ1hH87Io)
 - 📄 [Dicionários](https://docs.python.org/pt-br/3/tutorial/datastructures.html#dictionaries) (tutorial oficial, em português)
 
 O dicionário liga uma **chave** a um **valor**, como uma agenda liga um nome a um telefone:
@@ -79,7 +80,7 @@ print("bia" in agenda)                # → True
 
 ## Conjuntos
 
-- 🎬 [Sets em Python (conjuntos)](https://www.youtube.com/watch?v=MGGGgrtlu4o) (aula 22)
+- 🎬 [Sets em Python (conjuntos)](https://www.youtube.com/watch?v=MGGGgrtlu4o)
 - 📄 [Conjuntos](https://docs.python.org/pt-br/3/tutorial/datastructures.html#sets) (tutorial oficial, em português)
 
 O conjunto guarda cada valor uma vez só e responde bem a perguntas de comparação:
@@ -111,7 +112,7 @@ Se precisar de duas condições e três contas, volte ao `for` comum. O objetivo
 
 ## Ordenar e contar: `sorted` e `Counter`
 
-- 🎬 [Dicionários](https://www.youtube.com/watch?v=ZWj8o692qGY) (Curso em Vídeo, aula 19: base para entender o `Counter`)
+- 🎬 [Aprenda Python do zero absoluto, parte "Métodos de dicionários"](https://www.youtube.com/watch?v=XGtNomRje6o&t=5814s)
 - 📄 [Ordenação](https://docs.python.org/pt-br/3/howto/sorting.html) e [`collections.Counter`](https://docs.python.org/pt-br/3/library/collections.html#collections.Counter) (documentação oficial, em português)
 
 ```python
@@ -128,7 +129,7 @@ print(sorted(pessoas, key=lambda p: p[1]))  # → [('Bia', 25), ('Ana', 31)]
 
 ## Quando a cópia não é cópia
 
-- 🎬 [Your Lists Are Being Copied Wrong in Python](https://www.youtube.com/watch?v=pyZmtVB7ofY) (em inglês)
+- 🎬 [Your Lists Are Being Copied Wrong in Python](https://www.youtube.com/watch?v=pyZmtVB7ofY)
 - 📄 [Módulo `copy`](https://docs.python.org/pt-br/3/library/copy.html) (documentação oficial, em português)
 
 Lembre: variável é um nome ligado a um valor. Com `b = a`, você cria um **segundo nome para a mesma lista**:

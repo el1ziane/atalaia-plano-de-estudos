@@ -2,7 +2,7 @@ Até aqui o programa vivia sozinho. Agora ele usa bibliotecas de outras pessoas 
 
 ## Módulos e pacotes
 
-- 🎬 [Módulos e pacotes](https://www.youtube.com/watch?v=s3r8_Aug4y8) (Curso em Vídeo, aula 22)
+- 🎬 [Módulos e pacotes](https://www.youtube.com/watch?v=s3r8_Aug4y8)
 - 📄 [Módulos](https://docs.python.org/pt-br/3/tutorial/modules.html) (tutorial oficial, em português)
 
 Todo arquivo `.py` é um **módulo**. Uma pasta com módulos é um **pacote**. O `import` executa o arquivo e deixa os nomes dele à sua disposição.
@@ -22,7 +22,8 @@ Como importar **executa** o arquivo, a linha `if __name__ == "__main__":` separa
 
 ## Ambientes virtuais e `uv`
 
-- 🎬 [Ambientes virtuais com uv: instalar e usar na prática](https://www.youtube.com/watch?v=06VPjPEd2uo) (Jornada de Dados)
+- 🎬 [Ambientes virtuais com uv: instalar e usar na prática](https://www.youtube.com/watch?v=06VPjPEd2uo)
+- 🎬 [Ambiente Python moderno: uv, Ruff, Pyright, pyproject.toml e VS Code](https://www.youtube.com/watch?v=HuAc85cLRx0) (para aprofundar)
 - 📄 [Working on projects](https://docs.astral.sh/uv/guides/projects/) (documentação do uv, em inglês)
 - 📄 [Ambientes virtuais e pacotes](https://docs.python.org/pt-br/3/tutorial/venv.html) (tutorial oficial, em português)
 
@@ -61,7 +62,7 @@ A primeira pista está na centena: 4xx aponta para um problema no pedido, e 5xx,
 
 ## Consumir uma API com `requests`
 
-- 🎬 [Consumindo API com Python e consultando endereço pelo CEP](https://www.youtube.com/watch?v=SKlF2PmIkrU)
+- 🎬 [Aprenda a consumir APIs com Python e Streamlit usando a biblioteca Requests](https://www.youtube.com/watch?v=bC_aA3Tshgs)
 - 📄 [Quickstart do Requests](https://requests.readthedocs.io/en/latest/user/quickstart/) (documentação oficial, em inglês)
 - 📄 [API de Cotações](https://docs.awesomeapi.com.br/api-de-moedas) (AwesomeAPI, em português)
 
@@ -86,7 +87,7 @@ Repare no `float(...)`: a cotação chega como texto. Converta e confira antes d
 
 ## Falhas de rede
 
-- 🎬 [Tratamento de erros e exceções](https://www.youtube.com/watch?v=xz2B3bfNjEk) (Curso em Vídeo, aula 23)
+- 🎬 [Tratamento de erros e exceções](https://www.youtube.com/watch?v=xz2B3bfNjEk) (revisão)
 - 📄 [Erros e exceções do Requests](https://requests.readthedocs.io/en/latest/user/quickstart/#errors-and-exceptions) (documentação oficial, em inglês)
 
 A internet cai, e o seu programa precisa saber o que dizer. Todos os erros que o `requests` levanta de propósito pertencem à família `RequestException`:

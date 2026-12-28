@@ -2,7 +2,7 @@ Hoje você escreve o primeiro programa útil. A ideia central: um programa **rec
 
 ## Lógica: entrada, processamento e saída
 
-- 🎬 [Algoritmos: Curso de Lógica de Programação Básica](https://www.youtube.com/watch?v=0SYg8HUxbuE)
+- 🎬 [Lógica da programação, parte "O que são algoritmos?"](https://www.youtube.com/watch?v=Og8dQstQcf0&t=1560s)
 - 📄 [Primeiros passos para a programação](https://docs.python.org/pt-br/3/tutorial/introduction.html#first-steps-towards-programming) (tutorial oficial, em português)
 
 Antes do código, escreva o passo a passo em português. Isso se chama **pseudocódigo** e separa dois problemas: saber o que fazer e saber como dizer isso em Python.
@@ -20,7 +20,8 @@ SAÍDA: mostrar a média com uma casa decimal
 
 ## Variáveis
 
-- 🎬 [Primeiros comandos em Python 3](https://www.youtube.com/watch?v=31llNGKWDdo) (Curso em Vídeo, aula 4)
+- 🎬 [Aprenda Python do zero absoluto, parte "Variáveis"](https://www.youtube.com/watch?v=XGtNomRje6o&t=76s)
+- 🎬 [Primeiros comandos em Python 3](https://www.youtube.com/watch?v=31llNGKWDdo)
 - 📄 [Usando Python como uma calculadora](https://docs.python.org/pt-br/3/tutorial/introduction.html#using-python-as-a-calculator) (tutorial oficial, em português)
 
 Variável é um **nome ligado a um valor**. O sinal `=` não é o "igual" da matemática: ele quer dizer "calcule o lado direito e ponha este nome no resultado".
@@ -47,7 +48,7 @@ Use nomes que contem a história: `preco_unitario` explica mais que `x`. A conve
 
 ## Tipos: `int`, `float`, `str` e `bool`
 
-- 🎬 [Tipos primitivos e saída de dados](https://www.youtube.com/watch?v=hdDHg1p3YVc) (Curso em Vídeo, aula 6)
+- 🎬 [Aprenda Python do zero absoluto, parte "Inteiros"](https://www.youtube.com/watch?v=XGtNomRje6o&t=631s)
 - 📄 [Números](https://docs.python.org/pt-br/3/tutorial/introduction.html#numbers) e [Texto](https://docs.python.org/pt-br/3/tutorial/introduction.html#text) (tutorial oficial, em português)
 
 O tipo define o que dá para fazer com o valor. O mesmo sinal `+` soma números e junta textos:
@@ -74,7 +75,7 @@ print("Idade: " + 30)  # TypeError
 
 ## `print` e `input`
 
-- 🎬 [Primeiros comandos em Python 3](https://www.youtube.com/watch?v=31llNGKWDdo) (Curso em Vídeo, aula 4)
+- 🎬 [Aprenda Python do zero absoluto, parte "Input e output"](https://www.youtube.com/watch?v=XGtNomRje6o&t=453s)
 - 📄 [Funções embutidas](https://docs.python.org/pt-br/3/library/functions.html) (documentação oficial, em português: procure `input` e `print`)
 
 O `input` faz uma pergunta e **sempre devolve texto**, mesmo que a pessoa digite um número. Por isso é preciso converter:
@@ -94,7 +95,8 @@ print(nota)  # → 7.5
 
 ## Operadores
 
-- 🎬 [Operadores aritméticos](https://www.youtube.com/watch?v=Vw6gLypRKmY) (Curso em Vídeo, aula 7)
+- 🎬 [Lógica da programação, parte "Operadores aritméticos"](https://www.youtube.com/watch?v=Og8dQstQcf0&t=4863s)
+- 🎬 [Operadores aritméticos em Python](https://www.youtube.com/watch?v=Vw6gLypRKmY)
 - 📄 [Usando Python como uma calculadora](https://docs.python.org/pt-br/3/tutorial/introduction.html#using-python-as-a-calculator) (tutorial oficial, em português)
 
 Além de `+`, `-` e `*`, há quatro que costumam surpreender:
@@ -120,7 +122,7 @@ A ordem segue a matemática: potência, depois multiplicação e divisão, depoi
 
 ## `f-strings`
 
-- 🎬 [Formatação de strings: f-string, format() e %](https://www.youtube.com/watch?v=cvPitgu0J0A)
+- 🎬 [Curso completo de Python, parte "Como colocar variáveis dentro de textos"](https://www.youtube.com/watch?v=EV7Idm_mkxo&t=2429s)
 - 📄 [Literais de string formatados](https://docs.python.org/pt-br/3/tutorial/inputoutput.html#formatted-string-literals) (tutorial oficial, em português)
 
 Com um `f` antes das aspas, tudo o que estiver entre chaves é calculado e encaixado no texto. Depois de `:` você diz como mostrar:

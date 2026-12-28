@@ -2,7 +2,7 @@ Função é como dar nome a uma receita. Além de evitar repetição, ela deixa 
 
 ## Funções, parâmetros e retorno
 
-- 🎬 [Funções, parte 1](https://www.youtube.com/watch?v=ezfr9d7wd_k) (Curso em Vídeo, aula 20)
+- 🎬 [Aprenda Python do zero absoluto, parte "Funções"](https://www.youtube.com/watch?v=XGtNomRje6o&t=7328s)
 - 📄 [Definindo funções](https://docs.python.org/pt-br/3/tutorial/controlflow.html#defining-functions) (tutorial oficial, em português)
 
 ```python
@@ -35,7 +35,7 @@ print(dobro(4))  # → None
 
 ## Escopo
 
-- 🎬 [Funções, parte 2](https://www.youtube.com/watch?v=etjJ_4Eqrk8) (Curso em Vídeo, aula 21)
+- 🎬 [Funções, parte 2](https://www.youtube.com/watch?v=etjJ_4Eqrk8)
 - 📄 [Escopos e espaços de nomes](https://docs.python.org/pt-br/3/tutorial/classes.html#python-scopes-and-namespaces) (tutorial oficial, em português; leitura mais densa)
 
 O que nasce dentro da função morre com ela. É como anotar em um papel de rascunho que vai para o lixo no fim:
@@ -55,7 +55,7 @@ O `total` de dentro e o de fora são variáveis diferentes. Prefira receber por 
 
 ## Docstrings e valores padrão
 
-- 🎬 [Funções, parte 2](https://www.youtube.com/watch?v=etjJ_4Eqrk8) (Curso em Vídeo, aula 21)
+- 🎬 [Funções, parte 2](https://www.youtube.com/watch?v=etjJ_4Eqrk8) (o mesmo do tópico anterior)
 - 📄 [Strings de documentação](https://docs.python.org/pt-br/3/tutorial/controlflow.html#documentation-strings) e [Argumentos com valor padrão](https://docs.python.org/pt-br/3/tutorial/controlflow.html#default-argument-values) (tutorial oficial, em português)
 - 📄 [PEP 257](https://peps.python.org/pep-0257/) (convenções de docstring, em inglês)
 
@@ -78,7 +78,7 @@ print(saudar("Ana", saudacao="Oi"))   # → Oi, Ana!
 
 ## Métodos de texto e fatiamento
 
-- 🎬 [Manipulando texto](https://www.youtube.com/watch?v=a7DH88vk2Sk) (Curso em Vídeo, aula 9)
+- 🎬 [Curso completo de Python, parte "Como lidar com strings"](https://www.youtube.com/watch?v=EV7Idm_mkxo&t=1516s)
 - 📄 [Texto](https://docs.python.org/pt-br/3/tutorial/introduction.html#text) (tutorial oficial, em português)
 
 Textos vindos de pessoas chegam sujos: espaços sobrando, maiúsculas misturadas, pontuação. Estes métodos são o seu kit de limpeza:

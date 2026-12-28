@@ -2,7 +2,8 @@ Nesta aula você aprende a conversar com o computador por escrito e deixa tudo p
 
 ## O que é um programa
 
-- 🎬 [Como um programa é executado pelo computador?](https://www.youtube.com/watch?v=OQMbePzJSHs) (Lógica de Programação, aula 2)
+- 🎬 [Lógica da programação, parte "O que é programação?"](https://www.youtube.com/watch?v=Og8dQstQcf0&t=1527s)
+- 🎬 [Como um programa é executado pelo computador?](https://www.youtube.com/watch?v=OQMbePzJSHs)
 - 📄 [Abrindo seu apetite](https://docs.python.org/pt-br/3/tutorial/appetite.html) (tutorial oficial do Python, em português)
 
 Um programa é uma lista de instruções guardada em um arquivo. O computador segue as instruções **na ordem**, sem adivinhar o que você quis dizer. Se faltar um passo, ele não completa sozinho.
@@ -16,7 +17,8 @@ Você escreve em uma linguagem que pessoas conseguem ler, como o Python. Outro p
 
 ## Terminal: os primeiros comandos
 
-- 🎬 [Aprenda os Comandos Linux Essenciais](https://www.youtube.com/watch?v=oBzKlO5mBd0)
+- 🎬 [Como usar o terminal: comandos básicos no Windows, Linux e Mac](https://www.youtube.com/watch?v=KGsXL1subjw)
+- 🎬 [30 comandos do terminal Linux](https://www.youtube.com/watch?v=QZ2nyxzZXPY) (para ver mais comandos)
 - 📄 [The Linux command line for beginners](https://ubuntu.com/tutorials/command-line-for-beginners) (Ubuntu, em inglês)
 
 O terminal é uma conversa por texto: você escreve um comando, aperta Enter e lê a resposta. Quase todo comando tem a forma **verbo, opções e alvo**. Em `ls -a estudos`, o verbo é "listar", a opção `-a` pede "inclusive os arquivos ocultos" e o alvo é a pasta `estudos`.
@@ -53,7 +55,7 @@ No Windows, use o **Git Bash**, que vem com o Git, para que todos os comandos de
 
 ## Caminhos: onde cada coisa está
 
-- 🎬 [Terminal para Iniciantes 4: ls, cd, caminho absoluto e caminho relativo](https://www.youtube.com/watch?v=B6wQDGRSQ08)
+- 🎬 [Terminal para iniciantes 4: ls, cd, caminho absoluto e relativo](https://www.youtube.com/watch?v=B6wQDGRSQ08)
 - 📄 [The Linux command line for beginners, seção 3](https://ubuntu.com/tutorials/command-line-for-beginners) (Ubuntu, em inglês)
 
 Um caminho é o endereço de um arquivo. O **absoluto** é o endereço completo e vale de qualquer lugar: `/home/ana/estudos/notas.txt`. O **relativo** parte de onde você está, como "segunda porta à direita": `estudos/notas.txt`.
@@ -73,8 +75,8 @@ Boa parte dos erros de "arquivo não encontrado" acontece porque o programa part
 
 ## Juntar comandos com `>`, `>>`, `|` e `grep`
 
-- 🎬 [Redirecionamento de entrada e saída](https://www.youtube.com/watch?v=Ofg2WlrSLfs) (Curso de terminal Linux, aula 7)
-- 🎬 [Aprendendo de verdade a usar o GREP](https://www.youtube.com/watch?v=MDADbtNLLnI)
+- 🎬 [Redirecionamento de entrada e saída](https://www.youtube.com/watch?v=Ofg2WlrSLfs)
+- 🎬 [Aprendendo de verdade a usar o grep](https://www.youtube.com/watch?v=MDADbtNLLnI)
 - 📄 [The Linux command line for beginners, seção 6](https://ubuntu.com/tutorials/command-line-for-beginners) (Ubuntu, em inglês)
 
 Cada comando faz uma coisa pequena, e a força está em combiná-los:
@@ -99,7 +101,7 @@ O `grep` separa as linhas que contêm "erro", e o `wc -l` conta quantas chegaram
 
 ## VS Code
 
-- 🎬 [Como Instalar o Python e o VS Code no Windows](https://www.youtube.com/watch?v=kJr7bXIW-XM)
+- 🎬 [Como instalar e configurar Python no VS Code](https://www.youtube.com/watch?v=6WTl_AFDDcE)
 - 📄 [Getting Started with Python in VS Code](https://code.visualstudio.com/docs/python/python-tutorial) (documentação oficial, em inglês)
 
 O VS Code é um editor de texto feito para código: colore as palavras, completa nomes e aponta erros enquanto você digita. **Abra sempre a pasta do projeto**, e não um arquivo solto. Assim o editor e o terminal integrado começam no mesmo lugar.
@@ -114,7 +116,7 @@ Três atalhos que compensam decorar (no Mac, troque Ctrl por Cmd nos dois últim
 
 ## Instalar Git e Python com `uv`
 
-- 🎬 [Ambientes virtuais com uv: instalar e usar na prática](https://www.youtube.com/watch?v=06VPjPEd2uo) (Jornada de Dados)
+- 🎬 [Ambientes virtuais com uv: instalar e usar na prática](https://www.youtube.com/watch?v=06VPjPEd2uo)
 - 📄 [Installing and managing Python](https://docs.astral.sh/uv/guides/install-python/) (documentação do uv, em inglês)
 
 Siga [Preparando o computador](../comece/preparar-computador.md) e volte aqui. O `uv` faz dois trabalhos: instala o Python e guarda as bibliotecas de cada projeto em uma caixa separada. Assim, atualizar um projeto não quebra outro.
@@ -129,7 +131,7 @@ uv run --python 3.13 python --version
 
 ## Conta no GitHub e chave SSH
 
-- 🎬 [Gerando e Adicionando Chave SSH GitHub, em 4 minutos](https://www.youtube.com/watch?v=yJwD2ii4pEY)
+- 🎬 [Gerando e adicionando chave SSH no GitHub, em 4 minutos](https://www.youtube.com/watch?v=yJwD2ii4pEY)
 - 📄 [Gerando uma nova chave SSH](https://docs.github.com/pt/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) (GitHub, em português)
 
 A chave SSH é um par. A parte **pública** (termina em `.pub`) é um cadeado que você entrega ao GitHub. A parte **privada** é a chave que abre esse cadeado e nunca sai do seu computador. O GitHub reconhece você porque só a sua chave abre o cadeado.

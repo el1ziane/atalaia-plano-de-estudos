@@ -2,7 +2,7 @@ Esta semana não tem assunto novo pesado. O trabalho é juntar o que você já s
 
 ## Estruturar um projeto
 
-- 🎬 [Entendendo o arquivo pyproject.toml](https://www.youtube.com/watch?v=6p1HKaHrk0Y)
+- 🎬 [Entendendo o arquivo pyproject.toml](https://www.youtube.com/watch?v=6p1HKaHrk0Y) (aula longa)
 - 📄 [src layout vs flat layout](https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/) (guia oficial de empacotamento, em inglês)
 
 Separe por responsabilidade. Quando cada arquivo tem um motivo só para mudar, você acha as coisas e testa sem esforço:
@@ -27,7 +27,7 @@ O comando `uv init --package csv-doctor` já cria essa base. O nome do projeto u
 
 ## Linha de comando com `argparse`
 
-- 🎬 [Introdução ao módulo argparse em Python](https://www.youtube.com/watch?v=EE9VPJ14NjY)
+- 🎬 [Python e argparse: do zero a uma CLI profissional](https://www.youtube.com/watch?v=Ad6934NXn4A)
 - 📄 [Tutorial de argparse](https://docs.python.org/pt-br/3/howto/argparse.html) (documentação oficial, em português)
 
 O `sys.argv` entrega textos crus. O `argparse` confere os argumentos, converte os tipos e escreve o `--help` por você:
@@ -47,7 +47,7 @@ No programa de verdade, chame `parser.parse_args()` sem a lista, e ele lê o ter
 
 ## Mensagens que ajudam
 
-- 🎬 [Python e argparse: do zero a uma CLI profissional](https://www.youtube.com/watch?v=Ad6934NXn4A)
+- 🎬 [Python e argparse: do zero a uma CLI profissional](https://www.youtube.com/watch?v=Ad6934NXn4A) (o mesmo do tópico anterior)
 - 📄 [Redirecionamento de erros e encerramento do programa](https://docs.python.org/pt-br/3/tutorial/stdlib.html#error-output-redirection-and-program-termination) (tutorial oficial, em português)
 
 Uma boa mensagem diz **o que houve, onde e o que fazer**:
@@ -61,7 +61,7 @@ Programas também falam com outros programas, por um número de saída: **0 quer
 
 ## Detectar tipos misturados
 
-- 🎬 [Conjuntos em Python](https://www.youtube.com/watch?v=MGGGgrtlu4o) (revisão: aqui o conjunto guarda os tipos encontrados)
+- 🎬 [Sets em Python (conjuntos)](https://www.youtube.com/watch?v=MGGGgrtlu4o) (revisão: aqui o conjunto guarda os tipos encontrados)
 - 📄 [Tratamento de exceções](https://docs.python.org/pt-br/3/tutorial/errors.html#handling-exceptions) (tutorial oficial, em português)
 
 Tudo chega do CSV como texto. Para descobrir o tipo, tente converter:
@@ -84,7 +84,7 @@ Uma coluna com `inteiro` e `texto` ao mesmo tempo merece um aviso. Pense nos cas
 
 ## Detectar duplicados e linhas malformadas
 
-- 🎬 [Listas, parte 1](https://www.youtube.com/watch?v=N1hTsbW50eM) (Curso em Vídeo, revisão)
+- 🎬 [Aprenda Python do zero absoluto, parte "Listas"](https://www.youtube.com/watch?v=XGtNomRje6o&t=4361s) (revisão)
 - 📄 [Módulo `csv`](https://docs.python.org/pt-br/3/library/csv.html) (documentação oficial, em português)
 
 Para achar repetidos sem comparar todos com todos, guarde o que já viu em um conjunto. Listas não podem entrar em conjuntos, mas tuplas podem:
@@ -105,7 +105,7 @@ Para linhas malformadas, use `csv.reader` e compare `len(linha)` com o número d
 
 ## Testar com exemplos pequenos
 
-- 🎬 [Começando com testes usando Pytest](https://www.youtube.com/watch?v=34qghFb_jIk) (prévia da semana 11)
+- 🎬 [Testes unitários em Python com pytest: guia prático](https://www.youtube.com/watch?v=i82yiSj6wIA)
 - 📄 [Get Started](https://docs.pytest.org/en/stable/getting-started.html) (documentação do pytest, em inglês)
 
 Para cada verificação, escreva três testes: um caso **com** o defeito, um **sem** e um de fronteira, como o arquivo só com cabeçalho. Um detector que grita sempre passa no primeiro teste; é o segundo que prova que ele sabe ficar quieto.

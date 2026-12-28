@@ -2,8 +2,7 @@ Até aqui o programa andava em linha reta. Agora ele decide e repete.
 
 ## Condicionais: `if`, `elif` e `else`
 
-- 🎬 [Condições, parte 1](https://www.youtube.com/watch?v=K10u3XIf1-Q) (Curso em Vídeo, aula 10)
-- 🎬 [Condições aninhadas](https://www.youtube.com/watch?v=j9bYDjaAYzw) (Curso em Vídeo, aula 12)
+- 🎬 [Aprenda Python do zero absoluto, parte "If, else e elif"](https://www.youtube.com/watch?v=XGtNomRje6o&t=2474s)
 - 📄 [Instruções `if`](https://docs.python.org/pt-br/3/tutorial/controlflow.html#if-statements) (tutorial oficial, em português)
 
 O Python testa as condições de cima para baixo e entra **só na primeira verdadeira**. Por isso a ordem importa:
@@ -28,7 +27,7 @@ Os 4 espaços no começo da linha não são enfeite: eles dizem o que pertence a
 
 ## Operadores lógicos: `and`, `or` e `not`
 
-- 🎬 [Condições aninhadas](https://www.youtube.com/watch?v=j9bYDjaAYzw) (Curso em Vídeo, aula 12)
+- 🎬 [Lógica da programação, parte "Operadores lógicos"](https://www.youtube.com/watch?v=Og8dQstQcf0&t=8932s)
 - 📄 [Mais sobre condições](https://docs.python.org/pt-br/3/tutorial/datastructures.html#more-on-conditions) (tutorial oficial, em português)
 
 `and` exige que tudo seja verdade; `or` aceita que uma parte seja; `not` inverte.
@@ -55,7 +54,7 @@ Com `total` igual a zero, a divisão nunca é feita.
 
 ## `for` e `range`
 
-- 🎬 [Estrutura de repetição for](https://www.youtube.com/watch?v=cL4YDtFnCt4) (Curso em Vídeo, aula 13)
+- 🎬 [Aprenda Python do zero absoluto, parte "Loop for"](https://www.youtube.com/watch?v=XGtNomRje6o&t=3511s)
 - 📄 [Instruções `for`](https://docs.python.org/pt-br/3/tutorial/controlflow.html#for-statements) e [a função `range()`](https://docs.python.org/pt-br/3/tutorial/controlflow.html#the-range-function) (tutorial oficial, em português)
 
 Use `for` quando souber **sobre o que** repetir. O `range(1, 4)` produz 1, 2 e 3: o fim fica de fora.
@@ -85,7 +84,7 @@ print(soma)  # → 2550
 
 ## `while`
 
-- 🎬 [Estrutura de repetição while](https://www.youtube.com/watch?v=LH6OIn2lBaI) (Curso em Vídeo, aula 14)
+- 🎬 [Aprenda Python do zero absoluto, parte "Loop while"](https://www.youtube.com/watch?v=XGtNomRje6o&t=3290s)
 - 📄 [Primeiros passos para a programação](https://docs.python.org/pt-br/3/tutorial/introduction.html#first-steps-towards-programming) (tutorial oficial, em português)
 
 Use `while` quando não souber quantas vezes vai repetir, só **até quando**. Toda volta precisa aproximar o fim; se nada muda, o laço não termina.
@@ -103,7 +102,7 @@ Se o programa travar repetindo sem parar, interrompa com `Ctrl+C`.
 
 ## `break` e `continue`
 
-- 🎬 [Interrompendo repetições while](https://www.youtube.com/watch?v=1OFp_-R2B2A) (Curso em Vídeo, aula 15)
+- 🎬 [Aprenda Python do zero absoluto, parte "Controles de loop"](https://www.youtube.com/watch?v=XGtNomRje6o&t=3911s)
 - 📄 [Instruções `break` e `continue`](https://docs.python.org/pt-br/3/tutorial/controlflow.html#break-and-continue-statements) (tutorial oficial, em português)
 
 `break` sai do laço. `continue` pula para a próxima volta. Juntos, eles resolvem a validação de entrada:
@@ -123,7 +122,7 @@ O `while True` parece perigoso, mas o `break` garante a saída quando a entrada 
 
 ## Sortear com `random`
 
-- 🎬 [Utilizando módulos](https://www.youtube.com/watch?v=oOUyhGNib2Q) (Curso em Vídeo, aula 8)
+- 🎬 [Utilizando módulos](https://www.youtube.com/watch?v=oOUyhGNib2Q)
 - 📄 [Módulo `random`](https://docs.python.org/pt-br/3/library/random.html) (documentação oficial, em português)
 
 `import random` traz uma caixa de ferramentas que já vem com o Python. `random.randint(1, 100)` inclui os **dois** extremos, diferente do `range`.

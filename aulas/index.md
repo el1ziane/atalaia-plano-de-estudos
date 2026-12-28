@@ -14,7 +14,8 @@ Cada aula explica os tópicos de uma semana do plano, com vídeos, leituras e um
 
 - As explicações foram escritas com ajuda de IA e se baseiam nas leituras 📄 de cada assunto, quase sempre a documentação oficial. Se algo parecer diferente, vale a documentação.
 - Os exemplos em Python foram executados, e os testes dos laboratórios passam com as soluções mostradas. Os exemplos que dependem de digitação ou da internet tiveram só a escrita conferida.
-- Os vídeos foram escolhidos pelo título e pelo assunto, em dezembro de 2026. Se um link sair do ar ou não ajudar, [abra uma issue](https://github.com/el1ziane/atalaia-plano-de-estudos/issues).
+- Os vídeos foram escolhidos por quatro critérios: **assunto, data, visualizações e curtidas**. Ao lado de cada um aparecem o canal, o ano e o público, consultados em dezembro de 2026. Se o vídeo é anterior a 2022, a aula diz por que ele ficou. Quando havia pouca opção sobre um assunto, o mais próximo do tema ganhou do mais visto.
+- Os vídeos não foram assistidos do começo ao fim: a escolha usou título, descrição, capítulos e esses números. Se um link sair do ar ou não ajudar, [abra uma issue](https://github.com/el1ziane/atalaia-plano-de-estudos/issues).
 
 ## Aulas disponíveis
 

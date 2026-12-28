@@ -1,0 +1,727 @@
+{
+ "-PydAYt22kc": {
+  "ano": 2021,
+  "canal": "Programador Lhama",
+  "curtidas": 288,
+  "motivo": "variáveis de ambiente funcionam do mesmo jeito, e o vídeo é curto",
+  "publicado": "22 de jul. de 2021",
+  "visualizacoes": 4770
+ },
+ "-pO-iwM2wBE": {
+  "ano": 2025,
+  "canal": "Otávio Miranda",
+  "curtidas": 129,
+  "publicado": "29 de ago. de 2025",
+  "visualizacoes": 1279
+ },
+ "0-kT4rKE914": {
+  "ano": 2025,
+  "canal": "Otávio Miranda",
+  "curtidas": 81,
+  "publicado": "8 de set. de 2025",
+  "visualizacoes": 912
+ },
+ "06VPjPEd2uo": {
+  "ano": 2026,
+  "canal": "Jornada de Dados",
+  "curtidas": 171,
+  "publicado": "14 de mai. de 2026",
+  "visualizacoes": 4490
+ },
+ "0PwFwqiNfAI": {
+  "ano": 2020,
+  "canal": "Otávio Miranda",
+  "curtidas": 1460,
+  "motivo": "recursão funciona do mesmo jeito, e ele é bem visto e bem aprovado",
+  "publicado": "31 de mar. de 2020",
+  "visualizacoes": 30111
+ },
+ "31llNGKWDdo": {
+  "ano": 2017,
+  "canal": "Curso em Vídeo",
+  "curtidas": 267694,
+  "motivo": "é uma segunda opção, a aula de Python mais aprovada desta lista. Os comandos mostrados valem até hoje",
+  "publicado": "3 de abr. de 2017",
+  "visualizacoes": 5418159
+ },
+ "6FS0I4CUbK4": {
+  "ano": 2020,
+  "canal": "Bóson Treinamentos",
+  "curtidas": 1055,
+  "motivo": "o git revert não mudou, e não achei um mais novo em português só sobre ele",
+  "publicado": "6 de fev. de 2020",
+  "visualizacoes": 25879
+ },
+ "6WTl_AFDDcE": {
+  "ano": 2026,
+  "canal": "Leandro Hirt",
+  "curtidas": 885,
+  "publicado": "12 de fev. de 2026",
+  "visualizacoes": 26372
+ },
+ "6p1HKaHrk0Y": {
+  "ano": 2024,
+  "canal": "Eduardo Mendes",
+  "curtidas": 767,
+  "publicado": "12 de fev. de 2024",
+  "visualizacoes": 7936
+ },
+ "7id535KPHK8": {
+  "ano": 2025,
+  "canal": "Otávio Miranda",
+  "curtidas": 977,
+  "publicado": "4 de ago. de 2025",
+  "visualizacoes": 9858
+ },
+ "828S-DMQog8": {
+  "ano": 2025,
+  "canal": "Corey Schafer",
+  "curtidas": 3584,
+  "idioma": "en",
+  "publicado": "19 de mai. de 2025",
+  "visualizacoes": 115705
+ },
+ "9VVYMXaZ0d4": {
+  "ano": 2025,
+  "canal": "Real Python",
+  "curtidas": 94,
+  "idioma": "en",
+  "publicado": "29 de mai. de 2025",
+  "visualizacoes": 3200
+ },
+ "Ad6934NXn4A": {
+  "ano": 2025,
+  "canal": "Otávio Miranda",
+  "curtidas": 191,
+  "publicado": "13 de jun. de 2025",
+  "visualizacoes": 2832
+ },
+ "B6wQDGRSQ08": {
+  "ano": 2019,
+  "canal": "Leandro Ramos",
+  "curtidas": 367,
+  "motivo": "foi o único que achei em português dedicado a caminhos, e os comandos não mudaram",
+  "publicado": "9 de jun. de 2019",
+  "visualizacoes": 4668
+ },
+ "BImF-dZYass": {
+  "ano": 2022,
+  "canal": "Eduardo Mendes",
+  "curtidas": 805,
+  "publicado": "23 de mai. de 2022",
+  "visualizacoes": 9087
+ },
+ "BQsv_BkoBCU": {
+  "ano": 2025,
+  "canal": "Curso em Vídeo",
+  "curtidas": 3375,
+  "publicado": "29 de dez. de 2025",
+  "visualizacoes": 48260
+ },
+ "BuBky8KCJcA": {
+  "ano": 2021,
+  "canal": "Otavio Lemos",
+  "curtidas": 193,
+  "motivo": "as técnicas de refatoração são as mesmas, e ele mostra o passo a passo desta aula",
+  "publicado": "21 de out. de 2021",
+  "visualizacoes": 1588
+ },
+ "CwaHM-KLKC8": {
+  "ano": 2021,
+  "canal": "Programador Lhama",
+  "curtidas": 970,
+  "motivo": "é curto, direto e bem visto, e o assert não mudou",
+  "publicado": "7 de mar. de 2021",
+  "visualizacoes": 24563
+ },
+ "EV7Idm_mkxo": {
+  "ano": 2023,
+  "canal": "Brenno Sullivan",
+  "curtidas": 2531,
+  "publicado": "29 de jan. de 2023",
+  "visualizacoes": 53953
+ },
+ "E_hox7iZjOE": {
+  "ano": 2022,
+  "canal": "Eduardo Mendes",
+  "curtidas": 824,
+  "publicado": "18 de abr. de 2022",
+  "visualizacoes": 10383
+ },
+ "EgLE5HwRy_M": {
+  "ano": 2019,
+  "canal": "Programação Dinâmica",
+  "curtidas": 2786,
+  "motivo": "o algoritmo é o mesmo há décadas, e o vídeo é muito aprovado",
+  "publicado": "12 de dez. de 2019",
+  "visualizacoes": 32763
+ },
+ "GSXHpTKSONA": {
+  "ano": 2024,
+  "canal": "Lan Code",
+  "curtidas": 160,
+  "publicado": "1 de out. de 2024",
+  "visualizacoes": 1775
+ },
+ "HuAc85cLRx0": {
+  "ano": 2025,
+  "canal": "Otávio Miranda",
+  "curtidas": 826,
+  "publicado": "11 de jun. de 2025",
+  "visualizacoes": 14236
+ },
+ "Ju2J9cYzKSA": {
+  "ano": 2024,
+  "canal": "Programador Aventureiro",
+  "curtidas": 182,
+  "publicado": "1 de out. de 2024",
+  "visualizacoes": 3376
+ },
+ "KGsXL1subjw": {
+  "ano": 2025,
+  "canal": "Seu Nicolau",
+  "curtidas": 81,
+  "publicado": "17 de set. de 2025",
+  "visualizacoes": 1534
+ },
+ "LeAEMvHEx4o": {
+  "ano": 2026,
+  "canal": "Stack Mobile",
+  "curtidas": 3251,
+  "publicado": "21 de jul. de 2026",
+  "visualizacoes": 62796
+ },
+ "M81pfi64eeM": {
+  "ano": 2025,
+  "canal": "Corey Schafer",
+  "curtidas": 3122,
+  "idioma": "en",
+  "publicado": "27 de out. de 2025",
+  "visualizacoes": 111203
+ },
+ "MDADbtNLLnI": {
+  "ano": 2020,
+  "canal": "Vagner Fonseca",
+  "curtidas": 620,
+  "motivo": "o grep continua igual, e este é bem aprovado: 620 curtidas em 8 mil visualizações",
+  "publicado": "18 de jun. de 2020",
+  "visualizacoes": 8696
+ },
+ "MGGGgrtlu4o": {
+  "ano": 2019,
+  "canal": "Otávio Miranda",
+  "curtidas": 697,
+  "motivo": "conjuntos funcionam do mesmo jeito, e não achei um mais novo em português tão completo",
+  "publicado": "26 de jun. de 2019",
+  "visualizacoes": 12435
+ },
+ "MjQCvJmc31A": {
+  "ano": 2021,
+  "canal": "Eduardo Mendes",
+  "curtidas": 2104,
+  "motivo": "é uma segunda opção, longa e a mais vista em português sobre pytest nesta lista",
+  "publicado": "7 de jun. de 2021",
+  "visualizacoes": 34372
+ },
+ "NpfwjtYfNTM": {
+  "ano": 2026,
+  "canal": "Landerson Gomes",
+  "curtidas": 32,
+  "publicado": "14 de set. de 2026",
+  "visualizacoes": 471
+ },
+ "OQMbePzJSHs": {
+  "ano": 2024,
+  "canal": "leguarino",
+  "curtidas": 65,
+  "publicado": "28 de fev. de 2024",
+  "visualizacoes": 1134
+ },
+ "Ofg2WlrSLfs": {
+  "ano": 2020,
+  "canal": "Daniel Bergholz [EN]",
+  "curtidas": 289,
+  "motivo": "o redirecionamento do terminal continua igual, e não achei um mais novo em português só sobre isso",
+  "publicado": "29 de mar. de 2020",
+  "visualizacoes": 3964
+ },
+ "Og8dQstQcf0": {
+  "ano": 2025,
+  "canal": "Hello Codes",
+  "curtidas": 1736,
+  "publicado": "21 de nov. de 2025",
+  "visualizacoes": 36703
+ },
+ "OtyNfSxpgoI": {
+  "ano": 2021,
+  "canal": "Daniel Goncalves",
+  "curtidas": 696,
+  "motivo": "o git stash pop não mudou, e o vídeo é curto e bem aprovado",
+  "publicado": "22 de mar. de 2021",
+  "visualizacoes": 9434
+ },
+ "OyKYVnNeFSE": {
+  "ano": 2025,
+  "canal": "Otávio Miranda",
+  "curtidas": 541,
+  "publicado": "4 de jul. de 2025",
+  "visualizacoes": 7896
+ },
+ "PGAOqAWuwC0": {
+  "ano": 2022,
+  "canal": "Eduardo Mendes",
+  "curtidas": 1337,
+  "publicado": "13 de abr. de 2022",
+  "visualizacoes": 16571
+ },
+ "PM4k_Y3O0Ig": {
+  "ano": 2023,
+  "canal": "Dr Pi",
+  "curtidas": 8,
+  "idioma": "en",
+  "publicado": "9 de abr. de 2023",
+  "visualizacoes": 565
+ },
+ "QXwefd3z8IU": {
+  "ano": 2024,
+  "canal": "M\\u0026M Tech",
+  "curtidas": 36,
+  "idioma": "en",
+  "publicado": "1 de abr. de 2024",
+  "visualizacoes": 1371
+ },
+ "QZ2nyxzZXPY": {
+  "ano": 2022,
+  "canal": "Diolinux",
+  "curtidas": 26012,
+  "publicado": "27 de dez. de 2022",
+  "visualizacoes": 465412
+ },
+ "Qmj5UQRkL4s": {
+  "ano": 2022,
+  "canal": "Python Morsels",
+  "curtidas": 98,
+  "idioma": "en",
+  "publicado": "3 de nov. de 2022",
+  "visualizacoes": 16105
+ },
+ "RpUaZSOtbwY": {
+  "ano": 2022,
+  "canal": "otensor",
+  "curtidas": 86,
+  "publicado": "1 de out. de 2022",
+  "visualizacoes": 2709
+ },
+ "SBV5QxoNUkw": {
+  "ano": 2022,
+  "canal": "I love Python",
+  "curtidas": 12,
+  "publicado": "12 de nov. de 2022",
+  "visualizacoes": 400
+ },
+ "T17BTNKBeJY": {
+  "ano": 2022,
+  "canal": "Otávio Miranda",
+  "curtidas": 2018,
+  "publicado": "5 de set. de 2022",
+  "visualizacoes": 26299
+ },
+ "UCOJWSnKCT0": {
+  "ano": 2019,
+  "canal": "Otávio Miranda",
+  "curtidas": 1812,
+  "motivo": "abrir e gravar arquivos não mudou, e ele é o mais visto que achei em português",
+  "publicado": "11 de ago. de 2019",
+  "visualizacoes": 49002
+ },
+ "UO4MtRh3abw": {
+  "ano": 2020,
+  "canal": "2001 Engenharia",
+  "curtidas": 870,
+  "motivo": "Big O é matemática, não envelhece, e o vídeo usa Python",
+  "publicado": "13 de abr. de 2020",
+  "visualizacoes": 19825
+ },
+ "Vw6gLypRKmY": {
+  "ano": 2017,
+  "canal": "Curso em Vídeo",
+  "curtidas": 109575,
+  "motivo": "é uma segunda opção, com milhões de visualizações. Os operadores continuam os mesmos",
+  "publicado": "7 de jun. de 2017",
+  "visualizacoes": 2803769
+ },
+ "W9vUfpe0OPM": {
+  "ano": 2025,
+  "canal": "The Code Guy",
+  "curtidas": 18,
+  "idioma": "en",
+  "publicado": "19 de jul. de 2025",
+  "visualizacoes": 732
+ },
+ "XGtNomRje6o": {
+  "ano": 2026,
+  "canal": "Leandro Hirt",
+  "curtidas": 342,
+  "publicado": "19 de abr. de 2026",
+  "visualizacoes": 7255
+ },
+ "Y6D2XaFV3Cc": {
+  "ano": 2024,
+  "canal": "Timnology",
+  "curtidas": 683,
+  "idioma": "en",
+  "publicado": "25 de out. de 2024",
+  "visualizacoes": 14939
+ },
+ "YQAe1Z_R5RE": {
+  "ano": 2023,
+  "canal": "Programador Aventureiro",
+  "curtidas": 82,
+  "publicado": "11 de out. de 2023",
+  "visualizacoes": 1142
+ },
+ "ZLtLaOGbhzE": {
+  "ano": 2024,
+  "canal": "Luciano Digiampietri",
+  "curtidas": 34,
+  "publicado": "21 de fev. de 2024",
+  "visualizacoes": 1049
+ },
+ "aDS0tfCfUt0": {
+  "ano": 2024,
+  "canal": "Lan Code",
+  "curtidas": 186,
+  "publicado": "3 de set. de 2024",
+  "visualizacoes": 2048
+ },
+ "bC_aA3Tshgs": {
+  "ano": 2023,
+  "canal": "Café com Bug",
+  "curtidas": 451,
+  "publicado": "9 de mar. de 2023",
+  "visualizacoes": 7245
+ },
+ "bYfMD0m49_I": {
+  "ano": 2023,
+  "canal": "O Pythonista",
+  "curtidas": 30,
+  "publicado": "15 de abr. de 2023",
+  "visualizacoes": 187
+ },
+ "cHraQ2I0Xgk": {
+  "ano": 2022,
+  "canal": "Eduardo Mendes",
+  "curtidas": 644,
+  "publicado": "30 de mai. de 2022",
+  "visualizacoes": 7430
+ },
+ "dJyZmwLpxnE": {
+  "ano": 2026,
+  "canal": "Curso em Vídeo",
+  "curtidas": 3463,
+  "publicado": "12 de jan. de 2026",
+  "visualizacoes": 54853
+ },
+ "e0xJbH3sEz4": {
+  "ano": 2026,
+  "canal": "aulasdev",
+  "curtidas": 4,
+  "publicado": "26 de out. de 2026",
+  "visualizacoes": 285
+ },
+ "ecXzb6az1rg": {
+  "ano": 2025,
+  "canal": "Microsoft Reactor",
+  "curtidas": 31,
+  "publicado": "20 de mai. de 2025",
+  "visualizacoes": 533
+ },
+ "ef-78uxqFig": {
+  "ano": 2023,
+  "canal": "Stephanie Cardoso",
+  "curtidas": 609,
+  "publicado": "5 de out. de 2023",
+  "visualizacoes": 8496
+ },
+ "ejK8IO6adZI": {
+  "ano": 2023,
+  "canal": "SatellaSoft",
+  "curtidas": 33,
+  "publicado": "25 de out. de 2023",
+  "visualizacoes": 629
+ },
+ "etjJ_4Eqrk8": {
+  "ano": 2018,
+  "canal": "Curso em Vídeo",
+  "curtidas": 12426,
+  "motivo": "explica escopo, docstring e valor padrão juntos, e nada disso mudou",
+  "publicado": "22 de nov. de 2018",
+  "visualizacoes": 338551
+ },
+ "fTZKQ8xpb50": {
+  "ano": 2021,
+  "canal": "Programe Python",
+  "curtidas": 311,
+  "motivo": "a sintaxe não mudou, e a aprovação é alta: 311 curtidas em 2 mil visualizações",
+  "publicado": "15 de jun. de 2021",
+  "visualizacoes": 2527
+ },
+ "fYEQ1hH87Io": {
+  "ano": 2024,
+  "canal": "Hashtag Programação",
+  "curtidas": 2192,
+  "publicado": "28 de mar. de 2024",
+  "visualizacoes": 40538
+ },
+ "gHrc6FLBh20": {
+  "ano": 2019,
+  "canal": "Otávio Miranda",
+  "curtidas": 744,
+  "motivo": "iteradores não mudaram, e ele liga este tópico ao próximo",
+  "publicado": "3 de jul. de 2019",
+  "visualizacoes": 10763
+ },
+ "gadMAObZ_1Y": {
+  "ano": 2022,
+  "canal": "Eduardo Mendes",
+  "curtidas": 815,
+  "publicado": "7 de nov. de 2022",
+  "visualizacoes": 10952
+ },
+ "gbZ_mfP0uto": {
+  "ano": 2022,
+  "canal": "Academia Hopper",
+  "curtidas": 121,
+  "publicado": "24 de mar. de 2022",
+  "visualizacoes": 1584
+ },
+ "gt_Il1VSz5E": {
+  "ano": 2025,
+  "canal": "InfoWorld",
+  "curtidas": 54,
+  "idioma": "en",
+  "publicado": "4 de fev. de 2025",
+  "visualizacoes": 1990
+ },
+ "huxF43B5_U4": {
+  "ano": 2026,
+  "canal": "Leandro Hirt",
+  "curtidas": 61,
+  "publicado": "21 de fev. de 2026",
+  "visualizacoes": 1533
+ },
+ "i6KP_HGGOuM": {
+  "ano": 2026,
+  "canal": "Bits Conceituais",
+  "curtidas": 24,
+  "publicado": "6 de jan. de 2026",
+  "visualizacoes": 276
+ },
+ "i82yiSj6wIA": {
+  "ano": 2025,
+  "canal": "Área Tech Angola",
+  "curtidas": 23,
+  "publicado": "6 de jun. de 2025",
+  "visualizacoes": 518
+ },
+ "jSFkCqMCuLE": {
+  "ano": 2025,
+  "canal": "Fernando Leonid",
+  "curtidas": 151,
+  "publicado": "21 de jul. de 2025",
+  "visualizacoes": 2332
+ },
+ "jX4Ai-ZWkj4": {
+  "ano": 2025,
+  "canal": "Otávio Miranda",
+  "curtidas": 45,
+  "publicado": "13 de jul. de 2025",
+  "visualizacoes": 517
+ },
+ "jq4AxdaCID0": {
+  "ano": 2024,
+  "canal": "Eder TV",
+  "curtidas": 41,
+  "publicado": "27 de nov. de 2024",
+  "visualizacoes": 595
+ },
+ "juPjfZ5B5Y8": {
+  "ano": 2023,
+  "canal": "Ygor Amaral",
+  "curtidas": 105,
+  "publicado": "22 de nov. de 2023",
+  "visualizacoes": 1979
+ },
+ "lGRPOiO_4_A": {
+  "ano": 2025,
+  "canal": "Eduardo Mendes",
+  "curtidas": 365,
+  "publicado": "3 de nov. de 2025",
+  "visualizacoes": 3763
+ },
+ "m1_48lmAX-Y": {
+  "ano": 2023,
+  "canal": "Eduardo Mendes",
+  "curtidas": 553,
+  "publicado": "1 de mai. de 2023",
+  "visualizacoes": 7295
+ },
+ "nMSPOFUfD0E": {
+  "ano": 2026,
+  "canal": "ErrorFixer",
+  "curtidas": 0,
+  "idioma": "en",
+  "publicado": "13 de ago. de 2026",
+  "visualizacoes": 69
+ },
+ "oAkLSJNr5zY": {
+  "ano": 2025,
+  "canal": "Corey Schafer",
+  "curtidas": 6871,
+  "idioma": "en",
+  "publicado": "20 de ago. de 2025",
+  "visualizacoes": 226724
+ },
+ "oITM2W6h-gg": {
+  "ano": 2017,
+  "canal": "Eduardo Cuducos",
+  "curtidas": 79,
+  "motivo": "foi o único que achei em português dedicado ao unittest.mock. Os exemplos com Django são opcionais",
+  "publicado": "25 de jan. de 2017",
+  "visualizacoes": 1782
+ },
+ "oIwRnMT6A6o": {
+  "ano": 2024,
+  "canal": "Lan Code",
+  "curtidas": 175,
+  "publicado": "18 de jun. de 2024",
+  "visualizacoes": 2111
+ },
+ "oOUyhGNib2Q": {
+  "ano": 2017,
+  "canal": "Curso em Vídeo",
+  "curtidas": 77444,
+  "motivo": "o módulo random continua igual, e a aula é muito aprovada",
+  "publicado": "24 de jul. de 2017",
+  "visualizacoes": 2109201
+ },
+ "pyZmtVB7ofY": {
+  "ano": 2022,
+  "canal": "Indently",
+  "curtidas": 1163,
+  "idioma": "en",
+  "publicado": "25 de dez. de 2022",
+  "visualizacoes": 29319
+ },
+ "q5teAs_158o": {
+  "ano": 2020,
+  "canal": "DesCOMPlica, Oliba!",
+  "curtidas": 508,
+  "motivo": "o assunto é um padrão antigo e estável, e a explicação é simples",
+  "publicado": "21 de mai. de 2020",
+  "visualizacoes": 12027
+ },
+ "q_P-2h5L1cE": {
+  "ano": 2025,
+  "canal": "Eduardo Mendes",
+  "curtidas": 239,
+  "publicado": "24 de fev. de 2025",
+  "visualizacoes": 2102
+ },
+ "s3r8_Aug4y8": {
+  "ano": 2019,
+  "canal": "Curso em Vídeo",
+  "curtidas": 10738,
+  "motivo": "a importação de módulos não mudou, e a aula é muito aprovada",
+  "publicado": "24 de abr. de 2019",
+  "visualizacoes": 253290
+ },
+ "sowW5RgMjqA": {
+  "ano": 2020,
+  "canal": "Alura",
+  "curtidas": 1036,
+  "motivo": "o conceito de rebase não mudou, e a explicação da Alura vai direto a ele",
+  "publicado": "30 de nov. de 2020",
+  "visualizacoes": 17278
+ },
+ "vvAnhZ4Mo34": {
+  "ano": 2024,
+  "canal": "Vale Cursos",
+  "curtidas": 11,
+  "publicado": "5 de mar. de 2024",
+  "visualizacoes": 328
+ },
+ "wVBPDWmVIF4": {
+  "ano": 2024,
+  "canal": "Charly Braga",
+  "curtidas": 3,
+  "publicado": "27 de dez. de 2024",
+  "visualizacoes": 81
+ },
+ "wZT-nuBMW7o": {
+  "ano": 2026,
+  "canal": "Curso em Vídeo",
+  "curtidas": 1319,
+  "publicado": "5 de abr. de 2026",
+  "visualizacoes": 21097
+ },
+ "wv3j-xOSmNo": {
+  "ano": 2026,
+  "canal": "Raniery Programador",
+  "curtidas": 0,
+  "publicado": "14 de out. de 2026",
+  "visualizacoes": 96
+ },
+ "xAOBQtSVI_k": {
+  "ano": 2020,
+  "canal": "Curso em Vídeo",
+  "curtidas": 8816,
+  "motivo": "branches funcionam do mesmo jeito, e ele é um dos mais curtidos em português sobre o assunto",
+  "publicado": "29 de abr. de 2020",
+  "visualizacoes": 141336
+ },
+ "xM-bZSDGjzA": {
+  "ano": 2024,
+  "canal": "SD Inovações",
+  "curtidas": 211,
+  "publicado": "16 de set. de 2024",
+  "visualizacoes": 7513
+ },
+ "xhg1dJHLqSM": {
+  "ano": 2024,
+  "canal": "Timnology",
+  "curtidas": 418,
+  "idioma": "en",
+  "publicado": "28 de nov. de 2024",
+  "visualizacoes": 13071
+ },
+ "xz2B3bfNjEk": {
+  "ano": 2019,
+  "canal": "Curso em Vídeo",
+  "curtidas": 15257,
+  "motivo": "try e except não mudaram, e os vídeos novos que achei tinham poucas visualizações",
+  "publicado": "11 de jul. de 2019",
+  "visualizacoes": 252977
+ },
+ "yJwD2ii4pEY": {
+  "ano": 2023,
+  "canal": "Milson Antonio",
+  "curtidas": 50,
+  "publicado": "13 de nov. de 2023",
+  "visualizacoes": 955
+ },
+ "z04UFxhm2w8": {
+  "ano": 2025,
+  "canal": "Área Tech Angola",
+  "curtidas": 50,
+  "publicado": "2 de jun. de 2025",
+  "visualizacoes": 534
+ },
+ "zUwZNb5Vc1U": {
+  "ano": 2022,
+  "canal": "Otávio Miranda",
+  "curtidas": 1089,
+  "publicado": "1 de ago. de 2022",
+  "visualizacoes": 14144
+ }
+}

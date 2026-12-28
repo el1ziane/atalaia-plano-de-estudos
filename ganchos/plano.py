@@ -148,12 +148,55 @@ def criar(caminho, titulo, corpo, descricao="", topo=""):
 
 # ---------- Aulas opcionais ----------
 
+VIDEO = re.compile(r"\[[^\]]+\]\(https://www\.youtube\.com/watch\?v=([\w-]{11})(?:&t=(\d+)s)?\)")
+ANO_RECENTE = 2022
+
+
+def contar(numero, nome):
+    """12345 vira '12 mil visualizações'; números pequenos ficam como estão."""
+    if numero >= 1_000_000:
+        return f"{numero / 1_000_000:.1f} milhões de {nome}".replace(".", ",")
+    return f"{numero // 1000} mil {nome}" if numero >= 1000 else f"{numero} {nome}"
+
+
+def com_dados_do_video(linha, videos, curto=False):
+    """Acrescenta canal, ano, público e idioma depois de cada link de vídeo."""
+    motivos = []
+
+    def trocar(m):
+        v = videos.get(m[1])
+        if not v:
+            raise PluginError(f"Vídeo fora de aulas/videos.json: {m[0]}")
+        if v["ano"] < ANO_RECENTE:
+            if "motivo" not in v:
+                raise PluginError(f"Vídeo de {v['ano']} sem motivo em aulas/videos.json: {m[0]}")
+            motivos.append(v["motivo"])
+        if curto:
+            return f"{m[0]} ({v['ano']})"
+        dados = [v["canal"], str(v["ano"]), contar(v["visualizacoes"], "visualizações")]
+        if v["curtidas"]:
+            dados.append(contar(v["curtidas"], "curtidas"))
+        if v.get("idioma") == "en":
+            dados.append("em inglês")
+        if m[2]:
+            horas, resto = divmod(int(m[2]), 3600)
+            minutos, segundos = divmod(resto, 60)
+            dados.append(f"começa em {horas}:{minutos:02}:{segundos:02}" if horas else f"começa em {minutos}:{segundos:02}")
+        return f"{m[0]} ({', '.join(dados)})"
+
+    linha = VIDEO.sub(trocar, linha)
+    if curto or not motivos:
+        return linha
+    return linha + "".join(f"<br>*Por que um vídeo mais antigo:* {motivo}." for motivo in motivos)
+
+
 def ler_aula(nome):
     """Lê aulas/<nome>.md e separa os links 🎬 e 📄 de cada assunto."""
     arquivo = AULAS / f"{nome}.md"
     if not arquivo.exists():
         return None
     assuntos, corpo = [], ""
+    videos_conferidos = json.loads((AULAS / "videos.json").read_text(encoding="utf-8"))
     for titulo, texto in dividir(arquivo.read_text(encoding="utf-8"), 2):
         if titulo is None:
             corpo = texto
@@ -166,7 +209,11 @@ def ler_aula(nome):
             ancora = f"assunto-{len(assuntos) + 1}"
             if not videos or not leituras:
                 raise PluginError(f"{arquivo.name}: falta vídeo ou leitura em '{titulo}'")
-            assuntos.append({"titulo": titulo, "ancora": ancora, "videos": videos, "leituras": leituras})
+            assuntos.append({
+                "titulo": titulo, "ancora": ancora, "leituras": leituras,
+                "videos": [com_dados_do_video(v, videos_conferidos, curto=True) for v in videos],
+            })
+            texto = re.sub(r"(?m)^- 🎬 .*$", lambda m: com_dados_do_video(m[0], videos_conferidos), texto)
         corpo += f"\n\n## {titulo} {{ #{ancora} }}\n{texto}"
     return {"assuntos": assuntos, "corpo": corpo}
 
@@ -175,7 +222,7 @@ def tabela_de_estudo(aula, endereco):
     """Tabela com vídeo e leitura de cada assunto, mostrada na página da semana."""
     # Só os links entram na tabela; os comentários ficam na aula.
     so_links = lambda itens: "<br>".join(
-        link for item in itens for link in re.findall(r"\[[^\]]+\]\([^)]+\)", item)
+        link for item in itens for link in re.findall(r"\[[^\]]+\]\([^)]+\)(?: \(\d{4}\))?", item)
     ) or "Reveja os vídeos anteriores"
     linhas = [
         f"| [{a['titulo']}]({endereco}#{a['ancora']}) | {so_links(a['videos'])} | {so_links(a['leituras'])} |"

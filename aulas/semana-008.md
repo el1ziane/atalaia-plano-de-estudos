@@ -2,7 +2,7 @@ Programas quebram. Nesta semana você aprende a ler o que o erro diz, a decidir 
 
 ## Ler um *traceback*
 
-- 🎬 [Traceback: Python's tracebacks explained](https://www.youtube.com/watch?v=Qmj5UQRkL4s) (em inglês)
+- 🎬 [Tracebacks do Python explicados](https://www.youtube.com/watch?v=Qmj5UQRkL4s)
 - 📄 [Erros e exceções](https://docs.python.org/pt-br/3/tutorial/errors.html) (tutorial oficial, em português)
 
 Quando algo dá errado, o Python mostra o caminho percorrido até o erro. **Comece pela última linha**: ela traz o tipo e a mensagem. Depois suba, procurando a última linha que é do **seu** arquivo.
@@ -28,7 +28,7 @@ De baixo para cima: houve divisão por zero; foi na linha 3, dentro de `media`; 
 
 ## Exceções: `try` e `except`
 
-- 🎬 [Tratamento de erros e exceções](https://www.youtube.com/watch?v=xz2B3bfNjEk) (Curso em Vídeo, aula 23)
+- 🎬 [Tratamento de erros e exceções](https://www.youtube.com/watch?v=xz2B3bfNjEk)
 - 📄 [Tratamento de exceções](https://docs.python.org/pt-br/3/tutorial/errors.html#handling-exceptions) (tutorial oficial, em português)
 
 ```python
@@ -77,7 +77,7 @@ except ValueError as erro:
 
 ## Depurar no VS Code
 
-- 🎬 [VS Code e Python: como debugar](https://www.youtube.com/watch?v=gbZ_mfP0uto) (Academia Hopper)
+- 🎬 [VS Code e Python: como debugar](https://www.youtube.com/watch?v=gbZ_mfP0uto)
 - 📄 [Python debugging in VS Code](https://code.visualstudio.com/docs/python/debugging) (documentação oficial, em inglês)
 
 O depurador congela o programa na linha que você escolher e deixa você olhar as variáveis. É melhor do que espalhar `print`, porque você faz perguntas novas sem mexer no código.
@@ -105,8 +105,8 @@ print(soma_pares([1, 2, 3, 4]))  # → 4
 
 ## Registros com `logging`
 
-- 🎬 [Logging no Python, do básico ao avançado, aula 1](https://www.youtube.com/watch?v=OyKYVnNeFSE) (Otávio Miranda)
-- 🎬 [Como criar logs em Python? Live de Python 198](https://www.youtube.com/watch?v=PGAOqAWuwC0) (Eduardo Mendes; para aprofundar)
+- 🎬 [Logging no Python, do básico ao avançado, aula 1](https://www.youtube.com/watch?v=OyKYVnNeFSE)
+- 🎬 [Como criar logs em Python? Live de Python 198](https://www.youtube.com/watch?v=PGAOqAWuwC0) (para aprofundar)
 - 📄 [Tutorial de logging](https://docs.python.org/pt-br/3/howto/logging.html) (documentação oficial, em português)
 
 O `print` fala com quem **usa** o programa. O log fala com quem **investiga** depois. Ele traz horário e gravidade, e pode ser ligado e desligado sem mexer no código.
@@ -137,7 +137,7 @@ Nunca registre senhas, chaves ou dados pessoais. O log costuma ser lido por mais
 
 ## Expressões regulares
 
-- 🎬 [Expressões regulares em Python, parte 1](https://www.youtube.com/watch?v=wBI0yv2FG6U) (Otávio Miranda)
+- 🎬 [Expressões regulares: tutorial completo para iniciantes](https://www.youtube.com/watch?v=Ju2J9cYzKSA)
 - 📄 [Expressões regulares HOWTO](https://docs.python.org/pt-br/3/howto/regex.html) (documentação oficial)
 
 Expressão regular é a descrição de um formato: "quatro números, um traço, dois números". Serve para reconhecer e recortar textos.
