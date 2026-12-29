@@ -1929,3 +1929,161 @@ R: Uma regra da casa que roda sozinha sobre o catálogo, como "tabela com dado p
 ### LGPD
 P: Trocar o e-mail pelo SHA-256 dele anonimiza?
 R: Não. Basta calcular o de uma lista de e-mails e comparar. Continua sendo dado pessoal; use HMAC com uma chave guardada.
+
+## Semana 127
+
+### Interface do conector
+P: Por que o conector declara o que sabe fazer, em vez de falhar no método?
+R: A tela pode esconder a opção antes do clique, e a tabela da documentação sai da mesma lista.
+
+### Configuração tipada
+P: O que o `SecretStr` do Pydantic garante no formulário?
+R: O esquema marca o campo como senha e só de escrita, e o valor aparece como asteriscos se alguém o imprimir.
+
+### Descoberta por entry points
+P: Por que só chamar `load()` na hora do uso?
+R: Ele importa o módulo. Importar dezenas de bibliotecas de banco na abertura atrasa o aplicativo.
+
+### Testes de contrato
+P: Você achou um defeito em um conector. Onde escreve o teste?
+R: Na suíte de contrato, se a regra vale para todos. Assim, os outros também passam a ser verificados.
+
+## Semana 129
+
+### SQLAlchemy
+P: Quando usar ADBC no lugar de um driver comum?
+R: Para trazer muitas linhas: ele entrega colunas Arrow, sem montar tuplas. Melhor ainda é fazer a conta no banco e não trazer.
+
+### Inspeção de catálogo
+P: Uma coluna `boolean` criada no MySQL volta como quê?
+R: `TINYINT`. O apelido se perde na criação, e o conector só pode adivinhar pelo `TINYINT(1)`.
+
+### Estatísticas aproximadas
+P: Um teste pode usar o número de distintos de `pg_stats`?
+R: Não. Ele é uma estimativa do último `ANALYZE`. Serve para mostrar, marcado como aproximado.
+
+### Testes com Testcontainers
+P: Como descobrir a permissão mínima de um conector?
+R: Testando: comece com um usuário sem nenhuma e acrescente até funcionar.
+
+## Semana 131
+
+### Autenticação em nuvem
+P: Qual é a credencial mais segura para um programa na nuvem?
+R: A identidade do lugar onde ele roda. Ela dura minutos, e não há chave guardada para vazar.
+
+### Custo de consultas
+P: `SELECT * … LIMIT 10` é barato no BigQuery?
+R: Não. O `LIMIT` corta a resposta, e não a leitura. Escolha colunas e partições.
+
+### Formatos de tabela
+P: O que dá errado ao ler os Parquets de uma tabela Delta direto da pasta?
+R: Entram linhas apagadas e versões antigas. O número sai maior, sem nenhum erro.
+
+### Leitura de data lakes
+P: O que um emulador de nuvem não prova?
+R: Permissões, custo, limites e desempenho. Ele aceita qualquer senha. Serve para testar o caminho do código.
+
+## Semana 133
+
+### APIs REST
+P: Quais erros de uma API merecem nova tentativa?
+R: Os passageiros: `429`, `502`, `503`, `504` e queda de rede. Senha errada e endereço inexistente, não.
+
+### Esquemas de dashboards
+P: Um gráfico foi escrito em SQL livre. Como saber de que tabelas ele depende?
+R: Lendo o SQL dele com o SQLGlot, e marcando que a ligação foi deduzida.
+
+### Metadados de DAGs
+P: Por que voltar alguns minutos a cada sincronização por data?
+R: Um registro pode aparecer atrasado na API. Sobrepor o período e gravar por identificador evita perder e duplicar.
+
+### Kafka
+P: Como contar as mensagens de um tópico sem consumir nenhuma?
+R: Somando, em cada partição, a última posição menos a primeira. Em tópicos compactados, é aproximado.
+
+## Semana 135
+
+### Lidar com APIs
+P: O navegador usa um endereço interno que devolve o que você quer. Pode usar?
+R: Não em um projeto público. Ele muda sem aviso e costuma ser proibido pelos termos.
+
+### Respostas gravadas
+P: O VCR esconde a chave do pedido. O que ainda pode vazar?
+R: A resposta, com nomes, e-mails e tokens. Grave só com dados inventados e leia o arquivo antes do commit.
+
+### Como dividir
+P: O que torna boa uma issue que pede ajuda com um conector?
+R: Um passo pequeno, com o comando, o que se espera ver e quem responde às dúvidas.
+
+## Semana 137
+
+### Conectores beta
+P: Por que multiplicar procura por "posso testar", e não somar?
+R: Um conector muito pedido que ninguém consegue testar vale pouco. Somando, ele iria para o topo.
+
+### Geração de documentação
+P: De onde deve sair a tabela de capacidades dos conectores?
+R: Da própria classe. Escrita à mão, ela envelhece no primeiro mês.
+
+### Política de manutenção
+P: Como remover um conector sem saber quem usa?
+R: Avise por uma versão, na hora do uso, com prazo, alternativa e o link de uma issue. Remova só na seguinte.
+
+## Semana 139
+
+### OpenTelemetry
+P: Para que servem métricas, rastros e registros, em uma investigação?
+R: A métrica avisa que piorou, o rastro mostra em que trecho, e o registro conta o que houve.
+
+### Prometheus e Grafana
+P: O painel mostra sempre 4,75 s, e a aplicação responde em 0,2 s. O que desconfiar?
+R: Das faixas do histograma. Se tudo cai em uma faixa larga, o percentil é um chute dentro dela.
+
+### Logs estruturados
+P: Por que não usar o nome da tabela como etiqueta de uma métrica?
+R: Cada valor cria uma série nova, e a memória do Prometheus acaba. O detalhe vai para o rastro ou o registro.
+
+### Testes de carga
+P: Qual é a diferença entre o modelo aberto e o fechado?
+R: No fechado, quem espera pede menos e esconde a lentidão. No aberto, os pedidos chegam no ritmo marcado, como na vida real.
+
+### Escrever o que é
+P: O SLO é 99% em 30 dias. Quanto é o orçamento de erro?
+R: 1%, ou 7 horas e 12 minutos. Enquanto há folga, dá para lançar; quando acaba, a prioridade é consertar.
+
+## Semana 141
+
+### Varredura (Trivy
+P: Por que usar `--ignore-unfixed` na CI?
+R: Para parar só quando há algo a fazer. Um alerta que nunca apaga ensina todo mundo a ignorar.
+
+### Dependabot ou Renovate
+P: O que um `SECURITY.md` precisa dizer?
+R: Por onde avisar em particular, em quanto tempo você responde, quais versões recebem correção e o que acontece depois.
+
+### Hardening
+P: O disco do contêiner é só de leitura, e o DuckDB precisa gravar temporários. O que fazer?
+R: Montar um `emptyDir` com tamanho máximo em `/tmp`, e manter a regra.
+
+### Backup
+P: Como saber que um backup presta?
+R: Restaurando, subindo a aplicação e usando uma conexão com senha guardada. Só assim aparece a chave esquecida.
+
+## Semana 143
+
+### Documentação de instalação
+P: Como testar um guia de instalação?
+R: Com alguém de fora, em silêncio. Cada pergunta dessa pessoa é uma frase que falta.
+
+### Política de versões
+P: O que a versão 1.0 cobre?
+R: A superfície pública que você listou: API, arquivo de projeto, comandos, conectores e valores do chart. O resto pode mudar.
+
+### Migrações de banco
+P: O que é expandir e contrair?
+R: Criar o novo sem tirar o velho, copiar em lotes e só apagar o antigo na versão seguinte. Ninguém espera, e dá para voltar atrás.
+
+### Versão de suporte
+P: Por que uma pessoa sozinha deve evitar prometer LTS?
+R: Cada correção precisa ser levada e testada em mais de um ramo. É melhor prometer a última 1.x e cumprir.
