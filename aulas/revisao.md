@@ -1783,3 +1783,149 @@ R: A tarefa roda em qualquer imagem, com as próprias bibliotecas, sem instalar 
 ### Logs e eventos
 P: A imagem do Job não existe. O Job avisa?
 R: Não. Ele fica esperando, e o motivo aparece no pod, como `ImagePullBackOff`. O programa precisa olhar os dois.
+
+## Semana 113
+
+### Projeto dbt
+P: Quando trocar uma `table` por `incremental`?
+R: Quando refazer tudo incomoda. O preço é um risco novo: mudanças antigas podem escapar da janela, e às vezes é preciso `--full-refresh`.
+
+### `ref()` e `source()`
+P: Por que não escrever o nome da tabela direto no modelo?
+R: O dbt descobre a ordem lendo os `ref`. Com o nome fixo, ele não vê a dependência e pode rodar fora de ordem.
+
+### Macros e Jinja
+P: Como ver o SQL que uma macro virou?
+R: Com `dbt compile --select modelo`, ou no `compiled_code` do `manifest.json`.
+
+### `dbt docs generate`
+P: Por que copiar o `run_results.json` antes do `dbt docs generate`?
+R: O `docs generate` escreve por cima, com os testes marcados como `success` sem ter rodado nenhum.
+
+### Adapters
+P: O que é um adaptador do dbt?
+R: A peça que ensina o dbt a falar com um banco. O projeto é quase o mesmo, e o adaptador cuida do SQL de cada um.
+
+## Semana 115
+
+### Estrutura de
+P: Qual arquivo do dbt diz o que existe, qual diz o que aconteceu e qual diz como ficou no banco?
+R: `manifest.json`, `run_results.json` e `catalog.json`, nessa ordem.
+
+### Linhagem a partir do manifest
+P: Para a linhagem de coluna, você lê `raw_code` ou `compiled_code`?
+R: `compiled_code`. O outro ainda tem Jinja, que não é SQL.
+
+### Descrições, tags
+P: Para que serve uma exposure?
+R: Para registrar quem consome o modelo fora do dbt, como um painel. Ela responde quem vai notar quando algo quebra.
+
+### Resultados de testes
+P: Um teste com `error` achou um problema nos dados?
+R: Não. Ele nem rodou direito, então não diz nada sobre os dados. Quem achou problema é `fail`.
+
+### Compatibilidade entre versões
+P: Seu leitor recebe um manifesto com um campo desconhecido. O que ele faz?
+R: Ignora e segue. Seja tolerante no que não usa e exigente no que usa.
+
+## Semana 117
+
+### Padrões de execução
+P: Qual é a vantagem de um pod por `dbt build`?
+R: As dependências do dbt ficam isoladas das do Airflow, e a DAG continua com uma linha. O preço é ver só uma tarefa para o projeto todo.
+
+### Publicar artefatos
+P: Por que `dbt build && enviar` está errado?
+R: Quando o dbt falha, nada é enviado, e é nesse dia que o resultado mais importa. Guarde o código, envie sempre e saia com ele.
+
+### Falhas parciais
+P: Vale repetir a tarefa quando um teste do dbt reprova?
+R: Não: os dados continuarão ruins. Vale para `error`, que pode ter sido a rede.
+
+### Onde o Atalaia entra
+P: Que `trigger_rule` usa a tarefa que lê os resultados do dbt?
+R: `all_done`. Com o padrão, ela não rodaria justamente quando o dbt falha.
+
+### Converter testes
+P: O que o teste `unique` do dbt faz com nulos?
+R: Ignora. Um tradutor precisa manter esse comportamento, ou as contagens não batem.
+
+## Semana 119
+
+### Entidades (serviço
+P: Por que uma entidade tem um `id` e um nome qualificado?
+R: O `id` nunca muda e liga as tabelas. O nome é para pessoas e muda quando alguém renomeia algo.
+
+### Versionamento de entidades
+P: Alguém salvou sem mudar nada. Nasce uma versão?
+R: Não. Compare antes de gravar, ou as mudanças de verdade se perdem entre versões iguais.
+
+### Relacionamentos (donos
+P: Por que o dono de uma tabela deve ser uma equipe?
+R: Pessoas mudam de emprego. Uma equipe continua respondendo, e a tabela não fica órfã.
+
+### JSON Schema/Pydantic
+P: Em um PATCH, qual é a diferença entre não enviar um campo e enviar nulo?
+R: Não enviar mantém o valor. Enviar nulo apaga. O `exclude_unset` do Pydantic separa os dois.
+
+### Eventos de mudança
+P: Por que gravar o evento na mesma transação da mudança?
+R: Para nunca existir mudança sem aviso, nem aviso de algo que não aconteceu. É o padrão outbox.
+
+## Semana 121
+
+### Busca (PostgreSQL
+P: O que a busca textual faz que o `LIKE` não faz?
+R: Compara raízes de palavras, então acento e plural não atrapalham, e dá nota para ordenar os resultados.
+
+### Glossário de negócio
+P: Que erro uma árvore de termos precisa impedir?
+R: O ciclo: um termo abaixo dele mesmo. Consultas que sobem a árvore nunca terminariam.
+
+### Tags e classificações
+P: Achar um CPF válido em mil linhas prova que a coluna guarda CPF?
+R: Não. Um número qualquer passa na conta 1 vez em 100. É a proporção de válidos que decide.
+
+### Permissões por domínio
+P: Por que filtrar a permissão dentro da consulta de busca, e não depois?
+R: Depois, as páginas ficam pela metade e o total denuncia o que a pessoa não deveria saber.
+
+## Semana 123
+
+### OpenLineage (eventos
+P: Por que o OpenLineage guarda o job entre duas tabelas?
+R: Porque, quando algo quebra, é preciso saber quem escreveu aquela tabela e onde está o código.
+
+### Linhagem de tabela e de coluna
+P: Qual é a diferença entre linhagem direta e indireta?
+R: Na direta, o valor vem da coluna. Na indireta, ela só decide quais linhas entram, como em um `WHERE`.
+
+### Armazenar e consultar
+P: Por que usar `UNION`, e não `UNION ALL`, ao percorrer o grafo?
+R: `UNION` descarta repetidos a cada volta. Com `ALL`, cada caminho é contado de novo, e o número explode.
+
+### Visualização com React Flow
+P: Uma tabela tem 800 dependentes. O que a tela mostra?
+R: O número, sem abrir tudo. Comece com um passo para cada lado e deixe a pessoa expandir.
+
+### Análise de impacto
+P: A análise diz que nada depende da coluna. Pode apagar?
+R: Ela só diz que não conhece nada que dependa. Uma planilha ligada direto ao banco não aparece.
+
+## Semana 125
+
+### Contratos de dados
+P: O que um contrato tem que um esquema não tem?
+R: Um responsável, os consumidores, um prazo, regras de qualidade e uma versão que avisa quando algo quebra.
+
+### Incidentes de qualidade
+P: O mesmo teste falhou sete dias seguidos. Quantos incidentes?
+R: Um, com sete ocorrências. Avise quando nasce e quando volta depois de resolvido.
+
+### Alertas, painéis
+P: O que é uma política como código?
+R: Uma regra da casa que roda sozinha sobre o catálogo, como "tabela com dado pessoal precisa de dono".
+
+### LGPD
+P: Trocar o e-mail pelo SHA-256 dele anonimiza?
+R: Não. Basta calcular o de uma lista de e-mails e comparar. Continua sendo dado pessoal; use HMAC com uma chave guardada.
