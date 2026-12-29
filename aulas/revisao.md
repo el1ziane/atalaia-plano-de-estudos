@@ -1553,3 +1553,171 @@ R: O problema. Sem ver o dado errado antes, o resultado não significa nada.
 ### Onde divulgar
 P: Que sinal mostra que o lançamento funcionou melhor do que as estrelas?
 R: Issues abertas por pessoas de fora: elas instalaram, usaram e se importaram.
+
+## Semana 91
+
+### Camadas e cache
+P: Por que copiar o arquivo de dependências antes do código no Dockerfile?
+R: Quando uma camada muda, as seguintes são refeitas. Assim, mudar o código não reinstala as dependências.
+
+### Dockerfile multi-stage
+P: O que o multi-stage deixa de fora da imagem final?
+R: As ferramentas usadas só para construir. No exemplo, a imagem caiu de 1,68 GB para 221 MB.
+
+### `.dockerignore`, redes
+P: A API está `unhealthy` no Compose, com `restart: unless-stopped`. Ela reinicia?
+R: Não. O `restart` só age quando o processo termina. O healthcheck do Compose avisa e controla a partida dos outros.
+
+### Docker Compose
+P: O que o `:?` faz em `${SENHA:?mensagem}`?
+R: Impede o Compose de subir sem a variável e mostra a mensagem.
+
+### Registries
+P: Qual é a diferença entre as etiquetas `1.2.3` e `1.2`?
+R: `1.2.3` não muda nunca. `1.2` acompanha as correções daquela versão.
+
+### Linux para contêineres
+P: O contêiner leva 10 segundos para parar e sai com 137. O que falta?
+R: Quase sempre um `exec` no script de partida. Sem ele, o seu programa não é o processo 1 e nunca recebe o aviso para fechar.
+
+### Script de shell
+P: O que o `pipefail` muda?
+R: Em `a | b`, a falha do `a` também conta como erro.
+
+## Semana 93
+
+### Separar processos
+P: Como três trabalhadores dividem a mesma fila no PostgreSQL sem repetir tarefa?
+R: Com `FOR UPDATE SKIP LOCKED`: cada um tranca uma linha, e os outros pulam as trancadas.
+
+### Migrações de banco
+P: Por que a migração roda em um serviço separado, e não na partida da API?
+R: Várias cópias da API tentariam ao mesmo tempo, e uma falha apareceria como "a API não sobe".
+
+### Proxy reverso
+P: Por que a CORS some quando há um proxy reverso na frente?
+R: Página e API passam a ter a mesma origem.
+
+### Perfis do Compose
+P: Para que serve um perfil no Compose?
+R: Para serviços que só sobem quando pedidos, como uma tela de administração usada no desenvolvimento.
+
+## Semana 95
+
+### Modelagem relacional
+P: O nome de quem fez a revisão deve ser copiado para o histórico?
+R: Sim. Histórico conta o que era verdade naquele dia, mesmo que a pessoa mude de nome ou saia.
+
+### SQLAlchemy 2.0
+P: O que é o problema N+1?
+R: Uma consulta para a lista e mais uma para cada item, escondida no acesso à relação. `selectinload` resolve com duas.
+
+### Migrações com Alembic
+P: Você renomeou uma coluna, e o Alembic gerou a migração. Qual é o risco?
+R: Ele propõe apagar a velha e criar outra, e os dados somem. O que ele gera é um rascunho: leia sempre.
+
+### Índices, `EXPLAIN`
+P: Um índice em `(bicicleta_id, feita_em)` ajuda a buscar só por `feita_em`?
+R: Em geral, não. Ele é ordenado primeiro pela bicicleta, como uma lista telefônica pelo sobrenome.
+
+### Abstração para SQLite
+P: Por que não basta testar no SQLite?
+R: Os bancos diferem em tipos, travas e regras. O Testcontainers sobe um PostgreSQL de verdade só para os testes.
+
+## Semana 97
+
+### Sessões vs tokens
+P: Por que usar cookie de sessão, e não um JWT guardado pela página, em uma interface web?
+R: Com `HttpOnly`, um script malicioso não lê o cookie, e a sessão pode ser cancelada na hora se houver registro no servidor.
+
+### Provedores
+P: Por que falar OpenID Connect em vez de integrar com um provedor específico?
+R: O mesmo código funciona com Keycloak, Google, Microsoft e outros. Cada empresa usa o que já tem.
+
+### RBAC
+P: A pessoa tem a permissão "ver" e troca o número no endereço. O papel a impede de ver o item de outra?
+R: Não. A consulta precisa conferir também se aquele item é dela.
+
+### Auditoria
+P: Por que anotar também as ações negadas?
+R: Muitas negativas seguidas mostram alguém testando as portas.
+
+## Semana 99
+
+### Criptografia de credenciais
+P: Como trocar a chave sem perder as senhas?
+R: Guarde o nome da chave junto de cada segredo, mantenha as duas por um tempo, recifre tudo e só então apague a velha.
+
+### Cofres
+P: O valor de um Secret do Kubernetes está cifrado?
+R: O que se vê é só base64, que qualquer um lê. A proteção vem das permissões e de cifrar o disco do cluster.
+
+### Mascaramento de segredos
+P: Onde a senha costuma escapar?
+R: Em mensagens de erro e rastros de exceção que trazem a conexão inteira.
+
+### Permissões por conexão
+P: Por que a API nunca devolve a senha guardada, nem para quem administra?
+R: Usar não é ver. Na edição, o campo vem vazio, e em branco quer dizer "manter".
+
+## Semana 101
+
+### Arquitetura
+P: Qual peça do Airflow decide o que já pode rodar, e qual espera por muita coisa gastando pouco?
+R: O scheduler decide. O triggerer espera.
+
+### DAGs, tasks, operators
+P: Por que passar o caminho do arquivo pelo XCom, e não os dados?
+R: O XCom mora no banco de metadados. Dados grandes ali deixam tudo lento ou derrubam o Airflow.
+
+### Agendamento
+P: Por que a tarefa deve usar a data da rodada, e nunca `datetime.now()`?
+R: Para poder repetir. Refazer ontem precisa trabalhar com os dados de ontem e gravar no mesmo lugar.
+
+### Executores
+P: Por que rodar o trabalho pesado em um contêiner, e não dentro do Airflow?
+R: O programa leva as próprias dependências, e o Airflow fica só com a ordem, o horário e as falhas.
+
+### Testes de DAGs
+P: Qual é o teste de DAG mais barato e mais valioso?
+R: Conferir que todos os arquivos abrem sem erro de importação.
+
+## Semana 103
+
+### Anatomia de um provider
+P: Em um provider, qual peça sabe de endereço, senha e HTTP?
+R: Só o hook. Operadores e sensores o chamam.
+
+### Empacotamento
+P: Como o Airflow descobre um provider instalado?
+R: Pelo entry point `apache_airflow_provider` do pacote.
+
+### Testes de unidade
+P: Por que testar o gatilho passando pelo `serialize`?
+R: Ele é gravado no banco e refeito em outro processo. Esquecer um argumento só apareceria em produção.
+
+### Operators adiáveis
+P: O que acontece com um `time.sleep` dentro de um gatilho?
+R: Para todas as esperas do triggerer, que atende milhares em um processo só.
+
+## Semana 105
+
+### Agendador interno
+P: Quando usar o agendador interno, e quando o Airflow?
+R: O interno para "todo dia às 6". O Airflow quando o teste depende de outras etapas.
+
+### Fila de tarefas
+P: Por que uma fila em tabela do PostgreSQL pode ser a melhor escolha?
+R: Não pede outro serviço, muda junto com o resto do banco na mesma transação e sobra para milhares de tarefas por dia.
+
+### Idempotência
+P: Para que serve o sorteio no tempo de espera entre tentativas?
+R: Para que cem tarefas que falharam juntas não voltem todas no mesmo segundo e derrubem o sistema de novo.
+
+### Eventos OpenLineage
+P: Um teste de qualidade foi reprovado. O evento é `FAIL` ou `COMPLETE`?
+R: `COMPLETE`, com a reprovação na facet de qualidade. A execução terminou bem e trouxe uma má notícia.
+
+### Notificações
+P: Por que o aviso é uma tarefa separada na fila?
+R: Se o Slack estiver fora do ar, a validação não é afetada, e o aviso tem as próprias tentativas.

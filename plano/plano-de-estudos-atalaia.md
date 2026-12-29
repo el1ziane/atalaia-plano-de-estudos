@@ -19,7 +19,7 @@ Este plano parte do **zero em programação** e termina no projeto completo. Dur
 - Tempo por semana (~10 h): 2 h de estudo, 5 h de exercícios, 2 h de projeto Git (README, testes, publicação) e 1 h de revisão.
 - Cada trilha traz uma tabela-resumo e **recursos sugeridos**, marcados com 🎓 quando oferecem **certificado**.
 - Seções de apoio: **2** traz o modo servidor, o OpenMetadata × dbt e a comparação com Java; o **Apêndice A** detalha a semana 31, o **Apêndice B** lista os conectores, o **Apêndice C** é o glossário e o **Apêndice D** reúne as colas rápidas.
-- **Curso opcional:** as semanas 1 a 66 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
+- **Curso opcional:** as semanas 1 a 74 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
 - **Começando do zero?** Prepare o computador com a seção 1.2 antes da semana 1.
 - Em **Projeto no Git** cada semana indica repositório, commits esperados, conteúdo mínimo e versão. Nomes, estruturas, modelo de README, comandos e boas práticas estão na **seção 1.1**.
 
