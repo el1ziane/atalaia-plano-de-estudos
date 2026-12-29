@@ -1,0 +1,1273 @@
+{
+ "conferido_em": "2026-12-29",
+ "cursos": [
+  {
+   "nome": "Linux Fundamental 1",
+   "quem": "Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/search.php?search=Linux+Fundamental+1",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "20 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     1,
+     1
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Git e GitHub do básico ao avançado",
+   "quem": "Matheus Battisti, Udemy",
+   "url": "https://www.udemy.com/course/git-e-github-do-basico-ao-avancado-c-gist-e-github-pages/",
+   "preco": "Pago: de R$ 20 a R$ 30 nas promoções da Udemy",
+   "idioma": "português",
+   "horas": "9 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     1,
+     2
+    ]
+   ],
+   "nota": "Nota 4,7 com 6,6 mil avaliações."
+  },
+  {
+   "nome": "Introduction to Linux (LFS101)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "60 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     1,
+     1
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Lógica de Programação (três cursos)",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     3,
+     6
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Python Fundamental 1",
+   "quem": "IFSC, no Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/search.php?search=Python+Fundamental+1",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "20 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     3,
+     10
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Python Fundamental 2",
+   "quem": "IFSC, no Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/search.php?search=Python+Fundamental+2",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "20 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     6,
+     10
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "CS50P: Introduction to Programming with Python",
+   "quem": "Harvard",
+   "url": "https://cs50.harvard.edu/python/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     3,
+     10
+    ]
+   ],
+   "nota": "Peça o certificado do CS50, que é gratuito. O do edX é pago. É preciso tirar 70% em cada problema e no projeto final."
+  },
+  {
+   "nome": "Certificação em Python",
+   "quem": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/python-v9",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     3,
+     18
+    ]
+   ],
+   "nota": "Pede projetos e uma prova."
+  },
+  {
+   "nome": "Python",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/python",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "5 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     3,
+     6
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to pytest",
+   "quem": "Test Automation University",
+   "url": "https://testautomationu.applitools.com/pytest-tutorial/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     11,
+     11
+    ],
+    [
+     35,
+     35
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Programação com Python: do Objeto ao Banco de Dados",
+   "quem": "Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/search.php?search=Python+do+Objeto+ao+Banco+de+Dados",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "20 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     12,
+     13
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Banco de Dados 1: fundamentos",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "20 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     19,
+     23
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Administrador de Banco de Dados",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "200 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     19,
+     24
+    ],
+    [
+     95,
+     96
+    ]
+   ],
+   "nota": "Passa por SQL, PostgreSQL e MySQL. O certificado pede pelo menos 28 dias de curso."
+  },
+  {
+   "nome": "CS50: Introduction to Databases with SQL",
+   "quem": "Harvard",
+   "url": "https://cs50.harvard.edu/sql/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     19,
+     24
+    ]
+   ],
+   "nota": "O certificado do CS50 é gratuito, com 70% em cada problema e no projeto final."
+  },
+  {
+   "nome": "Certificação em Relational Databases",
+   "quem": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/relational-databases-v9/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     19,
+     24
+    ]
+   ],
+   "nota": "Pede cinco projetos e uma prova de 50 questões."
+  },
+  {
+   "nome": "Intro to SQL",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/intro-to-sql",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "3 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     19,
+     20
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Advanced SQL",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/advanced-sql",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "4 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     21,
+     22
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Pandas",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/pandas",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "4 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     27,
+     27
+    ]
+   ],
+   "nota": "Bom para comparar com o Polars."
+  },
+  {
+   "nome": "Data Cleaning",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/data-cleaning",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "4 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     24,
+     24
+    ],
+    [
+     30,
+     30
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Open Source Licensing Basics (LFC191)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/open-source-licensing-basics-for-software-developers/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "2 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     31,
+     31
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "A Beginner's Guide to Open Source Software Development (LFD102)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/beginners-guide-open-source-software-development/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "3 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     31,
+     31
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "dbt Fundamentals",
+   "quem": "dbt Labs",
+   "url": "https://learn.getdbt.com/learning-paths/dbt-fundamentals",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     35,
+     35
+    ],
+    [
+     113,
+     118
+    ]
+   ],
+   "nota": "Para passar na prova do fim, faça os exercícios junto."
+  },
+  {
+   "nome": "Estatística: conceitos e representações",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=82",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "20 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     39,
+     39
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Estatística: medidas de posição e dispersão",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=82",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "20 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     39,
+     40
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Probabilidade: conceitos iniciais",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=82",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "40 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     39,
+     40
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Intro to Machine Learning",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "3 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     41,
+     42
+    ],
+    [
+     159,
+     160
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Intermediate Machine Learning",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "4 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     41,
+     42
+    ],
+    [
+     159,
+     160
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Time Series",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/time-series",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "5 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     43,
+     43
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "HTML5: Fundamentos para Construção de Páginas Web Modernas",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "40 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     47,
+     47
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "CSS3: Estilizando Páginas Web com Estilo",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "40 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     48,
+     49
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "JavaScript: Fundamentos para Desenvolvimento Web Interativo",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "40 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     50,
+     51
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Programador Web",
+   "quem": "IFRS",
+   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "200 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     47,
+     51
+    ]
+   ],
+   "nota": "É o mais longo. Escolha este ou os três menores."
+  },
+  {
+   "nome": "Certificação em Responsive Web Design",
+   "quem": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/responsive-web-design-v9",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     47,
+     49
+    ]
+   ],
+   "nota": "Pede projetos e uma prova."
+  },
+  {
+   "nome": "Certificação em JavaScript",
+   "quem": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/javascript-v9",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     50,
+     51
+    ]
+   ],
+   "nota": "Pede projetos e uma prova."
+  },
+  {
+   "nome": "TypeScript do básico ao avançado",
+   "quem": "Matheus Battisti, Udemy",
+   "url": "https://www.udemy.com/course/typescript-do-basico-ao-avancado-c-react-express/",
+   "preco": "Pago: de R$ 20 a R$ 30 nas promoções da Udemy",
+   "idioma": "português",
+   "horas": "16 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     52,
+     53
+    ]
+   ],
+   "nota": "Nota 4,8 com 1,8 mil avaliações."
+  },
+  {
+   "nome": "React: Construindo Single Page Applications Dinâmicas",
+   "quem": "Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/search.php?search=React",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "40 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     55,
+     57
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "React com TypeScript, do zero ao avançado",
+   "quem": "Matheus Fraga, Udemy",
+   "url": "https://www.udemy.com/course/react-js-typescript/",
+   "preco": "Pago: de R$ 20 a R$ 30 nas promoções da Udemy",
+   "idioma": "português",
+   "horas": "17 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     55,
+     60
+    ]
+   ],
+   "nota": "Nota 4,7 com 704 avaliações."
+  },
+  {
+   "nome": "Certificação em Front-End Development Libraries",
+   "quem": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/full-stack-developer-v9/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     55,
+     57
+    ]
+   ],
+   "nota": "Inclui React. Pede projetos e uma prova."
+  },
+  {
+   "nome": "Introduction to Playwright",
+   "quem": "Test Automation University",
+   "url": "https://testautomationu.applitools.com/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     62,
+     62
+    ],
+    [
+     84,
+     84
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "FastAPI: APIs Modernas e Assíncronas com Python",
+   "quem": "Geek University, Udemy",
+   "url": "https://www.udemy.com/course/fastapi-apis-modernas-e-assincronas-com-python/",
+   "preco": "Pago: de R$ 20 a R$ 30 nas promoções da Udemy",
+   "idioma": "português",
+   "horas": "12 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     63,
+     64
+    ]
+   ],
+   "nota": "Nota 4,6 com 1,3 mil avaliações. A última atualização é de setembro de 2024, então confira os detalhes na documentação."
+  },
+  {
+   "nome": "Certificação em Back-End Development and APIs",
+   "quem": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/back-end-development-and-apis-v9/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     63,
+     63
+    ]
+   ],
+   "nota": "Usa JavaScript. As ideias de API valem igual para Python. Pede projetos e uma prova."
+  },
+  {
+   "nome": "OpenAPI Fundamentals (LFEL1011)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/express-learning/openapi-fundamentals-lfel1011/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "1 h 30",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     63,
+     63
+    ]
+   ],
+   "nota": "São 30 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Getting Started with Rust (LFEL1002)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/express-learning/getting-started-with-rust-lfel1002/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "1 h 30",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     75,
+     75
+    ]
+   ],
+   "nota": "São 30 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Curso Programação Rust Completo",
+   "quem": "Code Puzzle, Udemy",
+   "url": "https://www.udemy.com/course/curso-programacao-rust-completo-do-zero-ao-pleno/",
+   "preco": "Pago: de R$ 20 a R$ 30 nas promoções da Udemy",
+   "idioma": "português",
+   "horas": "58 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     75,
+     78
+    ],
+    [
+     145,
+     146
+    ]
+   ],
+   "nota": "Nota 4,4 com 485 avaliações. Tem partes de blockchain, que você pode pular."
+  },
+  {
+   "nome": "Open Source Technical Documentation Essentials (LFC111)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/open-source-technical-documentation-essentials-lfc111/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "4 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     86,
+     86
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Creating Effective Documentation for Developers (LFC112)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/creating-effective-documentation-for-developers-lfc112/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "4 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     86,
+     86
+    ],
+    [
+     143,
+     144
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Developing Secure Software (LFD121)",
+   "quem": "Linux Foundation e OpenSSF",
+   "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "18 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     87,
+     87
+    ],
+    [
+     141,
+     142
+    ]
+   ],
+   "nota": "Tem prova final. O certificado vale por dois anos."
+  },
+  {
+   "nome": "Understanding the OWASP Top 10 (SKF100)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/owasp-top-ten-security-threats-skf100/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "12 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     87,
+     87
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Docker para Desenvolvedores, com Swarm e Kubernetes",
+   "quem": "Matheus Battisti, Udemy",
+   "url": "https://www.udemy.com/course/docker-para-desenvolvedores-com-docker-swarm-e-kubernetes/",
+   "preco": "Pago: de R$ 20 a R$ 30 nas promoções da Udemy",
+   "idioma": "português",
+   "horas": "13 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     91,
+     94
+    ],
+    [
+     107,
+     108
+    ]
+   ],
+   "nota": "Nota 4,8 com 5,8 mil avaliações."
+  },
+  {
+   "nome": "Docker Essentials",
+   "quem": "IBM, Cognitive Class",
+   "url": "https://cognitiveclass.ai/courses/docker-essentials/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "3 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     91,
+     92
+    ]
+   ],
+   "nota": "A página do curso não mostra o preço. Confirme que é zero ao se inscrever."
+  },
+  {
+   "nome": "API Security Fundamentals",
+   "quem": "APIsec University",
+   "url": "https://au.apisec.ai/courses/api-security-fundamentals",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     63,
+     63
+    ],
+    [
+     97,
+     100
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "API Authentication",
+   "quem": "APIsec University",
+   "url": "https://au.apisec.ai/courses",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     97,
+     98
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Authentication & Authorization for Web/API (LFEL1004)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/express-learning/web-api-authentication-and-authorization-lfel1004/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "1 h 30",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     97,
+     98
+    ]
+   ],
+   "nota": "São 30 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Airflow 101",
+   "quem": "Astronomer Academy",
+   "url": "https://academy.astronomer.io/path/airflow-101",
+   "preco": "Curso gratuito. A prova custa US$ 150",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificação, só com a prova",
+   "semanas": [
+    [
+     101,
+     106
+    ]
+   ],
+   "nota": "Quem assiste à [aula preparatória gravada](https://www.astronomer.io/events/webinars/airflow-3-certification-crash-course-video/) recebe um código para fazer a prova de graça. Confirme se ele ainda vale."
+  },
+  {
+   "nome": "Introduction to Kubernetes (LFS158)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/introduction-to-kubernetes/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "20 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     107,
+     112
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Proteção de Dados Pessoais no Setor Público",
+   "quem": "Escola Virtual.Gov",
+   "url": "https://www.escolavirtual.gov.br/curso/290",
+   "preco": "Gratuito",
+   "idioma": "português",
+   "horas": "15 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     121,
+     122
+    ],
+    [
+     125,
+     126
+    ],
+    [
+     168,
+     168
+    ]
+   ],
+   "nota": "São 30 dias para terminar, a partir da inscrição."
+  },
+  {
+   "nome": "Certificações do Neo4j",
+   "quem": "GraphAcademy",
+   "url": "https://graphacademy.neo4j.com/certifications",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     123,
+     124
+    ]
+   ],
+   "nota": "É sobre banco de grafos, a mesma ideia da linhagem. O certificado vem de uma prova gratuita."
+  },
+  {
+   "nome": "Databricks Fundamentals",
+   "quem": "Databricks",
+   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "2 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     131,
+     132
+    ],
+    [
+     172,
+     172
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Apache Kafka Fundamentals",
+   "quem": "Confluent",
+   "url": "https://www.confluent.io/training/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     133,
+     134
+    ],
+    [
+     175,
+     175
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Getting Started with OpenTelemetry (LFS148)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/getting-started-with-opentelemetry-lfs148/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "10 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     139,
+     140
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Introduction to DevOps and Site Reliability Engineering (LFS162)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/introduction-to-devops-and-site-reliability-engineering-lfs162/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "12 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     139,
+     140
+    ],
+    [
+     181,
+     181
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Securing Your Software Supply Chain with Sigstore (LFS182)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/training/securing-your-software-supply-chain-with-sigstore-lfs182/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "8 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     141,
+     142
+    ]
+   ],
+   "nota": "São 90 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Geospatial Analysis",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/geospatial-analysis",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "4 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     155,
+     156
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Machine Learning Explainability",
+   "quem": "Kaggle",
+   "url": "https://www.kaggle.com/learn/machine-learning-explainability",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "4 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     159,
+     160
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Generative AI Fundamentals",
+   "quem": "Databricks",
+   "url": "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "1 h",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     163,
+     165
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "AI Agents Course",
+   "quem": "Hugging Face",
+   "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     163,
+     163
+    ],
+    [
+     166,
+     167
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "nota": "O primeiro certificado sai ao terminar a unidade 1. Não há prazo."
+  },
+  {
+   "nome": "Securing LLM & NLP APIs",
+   "quem": "APIsec University",
+   "url": "https://au.apisec.ai/courses",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     167,
+     167
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Data Engineering Zoomcamp",
+   "quem": "DataTalks.Club",
+   "url": "https://datatalks.club/blog/data-engineering-zoomcamp.html",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado",
+   "semanas": [
+    [
+     171,
+     173
+    ],
+    [
+     175,
+     175
+    ],
+    [
+     178,
+     179
+    ],
+    [
+     182,
+     182
+    ]
+   ],
+   "nota": "O certificado só sai na turma ao vivo, com projeto e três revisões de colegas. A próxima começa em 18 de janeiro de 2027. Deixe para uma turma futura, quando chegar aqui."
+  },
+  {
+   "nome": "Formação Engenharia de Dados: Domine Big Data",
+   "quem": "Fernando Amaral, Udemy",
+   "url": "https://www.udemy.com/course/engenheiro-de-dados/",
+   "preco": "Pago: de R$ 20 a R$ 30 nas promoções da Udemy",
+   "idioma": "português",
+   "horas": "42 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     171,
+     171
+    ],
+    [
+     178,
+     178
+    ]
+   ],
+   "nota": "Nota 4,8 com 4,6 mil avaliações. Inclui Spark e serviços da AWS."
+  },
+  {
+   "nome": "Formação Completa Apache Spark: Datalakes e Iceberg",
+   "quem": "Fernando Amaral, Udemy",
+   "url": "https://www.udemy.com/course/spark-curso-completo/",
+   "preco": "Pago: de R$ 20 a R$ 30 nas promoções da Udemy",
+   "idioma": "português",
+   "horas": "11 h",
+   "prova": "certificado",
+   "semanas": [
+    [
+     172,
+     174
+    ]
+   ],
+   "nota": "Nota 4,8 com 2,1 mil avaliações."
+  },
+  {
+   "nome": "Verified Lakehouse Associate",
+   "quem": "Dremio",
+   "url": "https://university.dremio.com/verified-lakehouse-associate",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     174,
+     174
+    ]
+   ],
+   "nota": "Junta um curso de lakehouse e um de Iceberg."
+  },
+  {
+   "nome": "Apache Flink Fundamentals",
+   "quem": "Confluent",
+   "url": "https://www.confluent.io/training/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     176,
+     176
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Getting Started with OpenTofu (LFEL1009)",
+   "quem": "Linux Foundation",
+   "url": "https://training.linuxfoundation.org/express-learning/getting-started-with-opentofu-lfel1009/",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "1 h 30",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     179,
+     179
+    ]
+   ],
+   "nota": "São 30 dias de acesso depois da inscrição."
+  }
+ ]
+}

@@ -240,7 +240,7 @@ def tabela_de_estudo(aula, endereco):
 
 def paginas_do_curso(trilhas):
     """Cria a página inicial do curso e uma página por aula."""
-    menu, tabela = ["curso/index.md"], "| Semana | Aula | Laboratório |\n|---|---|---|\n"
+    menu, tabela = ["curso/index.md", pagina_de_certificados(trilhas)], "| Semana | Aula | Laboratório |\n|---|---|---|\n"
     for trilha in trilhas:
         filhos = []
         for s in trilha["semanas"]:
@@ -254,7 +254,7 @@ def paginas_do_curso(trilhas):
                 f"<span markdown>[Exercícios e projeto da semana {numero}]({semana})</span></p>\n\n"
             )
             fim = f"\n\n[Voltar à semana {numero} e marcar o que concluí]({semana}){{ .md-button .md-button--primary }}"
-            criar(caminho, f"Aula {numero}: {s['tema']}", aulas[s["id"]]["corpo"] + fim,
+            criar(caminho, f"Aula {numero}: {s['tema']}", aulas[s["id"]]["corpo"] + bloco_de_certificados(numero, s["fim"]) + fim,
                   f"Aula opcional da semana {numero}: {s['tema']}.", topo)
             tabela += f"| {numero} | [{s['tema']}](aula-{numero:03d}.md) | [Abrir](aula-{numero:03d}.md#laboratorio) |\n"
             filhos.append({f"{numero}. {s['tema']}": caminho})
@@ -263,6 +263,62 @@ def paginas_do_curso(trilhas):
     abertura = (AULAS / "index.md").read_text(encoding="utf-8").replace("[[AULAS]]", tabela)
     criar("curso/index.md", "Curso Atalaia", abertura, "Aulas opcionais com explicações, vídeos, leituras e laboratórios.")
     return menu
+
+
+# ---------- Cursos com certificado ----------
+
+def ler_certificados():
+    """Lê aulas/certificados.json e confere os campos obrigatórios."""
+    dados = json.loads((AULAS / "certificados.json").read_text(encoding="utf-8"))
+    for c in dados["cursos"]:
+        for campo in ("nome", "quem", "url", "preco", "idioma", "prova", "semanas"):
+            if not c.get(campo):
+                raise PluginError(f"certificados.json: falta '{campo}' em {c.get('nome', '?')}")
+        if not c["url"].startswith("https://") or any(a > b for a, b in c["semanas"]):
+            raise PluginError(f"certificados.json: endereço ou semanas erradas em {c['nome']}")
+    return dados
+
+
+def cursos_da_semana(inicio, fim):
+    cursos = [c for c in ler_certificados()["cursos"] if any(a <= fim and b >= inicio for a, b in c["semanas"])]
+    # Primeiro os gratuitos; entre eles, os que estão em português.
+    return sorted(cursos, key=lambda c: (c["preco"] != "Gratuito", c["idioma"] != "português"))
+
+
+def lista_de_cursos(cursos):
+    linhas = []
+    for c in cursos:
+        dados = ", ".join(x for x in (c["quem"], f"em {c['idioma']}", c.get("horas")) if x)
+        nota = f" {c['nota']}" if c.get("nota") else ""
+        linhas.append(f"- 🎓 [{c['nome']}]({c['url']}) ({dados})<br>**{c['preco']}**, com {c['prova']}.{nota}")
+    return "\n".join(linhas)
+
+
+def bloco_de_certificados(inicio, fim):
+    cursos = cursos_da_semana(inicio, fim)
+    if not cursos:
+        return ""
+    return (
+        "\n\n## 🎓 Cursos com certificado { #certificados }\n\n"
+        "São opcionais. Se quiser um certificado sobre o assunto desta aula, escolha **um**. "
+        "Preços e regras mudam: confira no site antes de começar.\n\n"
+        + lista_de_cursos(cursos)
+        + "\n\n[Ver todos os cursos com certificado](certificados.md)\n"
+    )
+
+
+def pagina_de_certificados(trilhas):
+    dados = ler_certificados()
+    dia = "/".join(reversed(dados["conferido_em"].split("-")))
+    texto = (AULAS / "certificados.md").read_text(encoding="utf-8").replace("[[DIA]]", dia)
+    listas = ""
+    for t in trilhas:
+        cursos = cursos_da_semana(t["inicio"], t["fim"])
+        if cursos:
+            listas += f"\n\n### {t['codigo']}: {t['nome']}\n\n" + lista_de_cursos(cursos)
+    criar("curso/certificados.md", "Cursos com certificado", texto.replace("[[CURSOS]]", listas),
+          "Cursos gratuitos ou baratos, com certificado, para cada trilha do plano.")
+    return "curso/certificados.md"
 
 
 # ---------- Revisão espaçada ----------
@@ -368,7 +424,11 @@ def pagina_da_semana(titulo, corpo, trilha):
     aula = ler_aula(nome)
     if aula:
         aulas[nome] = aula
-        corpo = corpo.replace("## ✍️ Exercícios", tabela_de_estudo(aula, f"../../curso/aula-{inicio:03d}.md") + "## ✍️ Exercícios", 1)
+        endereco = f"../../curso/aula-{inicio:03d}.md"
+        estudo = tabela_de_estudo(aula, endereco)
+        if cursos_da_semana(inicio, fim):
+            estudo += f"🎓 Quer um certificado sobre este assunto? Veja os [cursos gratuitos ou baratos]({endereco}#certificados).\n\n"
+        corpo = corpo.replace("## ✍️ Exercícios", estudo + "## ✍️ Exercícios", 1)
 
     codigo, nome_trilha = trilha["codigo"], trilha["nome"]
     horas = f"{sum(itens.values()) // 60} h"

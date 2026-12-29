@@ -12,6 +12,10 @@ Cada aula explica os tópicos de uma semana do plano, com vídeos, leituras e um
 
 A partir da semana 31 você constrói o Atalaia. As aulas passam a ter a parte "🗼 No `atalaia`: sua vez", com perguntas, testes e pistas, mas **sem a solução pronta**: o motor é seu.
 
+## 🎓 Quer certificados?
+
+Muitas aulas terminam com cursos gratuitos ou baratos que dão certificado sobre aquele assunto. A lista completa está em [Cursos com certificado](certificados.md).
+
 ## De onde vem o conteúdo
 
 - As explicações foram escritas com ajuda de IA e se baseiam nas leituras 📄 de cada assunto, quase sempre a documentação oficial. Se algo parecer diferente, vale a documentação.
@@ -23,4 +27,4 @@ A partir da semana 31 você constrói o Atalaia. As aulas passam a ter a parte "
 
 [[AULAS]]
 
-As próximas aulas seguem a ordem das trilhas. Enquanto isso, as outras semanas têm tópicos, exercícios, projeto e os recursos sugeridos da trilha.
+O curso cobre as 182 semanas do plano.

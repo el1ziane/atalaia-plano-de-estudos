@@ -823,11 +823,14 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 
 Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender), **Exercícios** (o que fazer com as mãos) e **Projeto no Git** (o que publicar). Semanas de fechamento de trilha têm também o **Checkpoint**. Cada trilha começa com uma tabela-resumo e com os recursos sugeridos.
 
-**Legenda dos recursos sugeridos:** 🎓 certificado de conclusão gratuito · 💳 certificado ou exame pago · 📘 sem certificado (documentação, livro, tutorial) · ❓ confirme as condições no site antes de começar, pois mudam com frequência. Conferidos em dezembro de 2026: certificações gratuitas do freeCodeCamp, cursos gratuitos da dbt Labs (selo no Fundamentals), cursos gratuitos e exames pagos (US$ 150) da Astronomer. Os itens marcados com ❓ ainda não foram conferidos.
+**Legenda dos recursos sugeridos:** 🎓 certificado de conclusão gratuito · 💳 certificado ou exame pago · 📘 sem certificado (documentação, livro, tutorial) · ❓ confirme as condições no site antes de começar, pois mudam com frequência. Os cursos com link foram conferidos em 29 de dezembro de 2026, no site de cada um ou em páginas que os descrevem. Os itens marcados com ❓ ainda não foram conferidos.
 
 ### T0: Ambiente, terminal, Git e GitHub (semanas 1–2)
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [Linux Fundamental 1](https://aprendamais.mec.gov.br/course/search.php?search=Linux+Fundamental+1) (Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
+- 💳 [Git e GitHub do básico ao avançado](https://www.udemy.com/course/git-e-github-do-basico-ao-avancado-c-gist-e-github-pages/) (Matheus Battisti, Udemy, em português, 9 h, pago, R$ 20 a R$ 30 em promoção): certificado
+- 🎓 [Introduction to Linux (LFS101)](https://training.linuxfoundation.org/training/introduction-to-linux/) (Linux Foundation, em inglês, 60 h, gratuito): selo digital
 - 📘 *Pro Git* (livro gratuito) e Git Docs
 - 📘 GitHub Skills (cursos interativos gratuitos, dentro do próprio GitHub)
 - 🎓 *Introduction to Git and GitHub* (Google, Coursera): auditoria grátis, certificado pago, com auxílio financeiro ❓
@@ -915,9 +918,12 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 ### T1: Python do zero (semanas 3–10)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 **freeCodeCamp: certificação em Python** (gratuita)
-- 🎓 CS50P, *Introduction to Programming with Python* (Harvard, gratuito; certificado gratuito pelo site do CS50, confirme as condições) ❓
-- 🎓 Kaggle Learn: *Python* (micro-curso gratuito com certificado de conclusão) ❓
+- 🎓 [Lógica de Programação (três cursos)](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, gratuito): certificado
+- 🎓 [Python Fundamental 1](https://aprendamais.mec.gov.br/course/search.php?search=Python+Fundamental+1) (IFSC, no Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
+- 🎓 [Python Fundamental 2](https://aprendamais.mec.gov.br/course/search.php?search=Python+Fundamental+2) (IFSC, no Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
+- 🎓 [CS50P: Introduction to Programming with Python](https://cs50.harvard.edu/python/) (Harvard, em inglês, gratuito): certificado
+- 🎓 [Certificação em Python](https://www.freecodecamp.org/learn/python-v9) (freeCodeCamp, em inglês, gratuito): certificado
+- 🎓 [Python](https://www.kaggle.com/learn/python) (Kaggle, em inglês, 5 h, gratuito): certificado
 - 🎓 *Python for Everybody* (Coursera): auditoria grátis, certificado pago ❓
 - 📘 Curso em Vídeo (Python, em português; confirme se emite certificado) ❓
 - 📘 *Automate the Boring Stuff with Python* (gratuito online) e o tutorial oficial do Python
@@ -1226,6 +1232,9 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 ### T2: Python profissional (semanas 11–18)
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [Certificação em Python](https://www.freecodecamp.org/learn/python-v9) (freeCodeCamp, em inglês, gratuito): certificado
+- 🎓 [Introduction to pytest](https://testautomationu.applitools.com/pytest-tutorial/) (Test Automation University, em inglês, gratuito): certificado
+- 🎓 [Programação com Python: do Objeto ao Banco de Dados](https://aprendamais.mec.gov.br/course/search.php?search=Python+do+Objeto+ao+Banco+de+Dados) (Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
 - 📘 Documentação do pytest, do Pydantic, do Typer e do Ruff
 - 📘 Real Python (parte gratuita) e o livro *Fluent Python* (consulta)
 - 💳 Python Institute: PCEP e PCAP (cursos gratuitos, exames pagos), opcionais ❓
@@ -1505,8 +1514,13 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 ### T3: SQL e bancos de dados (semanas 19–24)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 **freeCodeCamp: certificação em Relational Database** (gratuita)
-- 🎓 Kaggle Learn: *Intro to SQL* e *Advanced SQL* (certificado gratuito) ❓
+- 🎓 [Banco de Dados 1: fundamentos](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 20 h, gratuito): certificado
+- 🎓 [Administrador de Banco de Dados](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 200 h, gratuito): certificado
+- 🎓 [CS50: Introduction to Databases with SQL](https://cs50.harvard.edu/sql/) (Harvard, em inglês, gratuito): certificado
+- 🎓 [Certificação em Relational Databases](https://www.freecodecamp.org/learn/relational-databases-v9/) (freeCodeCamp, em inglês, gratuito): certificado
+- 🎓 [Intro to SQL](https://www.kaggle.com/learn/intro-to-sql) (Kaggle, em inglês, 3 h, gratuito): certificado
+- 🎓 [Advanced SQL](https://www.kaggle.com/learn/advanced-sql) (Kaggle, em inglês, 4 h, gratuito): certificado
+- 🎓 [Data Cleaning](https://www.kaggle.com/learn/data-cleaning) (Kaggle, em inglês, 4 h, gratuito): certificado
 - 🎓 HackerRank: certificação de habilidades em SQL (gratuita) ❓
 - 📘 SQLBolt, Mode SQL Tutorial, *Use The Index, Luke* e a documentação do DuckDB
 - 💳 Microsoft DP-900 (Azure Data Fundamentals): trilha de estudo gratuita no Microsoft Learn, exame pago ❓
@@ -1716,9 +1730,10 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 ### T4: Motores analíticos (semanas 25–30)
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [Pandas](https://www.kaggle.com/learn/pandas) (Kaggle, em inglês, 4 h, gratuito): certificado
+- 🎓 [Data Cleaning](https://www.kaggle.com/learn/data-cleaning) (Kaggle, em inglês, 4 h, gratuito): certificado
 - 📘 Documentação do DuckDB, do Polars e do Apache Arrow
 - 📘 *Designing Data-Intensive Applications* (livro, capítulos de armazenamento)
-- 🎓 Kaggle Learn: *Pandas* e *Data Cleaning* (para comparar com o Polars) ❓
 - 🎓 *Data Engineering* (DeepLearning.AI, Coursera): auditoria grátis, certificado pago ❓
 
 | Semana | Tema | Projeto no Git |
@@ -1931,7 +1946,6 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como monorepo (`engine/`, `app/`, `docs/`).
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 **dbt Learn: Fundamentals** (gratuito, com selo ao concluir) e os demais cursos gratuitos da dbt Labs
 - 📘 Documentação e código dos testes do dbt, do Soda Core e do Great Expectations; documentação do SQLGlot e do pluggy
 - 📘 *Fundamentals of Data Engineering* (Reis e Housley, livro)
 
@@ -2216,7 +2230,12 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 ### T6: Estatística e ML para qualidade de dados (semanas 39–46)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 Kaggle Learn: *Intro to Machine Learning* e *Intermediate Machine Learning* (certificado gratuito) ❓
+- 🎓 [Estatística: conceitos e representações](https://moodle.ifrs.edu.br/course/index.php?categoryid=82) (IFRS, em português, 20 h, gratuito): certificado
+- 🎓 [Estatística: medidas de posição e dispersão](https://moodle.ifrs.edu.br/course/index.php?categoryid=82) (IFRS, em português, 20 h, gratuito): certificado
+- 🎓 [Probabilidade: conceitos iniciais](https://moodle.ifrs.edu.br/course/index.php?categoryid=82) (IFRS, em português, 40 h, gratuito): certificado
+- 🎓 [Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) (Kaggle, em inglês, 3 h, gratuito): certificado
+- 🎓 [Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning) (Kaggle, em inglês, 4 h, gratuito): certificado
+- 🎓 [Time Series](https://www.kaggle.com/learn/time-series) (Kaggle, em inglês, 5 h, gratuito): certificado
 - 🎓 *Machine Learning Specialization* (Andrew Ng, Coursera): auditoria grátis, certificado pago ❓
 - 📘 User Guide do scikit-learn e *Hands-On Machine Learning* (Géron)
 - 📘 *Forecasting: Principles and Practice* (Hyndman, gratuito online) e a documentação do PyOD e do ruptures
@@ -2494,7 +2513,13 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 ### T7: Web: HTML, CSS, JavaScript e TypeScript (semanas 47–54)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 **freeCodeCamp: Responsive Web Design e JavaScript** (certificações gratuitas)
+- 🎓 [HTML5: Fundamentos para Construção de Páginas Web Modernas](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 40 h, gratuito): certificado
+- 🎓 [CSS3: Estilizando Páginas Web com Estilo](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 40 h, gratuito): certificado
+- 🎓 [JavaScript: Fundamentos para Desenvolvimento Web Interativo](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 40 h, gratuito): certificado
+- 🎓 [Programador Web](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 200 h, gratuito): certificado
+- 🎓 [Certificação em Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design-v9) (freeCodeCamp, em inglês, gratuito): certificado
+- 🎓 [Certificação em JavaScript](https://www.freecodecamp.org/learn/javascript-v9) (freeCodeCamp, em inglês, gratuito): certificado
+- 💳 [TypeScript do básico ao avançado](https://www.udemy.com/course/typescript-do-basico-ao-avancado-c-react-express/) (Matheus Battisti, Udemy, em português, 16 h, pago, R$ 20 a R$ 30 em promoção): certificado
 - 📘 MDN Web Docs, javascript.info, TypeScript Handbook e web.dev (Learn CSS)
 - 🎓 DIO e Fundação Bradesco (Escola Virtual): cursos introdutórios gratuitos com certificado ❓
 
@@ -2756,7 +2781,10 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 ### T8: React, React Flow e tabelas virtualizadas (semanas 55–62)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 **freeCodeCamp: Front End Development Libraries** (inclui React; certificação gratuita)
+- 🎓 [React: Construindo Single Page Applications Dinâmicas](https://aprendamais.mec.gov.br/course/search.php?search=React) (Aprenda Mais, MEC, em português, 40 h, gratuito): certificado
+- 💳 [React com TypeScript, do zero ao avançado](https://www.udemy.com/course/react-js-typescript/) (Matheus Fraga, Udemy, em português, 17 h, pago, R$ 20 a R$ 30 em promoção): certificado
+- 🎓 [Certificação em Front-End Development Libraries](https://www.freecodecamp.org/learn/full-stack-developer-v9/) (freeCodeCamp, em inglês, gratuito): certificado
+- 🎓 [Introduction to Playwright](https://testautomationu.applitools.com/) (Test Automation University, em inglês, gratuito): certificado
 - 📘 react.dev (tutorial oficial), documentação do React Flow, do Tailwind, do Testing Library e do Playwright
 
 | Semana | Tema | Projeto no Git |
@@ -3032,7 +3060,10 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 ### T9: API, IPC e streaming de dados (semanas 63–66)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 **freeCodeCamp: Back End Development and APIs** (gratuita; conceitos de REST aplicáveis)
+- 💳 [FastAPI: APIs Modernas e Assíncronas com Python](https://www.udemy.com/course/fastapi-apis-modernas-e-assincronas-com-python/) (Geek University, Udemy, em português, 12 h, pago, R$ 20 a R$ 30 em promoção): certificado
+- 🎓 [Certificação em Back-End Development and APIs](https://www.freecodecamp.org/learn/back-end-development-and-apis-v9/) (freeCodeCamp, em inglês, gratuito): certificado
+- 🎓 [OpenAPI Fundamentals (LFEL1011)](https://training.linuxfoundation.org/express-learning/openapi-fundamentals-lfel1011/) (Linux Foundation, em inglês, 1 h 30, gratuito): selo digital
+- 🎓 [API Security Fundamentals](https://au.apisec.ai/courses/api-security-fundamentals) (APIsec University, em inglês, gratuito): certificado
 - 📘 Documentação do FastAPI e do Apache Arrow (IPC)
 - 📘 OWASP API Security Top 10
 
@@ -3459,6 +3490,9 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 ### T11: Rust essencial, Tauri e empacotamento (semanas 75–84)
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [Introduction to Playwright](https://testautomationu.applitools.com/) (Test Automation University, em inglês, gratuito): certificado
+- 🎓 [Getting Started with Rust (LFEL1002)](https://training.linuxfoundation.org/express-learning/getting-started-with-rust-lfel1002/) (Linux Foundation, em inglês, 1 h 30, gratuito): selo digital
+- 💳 [Curso Programação Rust Completo](https://www.udemy.com/course/curso-programacao-rust-completo-do-zero-ao-pleno/) (Code Puzzle, Udemy, em português, 58 h, pago, R$ 20 a R$ 30 em promoção): certificado
 - 📘 *The Rust Programming Language* (livro oficial gratuito), Rustlings e a documentação do Tauri 2 e do PyInstaller
 - Rust não tem certificação oficial relevante: o portfólio (`rustlings-resolvidos`, `rust-mini-grep`) é a prova
 
@@ -3782,6 +3816,12 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 ### T12: Engenharia de produto e comunidade (semanas 85–90)
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [Open Source Licensing Basics (LFC191)](https://training.linuxfoundation.org/training/open-source-licensing-basics-for-software-developers/) (Linux Foundation, em inglês, 2 h, gratuito): selo digital
+- 🎓 [A Beginner's Guide to Open Source Software Development (LFD102)](https://training.linuxfoundation.org/training/beginners-guide-open-source-software-development/) (Linux Foundation, em inglês, 3 h, gratuito): selo digital
+- 🎓 [Open Source Technical Documentation Essentials (LFC111)](https://training.linuxfoundation.org/training/open-source-technical-documentation-essentials-lfc111/) (Linux Foundation, em inglês, 4 h, gratuito): selo digital
+- 🎓 [Creating Effective Documentation for Developers (LFC112)](https://training.linuxfoundation.org/training/creating-effective-documentation-for-developers-lfc112/) (Linux Foundation, em inglês, 4 h, gratuito): selo digital
+- 🎓 [Developing Secure Software (LFD121)](https://training.linuxfoundation.org/training/developing-secure-software-lfd121/) (Linux Foundation e OpenSSF, em inglês, 18 h, gratuito): certificado
+- 🎓 [Understanding the OWASP Top 10 (SKF100)](https://training.linuxfoundation.org/training/owasp-top-ten-security-threats-skf100/) (Linux Foundation, em inglês, 12 h, gratuito): selo digital
 - 📘 opensource.guide e a documentação do MkDocs Material
 - 🎓 *Open Source Software Development, Linux and Git* (Linux Foundation, edX): auditoria grátis, certificado pago ❓
 - 📘 Guias da OWASP
@@ -4099,7 +4139,6 @@ O desktop usa SQLite; o servidor precisa de PostgreSQL, usuários, permissões e
 
 **Recursos sugeridos** (legenda no início desta seção):
 - 📘 Documentação do PostgreSQL, SQLAlchemy 2.0 e Alembic
-- 🎓 freeCodeCamp *Relational Database* (gratuito, se ainda não fez na T3)
 - 📘 oauth.net e documentação do OpenID Connect e do Keycloak
 - 📘 OWASP ASVS e OWASP API Security Top 10
 - 📘 PortSwigger Web Security Academy (labs gratuitos, sem certificado formal) ❓
@@ -4231,7 +4270,6 @@ O desktop usa SQLite; o servidor precisa de PostgreSQL, usuários, permissões e
 Estude e teste só com **dados e DAGs próprios**, nunca com código de uma empresa.
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 Astronomer Academy: cursos gratuitos de Airflow 101 e DAG Authoring (preparam para as certificações)
 - 💳 Certificações Astronomer (Airflow 3 Fundamentals e DAG Authoring): exame de US$ 150, com selo digital
 - 📘 Documentação do Apache Airflow e do OpenLineage
 - 📘 Documentação de providers de terceiros (padrão `airflow-provider-<nome>`)
@@ -4364,7 +4402,6 @@ Estude com um cluster local (kind) próprio. **Não use um cluster de trabalho**
 
 **Recursos sugeridos** (legenda no início desta seção):
 - 📘 Documentação oficial do Kubernetes (tutoriais) e do kind
-- 🎓 *Introduction to Kubernetes* (LFS158, Linux Foundation, no edX): gratuito para auditar, certificado pago ❓
 - 💳 CKA e CKAD (Linux Foundation): exames pagos, opcionais
 - 📘 Documentação do Helm e do `helm-unittest`
 
@@ -4634,7 +4671,6 @@ Aqui o produto deixa de ser só "testes de qualidade" e passa a ser também cat�
 - 📘 Documentação do OpenMetadata, do OpenLineage e do DataHub (como referências de modelo)
 - 📘 *Data Governance: The Definitive Guide* (O'Reilly) e *Data Mesh* (Zhamak Dehghani)
 - 📘 DAMA-DMBOK (livro pago) e 💳 CDMP (certificação da DAMA, exame pago) ❓
-- 🎓 Escola Virtual.Gov (EV.G): curso sobre a LGPD, gratuito e com certificado ❓
 - 📘 Texto da LGPD (Lei 13.709/2018) e guias da ANPD (gratuitos)
 
 | Semanas | Tema | Projeto no Git |
@@ -4809,7 +4845,7 @@ A meta de cobrir a lista do OpenMetadata (Apêndice B) é de longo prazo. Esta t
 - 📘 Documentação do SQLAlchemy (dialetos), do ADBC e do DuckDB (scanners e extensões)
 - 📘 Documentação de conectores do OpenMetadata (como referência do que extrair)
 - 📘 Documentação de emuladores (Floci, moto, SeaweedFS, Azurite; o LocalStack aberto foi arquivado em 2026) e do Testcontainers
-- Sem certificação específica: o portfólio de conectores é a prova
+- O portfólio de conectores é a melhor prova
 
 | Semanas | Tema | Projeto no Git |
 |---|---|---|
@@ -5172,7 +5208,7 @@ Cada módulo dura 2 semanas e vira um repositório ou uma contribuição ao `ata
 
 **Recursos sugeridos** (legenda no início desta seção):
 - 📘 Documentação do PyO3, do maturin, do Apache DataFusion, do wasmtime, do Ollama e do OpenLineage
-- Sem certificações específicas: cada módulo vira um repositório ou uma contribuição pública
+- Cada módulo vira um repositório ou uma contribuição pública
 
 #### Semanas 145–146: Rust + PyO3/maturin
 
@@ -5340,7 +5376,7 @@ Opcional, depois do **v1.1.0**. Aproxima a plataforma das ferramentas mais conhe
 
 **Recursos sugeridos** (legenda no início desta seção):
 - 📘 Documentação da extensão espacial do DuckDB, do MapLibre GL, do Playwright, do scikit-learn e do SHAP
-- Sem certificações específicas: cada módulo vira um repositório público
+- Cada módulo vira um repositório público
 
 | Semanas | Tema | Projeto no Git |
 |---|---|---|
@@ -5499,7 +5535,6 @@ Aqui o Atalaia aprende a **responder perguntas sobre os dados**, a sugerir teste
 **Recursos sugeridos** (legenda no início desta seção):
 - 🎓 [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) (DataTalks.Club, gratuito, em inglês): RAG, busca vetorial e avaliação; o certificado só sai para quem entrega o projeto na turma ao vivo
 - 🎓 [MLOps Zoomcamp](https://datatalks.club/blog/mlops-zoomcamp.html) (DataTalks.Club, gratuito, em inglês) ❓
-- 🎓 [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) (Hugging Face, gratuito, em inglês), com certificado ❓
 - 📘 Documentação do [MLflow](https://mlflow.org/docs/latest/ml/model-registry/), do [Ollama](https://docs.ollama.com/capabilities/structured-outputs), da [busca vetorial do DuckDB](https://duckdb.org/docs/2.0/core_extensions/vss) e do [Streamlit](https://docs.streamlit.io/get-started/fundamentals/main-concepts.md)
 - 📘 [OWASP Top 10 para aplicações com LLM, edição de 2026](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters) (resumo)
 
@@ -5795,7 +5830,6 @@ Aqui o Atalaia aprende a **responder perguntas sobre os dados**, a sugerir teste
 O Atalaia processa muito em uma máquina só. Esta trilha cobre o que ele não exige, mas que uma pessoa sênior precisa dominar: dados distribuídos, tempo real, nuvem, desenho de sistemas e decisões em equipe. **Estudo e projetos dão a base; a senioridade se completa com tempo de trabalho real**, com sistemas em uso, incidentes e pessoas dependendo de você. Por isso, os exercícios simulam essas situações.
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) (DataTalks.Club, gratuito, em inglês), com certificado para quem entrega o projeto na turma ao vivo ❓
 - 📘 Livro *Fundamentals of Data Engineering* (Reis e Housley) e livro *Designing Data-Intensive Applications* (Kleppmann)
 - 📘 [Técnicas de modelagem dimensional](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling/) (Kimball Group)
 - 📘 [Documentação do Apache Spark](https://spark.apache.org/docs/latest/), do [Apache Kafka](https://kafka.apache.org/44/design/design/), do [Apache Iceberg](https://iceberg.apache.org/) e do [Debezium](https://debezium.io/documentation/)
