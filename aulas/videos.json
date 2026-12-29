@@ -74,12 +74,27 @@
   "publicado": "31 de mar. de 2020",
   "visualizacoes": 30111
  },
+ "0VSKFOL1RcA": {
+  "ano": 2026,
+  "canal": "Vlog do Alexsandro",
+  "curtidas": 102,
+  "publicado": "11 de fev. de 2026",
+  "visualizacoes": 248
+ },
  "0c-uDB_hiZA": {
   "ano": 2024,
   "canal": "Artigo Tech",
   "curtidas": 10,
   "publicado": "12 de set. de 2024",
   "visualizacoes": 138
+ },
+ "0gGBpJptOEM": {
+  "ano": 2026,
+  "canal": "Confluent Developer",
+  "curtidas": 60,
+  "idioma": "en",
+  "publicado": "24 de fev. de 2026",
+  "visualizacoes": 3480
  },
  "0hVXjqHwvI0": {
   "ano": 2023,
@@ -95,6 +110,14 @@
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "20 de jul. de 2020",
   "visualizacoes": 18594
+ },
+ "0p4EpAsSAno": {
+  "ano": 2026,
+  "canal": "PrepWithSid",
+  "curtidas": 0,
+  "idioma": "en",
+  "publicado": "20 de ago. de 2026",
+  "visualizacoes": 377
  },
  "0snxFF6atvU": {
   "ano": 2022,
@@ -119,6 +142,14 @@
   "idioma": "en",
   "publicado": "7 de mai. de 2026",
   "visualizacoes": 781
+ },
+ "1DucHTwp5QA": {
+  "ano": 2025,
+  "canal": "GyaanHack",
+  "curtidas": 15,
+  "idioma": "en",
+  "publicado": "28 de mai. de 2025",
+  "visualizacoes": 308
  },
  "1JswR_4XUdU": {
   "ano": 2026,
@@ -214,6 +245,14 @@
   "publicado": "16 de jun. de 2025",
   "visualizacoes": 4595
  },
+ "3HTB25pLSp0": {
+  "ano": 2022,
+  "canal": "Dremio",
+  "curtidas": 65,
+  "idioma": "en",
+  "publicado": "8 de set. de 2022",
+  "visualizacoes": 9648
+ },
  "3Iphf0UB9MQ": {
   "ano": 2026,
   "canal": "Acertando as Contas",
@@ -259,6 +298,13 @@
   "curtidas": 75,
   "publicado": "19 de mar. de 2025",
   "visualizacoes": 920
+ },
+ "4VIOuatXN6Y": {
+  "ano": 2023,
+  "canal": "Coffops",
+  "curtidas": 81,
+  "publicado": "1 de mai. de 2023",
+  "visualizacoes": 1024
  },
  "4WFMWDV8Haw": {
   "ano": 2024,
@@ -350,6 +396,13 @@
   "publicado": "5 de fev. de 2026",
   "visualizacoes": 1331
  },
+ "6Lvfh6cJJcY": {
+  "ano": 2023,
+  "canal": "Tech Robertson",
+  "curtidas": 12,
+  "publicado": "17 de abr. de 2023",
+  "visualizacoes": 96
+ },
  "6M-jFECiHog": {
   "ano": 2023,
   "canal": "Hashtag Programação",
@@ -417,6 +470,15 @@
   "curtidas": 1504,
   "publicado": "13 de fev. de 2026",
   "visualizacoes": 11328
+ },
+ "7-ELnjgbS-o": {
+  "ano": 2021,
+  "canal": "LeadDev",
+  "curtidas": 1089,
+  "idioma": "en",
+  "motivo": "é uma conversa sobre o papel, que não envelheceu",
+  "publicado": "9 de dez. de 2021",
+  "visualizacoes": 59384
  },
  "7Bs4-rqbCQc": {
   "ano": 2019,
@@ -486,6 +548,15 @@
   "publicado": "29 de abr. de 2023",
   "visualizacoes": 1799
  },
+ "8c5cOWhpKc8": {
+  "ano": 2021,
+  "canal": "RocketMan",
+  "curtidas": 76,
+  "idioma": "en",
+  "motivo": "mostra o registro, o Docker e a FastAPI juntos; a interface do MLflow mudou, a ideia não",
+  "publicado": "8 de dez. de 2021",
+  "visualizacoes": 3810
+ },
  "8tQEtBmdQPY": {
   "ano": 2026,
   "canal": "Posit PBC",
@@ -493,6 +564,14 @@
   "idioma": "en",
   "publicado": "8 de dez. de 2026",
   "visualizacoes": 530
+ },
+ "8zeE7dnTZEo": {
+  "ano": 2025,
+  "canal": "BigData Factory",
+  "curtidas": 20,
+  "idioma": "en",
+  "publicado": "30 de dez. de 2025",
+  "visualizacoes": 1535
  },
  "9GHxnttXxrA": {
   "ano": 2026,
@@ -530,6 +609,15 @@
   "curtidas": 10947,
   "publicado": "19 de fev. de 2026",
   "visualizacoes": 188161
+ },
+ "9o5LAbPNc28": {
+  "ano": 2021,
+  "canal": "Conduktor",
+  "curtidas": 120,
+  "idioma": "en",
+  "motivo": "os grupos de consumo funcionam do mesmo jeito, e é da Conduktor",
+  "publicado": "1 de mai. de 2021",
+  "visualizacoes": 13759
  },
  "Ad6934NXn4A": {
   "ano": 2025,
@@ -599,6 +687,14 @@
   "curtidas": 3375,
   "publicado": "29 de dez. de 2025",
   "visualizacoes": 48260
+ },
+ "BTAGOHeZcDo": {
+  "ano": 2025,
+  "canal": "Timeplus",
+  "curtidas": 28,
+  "idioma": "en",
+  "publicado": "17 de mar. de 2025",
+  "visualizacoes": 3548
  },
  "BWdPz8uqhns": {
   "ano": 2025,
@@ -1028,6 +1124,13 @@
   "publicado": "19 de dez. de 2025",
   "visualizacoes": 32393
  },
+ "It_e4kASZ0U": {
+  "ano": 2026,
+  "canal": "Palestrante Monaco",
+  "curtidas": 11,
+  "publicado": "13 de jul. de 2026",
+  "visualizacoes": 349
+ },
  "Iv6pcRV2kZs": {
   "ano": 2025,
   "canal": "O Mestre dos Dados",
@@ -1364,6 +1467,13 @@
   "curtidas": 13,
   "publicado": "3 de dez. de 2024",
   "visualizacoes": 587
+ },
+ "O-NQUP4kqGU": {
+  "ano": 2023,
+  "canal": "Companhia de Estágios",
+  "curtidas": 543,
+  "publicado": "13 de set. de 2023",
+  "visualizacoes": 14716
  },
  "O7jXn04UTGA": {
   "ano": 2024,
@@ -1811,6 +1921,14 @@
   "publicado": "11 de ago. de 2019",
   "visualizacoes": 49002
  },
+ "UGmenkjGXqM": {
+  "ano": 2024,
+  "canal": "Hamel Husain",
+  "curtidas": 74,
+  "idioma": "en",
+  "publicado": "18 de jul. de 2024",
+  "visualizacoes": 5714
+ },
  "UO4MtRh3abw": {
   "ano": 2020,
   "canal": "2001 Engenharia",
@@ -1826,6 +1944,14 @@
   "idioma": "en",
   "publicado": "14 de jul. de 2023",
   "visualizacoes": 32735
+ },
+ "V0c0qAP7sWk": {
+  "ano": 2022,
+  "canal": "Irtiza Hafiz",
+  "curtidas": 241,
+  "idioma": "en",
+  "publicado": "18 de jul. de 2022",
+  "visualizacoes": 12419
  },
  "VAeRhmpcWEQ": {
   "ano": 2023,
@@ -1856,6 +1982,14 @@
   "curtidas": 2097,
   "publicado": "7 de abr. de 2022",
   "visualizacoes": 30730
+ },
+ "Vlw1R0HSHr0": {
+  "ano": 2022,
+  "canal": "Dremio",
+  "curtidas": 142,
+  "idioma": "en",
+  "publicado": "8 de set. de 2022",
+  "visualizacoes": 18674
  },
  "Vn-8Iio-GaU": {
   "ano": 2023,
@@ -2034,6 +2168,13 @@
   "publicado": "17 de ago. de 2026",
   "visualizacoes": 242
  },
+ "Xje9qY_wKoY": {
+  "ano": 2022,
+  "canal": "Estação da TI",
+  "curtidas": 23,
+  "publicado": "30 de jun. de 2022",
+  "visualizacoes": 194
+ },
  "Y6D2XaFV3Cc": {
   "ano": 2024,
   "canal": "Timnology",
@@ -2074,6 +2215,14 @@
   "motivo": "o comando principal do PyInstaller é o mesmo até hoje",
   "publicado": "19 de dez. de 2020",
   "visualizacoes": 17125
+ },
+ "YZRHqRznO-o": {
+  "ano": 2022,
+  "canal": "Irtiza Hafiz",
+  "curtidas": 1349,
+  "idioma": "en",
+  "publicado": "21 de jan. de 2022",
+  "visualizacoes": 85428
  },
  "YaToH3s_-nQ": {
   "ano": 2024,
@@ -2142,6 +2291,14 @@
   "publicado": "25 de jun. de 2024",
   "visualizacoes": 14339
  },
+ "_OCzdHtRn28": {
+  "ano": 2021,
+  "canal": "Caio Delgado",
+  "curtidas": 213,
+  "motivo": "módulos funcionam do mesmo jeito, e é em português",
+  "publicado": "10 de out. de 2021",
+  "visualizacoes": 2956
+ },
  "_TOUyblXlDo": {
   "ano": 2026,
   "canal": "LearnITGuide Tutorials",
@@ -2156,6 +2313,14 @@
   "curtidas": 52,
   "publicado": "jul. de 2025",
   "visualizacoes": 583
+ },
+ "__bLbdFIJD0": {
+  "ano": 2019,
+  "canal": "SREBrasil",
+  "curtidas": 36,
+  "motivo": "é em português, e a prática não mudou",
+  "publicado": "14 de mai. de 2019",
+  "visualizacoes": 563
  },
  "_fqPjZm1ApI": {
   "ano": 2025,
@@ -2279,6 +2444,14 @@
   "publicado": "30 de mai. de 2022",
   "visualizacoes": 7430
  },
+ "cOdqm5qTtU8": {
+  "ano": 2025,
+  "canal": "Sriw World of Coding",
+  "curtidas": 27,
+  "idioma": "en",
+  "publicado": "12 de set. de 2025",
+  "visualizacoes": 917
+ },
  "c_hrvOaZRNo": {
   "ano": 2021,
   "canal": "dpw",
@@ -2316,6 +2489,15 @@
   "idioma": "en",
   "publicado": "13 de out. de 2022",
   "visualizacoes": 7078
+ },
+ "dSZ8-Ounnvs": {
+  "ano": 2021,
+  "canal": "Ambarish Ganguly Academy",
+  "curtidas": 13,
+  "idioma": "en",
+  "motivo": "a arquitetura do Spark continua a mesma, e ele é curto",
+  "publicado": "7 de nov. de 2021",
+  "visualizacoes": 736
  },
  "dryNwWvSd4M": {
   "ano": 2024,
@@ -2493,6 +2675,15 @@
   "publicado": "12 de abr. de 2023",
   "visualizacoes": 5756
  },
+ "gQisQHPhjwU": {
+  "ano": 2021,
+  "canal": "nullQueries",
+  "curtidas": 1057,
+  "idioma": "en",
+  "motivo": "a modelagem de Kimball é a mesma, e a explicação é das mais vistas",
+  "publicado": "15 de jun. de 2021",
+  "visualizacoes": 37175
+ },
  "gR3Tsu2NTnw": {
   "ano": 2025,
   "canal": "Bits Conceituais",
@@ -2662,6 +2853,14 @@
   "curtidas": 44,
   "publicado": "31 de mar. de 2023",
   "visualizacoes": 1322
+ },
+ "jHEyb_XsxcA": {
+  "ano": 2026,
+  "canal": "An IT Professional",
+  "curtidas": 3,
+  "idioma": "en",
+  "publicado": "15 de jul. de 2026",
+  "visualizacoes": 456
  },
  "jSFkCqMCuLE": {
   "ano": 2025,
@@ -2936,6 +3135,14 @@
   "publicado": "31 de jan. de 2024",
   "visualizacoes": 906
  },
+ "ob2VqpXeUu4": {
+  "ano": 2026,
+  "canal": "Seattle Data Guy",
+  "curtidas": 108,
+  "idioma": "en",
+  "publicado": "14 de abr. de 2026",
+  "visualizacoes": 4115
+ },
  "oh0TXpk-uJg": {
   "ano": 2022,
   "canal": "PyCon Israel",
@@ -2957,6 +3164,14 @@
   "curtidas": 268,
   "publicado": "23 de set. de 2024",
   "visualizacoes": 6964
+ },
+ "ooctxsWs19w": {
+  "ano": 2026,
+  "canal": "NeoTridhi",
+  "curtidas": 0,
+  "idioma": "en",
+  "publicado": "18 de out. de 2026",
+  "visualizacoes": 143
  },
  "owTU_iVhVXg": {
   "ano": 2023,
@@ -3028,6 +3243,14 @@
   "publicado": "24 de set. de 2020",
   "visualizacoes": 11503
  },
+ "pOs27Vea10Y": {
+  "ano": 2026,
+  "canal": "Alberto Gaytan",
+  "curtidas": 20,
+  "idioma": "en",
+  "publicado": "4 de mai. de 2026",
+  "visualizacoes": 1085
+ },
  "pR1r-1KGtNU": {
   "ano": 2024,
   "canal": "Code Radiance",
@@ -3036,6 +3259,14 @@
   "publicado": "9 de jan. de 2024",
   "visualizacoes": 3136
  },
+ "pVVPWNGESk0": {
+  "ano": 2026,
+  "canal": "Ankit Bansal",
+  "curtidas": 359,
+  "idioma": "en",
+  "publicado": "8 de dez. de 2026",
+  "visualizacoes": 14979
+ },
  "pf46F-dvdMM": {
   "ano": 2026,
   "canal": "DevOps Bunker",
@@ -3043,6 +3274,13 @@
   "idioma": "en",
   "publicado": "24 de mar. de 2026",
   "visualizacoes": 1771
+ },
+ "pmjtD6_-Quo": {
+  "ano": 2024,
+  "canal": "Code For All",
+  "curtidas": 19,
+  "publicado": "2 de jan. de 2024",
+  "visualizacoes": 549
  },
  "pr9CMCHuEjg": {
   "ano": 2023,
@@ -3131,6 +3369,14 @@
   "curtidas": 8,
   "publicado": "7 de out. de 2025",
   "visualizacoes": 177
+ },
+ "rNcs4YgSaR4": {
+  "ano": 2025,
+  "canal": "santosh dataclass",
+  "curtidas": 0,
+  "idioma": "en",
+  "publicado": "6 de ago. de 2025",
+  "visualizacoes": 183
  },
  "rfR3dUumo0U": {
   "ano": 2024,
@@ -3225,6 +3471,22 @@
   "motivo": "o conceito de rebase não mudou, e a explicação da Alura vai direto a ele",
   "publicado": "30 de nov. de 2020",
   "visualizacoes": 17278
+ },
+ "t4RuIyaLWlA": {
+  "ano": 2026,
+  "canal": "Data Engineer Academy",
+  "curtidas": 1,
+  "idioma": "en",
+  "publicado": "1 de set. de 2026",
+  "visualizacoes": 195
+ },
+ "tSfEB-HTnDQ": {
+  "ano": 2024,
+  "canal": "Kai Waehner",
+  "curtidas": 56,
+  "idioma": "en",
+  "publicado": "23 de dez. de 2024",
+  "visualizacoes": 4477
  },
  "toEVcosbedw": {
   "ano": 2024,
@@ -3341,6 +3603,14 @@
   "publicado": "5 de abr. de 2026",
   "visualizacoes": 21097
  },
+ "waHXK7V9fdc": {
+  "ano": 2026,
+  "canal": "The Coding Hub",
+  "curtidas": 0,
+  "idioma": "en",
+  "publicado": "25 de jun. de 2026",
+  "visualizacoes": 20
+ },
  "wv3j-xOSmNo": {
   "ano": 2026,
   "canal": "Raniery Programador",
@@ -3355,6 +3625,14 @@
   "idioma": "en",
   "publicado": "19 de jul. de 2023",
   "visualizacoes": 2783
+ },
+ "x57vAQdBohQ": {
+  "ano": 2025,
+  "canal": "Analytics Vidhya",
+  "curtidas": 76,
+  "idioma": "en",
+  "publicado": "12 de jun. de 2025",
+  "visualizacoes": 3717
  },
  "xAOBQtSVI_k": {
   "ano": 2020,
@@ -3449,6 +3727,13 @@
   "publicado": "4 de ago. de 2026",
   "visualizacoes": 24
  },
+ "ycZZs4371us": {
+  "ano": 2022,
+  "canal": "DataDev Engineering",
+  "curtidas": 1482,
+  "publicado": "20 de abr. de 2022",
+  "visualizacoes": 28402
+ },
  "z04UFxhm2w8": {
   "ano": 2025,
   "canal": "Área Tech Angola",
@@ -3484,6 +3769,14 @@
   "idioma": "en",
   "publicado": "7 de ago. de 2025",
   "visualizacoes": 4720
+ },
+ "zei8Zz-7KRY": {
+  "ano": 2026,
+  "canal": "Smile 21",
+  "curtidas": 0,
+  "idioma": "en",
+  "publicado": "12 de out. de 2026",
+  "visualizacoes": 62
  },
  "zfOfrBo_338": {
   "ano": 2024,
