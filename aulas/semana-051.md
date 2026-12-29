@@ -75,6 +75,7 @@ console.log(mesa.map((r) => r.status))
 
 ## `fetch`
 
+- 🎬 [Fetch API na prática: consumindo API com JavaScript](https://www.youtube.com/watch?v=1O5GyaGcpos)
 - 🎬 [Fetch API em 13 minutos](https://www.youtube.com/watch?v=mLjrUc5oMGw)
 - 🎬 [Erros com fetch()](https://www.youtube.com/watch?v=myaxLGD8KBI)
 - 📄 [Usando Fetch](https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch) (MDN, em português)

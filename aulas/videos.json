@@ -1,4 +1,11 @@
 {
+ "-GPQNQzeO7M": {
+  "ano": 2024,
+  "canal": "O Nobre",
+  "curtidas": 592,
+  "publicado": "17 de jan. de 2024",
+  "visualizacoes": 10365
+ },
  "-PydAYt22kc": {
   "ano": 2021,
   "canal": "Programador Lhama",
@@ -83,6 +90,13 @@
   "publicado": "27 de ago. de 2020",
   "visualizacoes": 46478
  },
+ "1O5GyaGcpos": {
+  "ano": 2024,
+  "canal": "DevZito",
+  "curtidas": 2989,
+  "publicado": "5 de fev. de 2024",
+  "visualizacoes": 40235
+ },
  "1hMt-X2VYBk": {
   "ano": 2024,
   "canal": "Tudo Mais Constante",
@@ -121,12 +135,34 @@
   "publicado": "3 de abr. de 2017",
   "visualizacoes": 5418159
  },
+ "3A5Pdkt4K-k": {
+  "ano": 2025,
+  "canal": "Erick Wendel",
+  "curtidas": 285,
+  "publicado": "16 de jun. de 2025",
+  "visualizacoes": 4595
+ },
  "3Iphf0UB9MQ": {
   "ano": 2026,
   "canal": "Acertando as Contas",
   "curtidas": 62,
   "publicado": "7 de abr. de 2026",
   "visualizacoes": 1497
+ },
+ "3m3UaEvQkhQ": {
+  "ano": 2022,
+  "canal": "Matheus Battisti - Hora de Codar",
+  "curtidas": 2371,
+  "publicado": "28 de jul. de 2022",
+  "visualizacoes": 29774
+ },
+ "3oTiUZXAitQ": {
+  "ano": 2024,
+  "canal": "Borstch",
+  "curtidas": 0,
+  "idioma": "en",
+  "publicado": "21 de abr. de 2024",
+  "visualizacoes": 137
  },
  "4WFMWDV8Haw": {
   "ano": 2024,
@@ -202,6 +238,13 @@
   "publicado": "12 de fev. de 2024",
   "visualizacoes": 7936
  },
+ "6rdD4itgDVk": {
+  "ano": 2026,
+  "canal": "Arthur Takeda",
+  "curtidas": 1504,
+  "publicado": "13 de fev. de 2026",
+  "visualizacoes": 11328
+ },
  "7Bs4-rqbCQc": {
   "ano": 2019,
   "canal": "DevPleno",
@@ -275,6 +318,13 @@
   "curtidas": 191,
   "publicado": "13 de jun. de 2025",
   "visualizacoes": 2832
+ },
+ "ApUwqCsTkHQ": {
+  "ano": 2025,
+  "canal": "William Faria | Dev",
+  "curtidas": 36,
+  "publicado": "24 de set. de 2025",
+  "visualizacoes": 491
  },
  "B6wQDGRSQ08": {
   "ano": 2019,
@@ -375,6 +425,13 @@
   "publicado": "20 de fev. de 2025",
   "visualizacoes": 798
  },
+ "DQ7J1xrjvOo": {
+  "ano": 2026,
+  "canal": "MundoDoDev",
+  "curtidas": 2,
+  "publicado": "24 de abr. de 2026",
+  "visualizacoes": 34
+ },
  "DUYnl5CS0Po": {
   "ano": 2022,
   "canal": "Programação Dinâmica",
@@ -418,6 +475,14 @@
   "motivo": "o algoritmo é o mesmo há décadas, e o vídeo é muito aprovado",
   "publicado": "12 de dez. de 2019",
   "visualizacoes": 32763
+ },
+ "EvgdirLeYaQ": {
+  "ano": 2024,
+  "canal": "Usman Abdur Rehman",
+  "curtidas": 1306,
+  "idioma": "en",
+  "publicado": "10 de abr. de 2024",
+  "visualizacoes": 61644
  },
  "F2HFRKKdyz4": {
   "ano": 2024,
@@ -580,6 +645,13 @@
   "publicado": "15 de ago. de 2024",
   "visualizacoes": 2473
  },
+ "KdQa4Rd6K1A": {
+  "ano": 2022,
+  "canal": "Alura",
+  "curtidas": 291,
+  "publicado": "13 de dez. de 2022",
+  "visualizacoes": 6534
+ },
  "L5X1NlUvfbc": {
   "ano": 2025,
   "canal": "The Data and AI Guy",
@@ -669,6 +741,13 @@
   "curtidas": 32,
   "publicado": "14 de set. de 2026",
   "visualizacoes": 471
+ },
+ "NvBVE1zmVIE": {
+  "ano": 2025,
+  "canal": "Lucas Souza Dev",
+  "curtidas": 311,
+  "publicado": "14 de jul. de 2025",
+  "visualizacoes": 3172
  },
  "NylaWi4qkYM": {
   "ano": 2024,
@@ -942,6 +1021,13 @@
   "publicado": "23 de mar. de 2023",
   "visualizacoes": 263333
  },
+ "VCEJtRAb0JA": {
+  "ano": 2022,
+  "canal": "Ana Takahashi",
+  "curtidas": 114,
+  "publicado": "3 de nov. de 2022",
+  "visualizacoes": 2239
+ },
  "VRPsBvN4hyY": {
   "ano": 2022,
   "canal": "Programação Dinâmica",
@@ -964,6 +1050,14 @@
   "idioma": "en",
   "publicado": "19 de jul. de 2025",
   "visualizacoes": 732
+ },
+ "WPYI2CcRX7c": {
+  "ano": 2018,
+  "canal": "Guilherme Toti",
+  "curtidas": 3608,
+  "motivo": "props continuam iguais, e é o mais visto que achei em português. O resto usa um jeito antigo de escrever componentes",
+  "publicado": "7 de fev. de 2018",
+  "visualizacoes": 59226
  },
  "WXufalEBaII": {
   "ano": 2021,
@@ -1039,6 +1133,14 @@
   "idioma": "en",
   "publicado": "25 de out. de 2024",
   "visualizacoes": 14939
+ },
+ "Y9qp2jr52ZQ": {
+  "ano": 2020,
+  "canal": "UI Lab",
+  "curtidas": 348,
+  "motivo": "o assunto não mudou, e é o mais visto que achei em português",
+  "publicado": "2 de abr. de 2020",
+  "visualizacoes": 6605
  },
  "YQAe1Z_R5RE": {
   "ano": 2023,
@@ -1133,6 +1235,14 @@
   "curtidas": 644,
   "publicado": "30 de mai. de 2022",
   "visualizacoes": 7430
+ },
+ "c_hrvOaZRNo": {
+  "ano": 2021,
+  "canal": "dpw",
+  "curtidas": 895,
+  "motivo": "a parte de acessibilidade continua valendo, e é o mais visto que achei em português",
+  "publicado": "24 de set. de 2021",
+  "visualizacoes": 15893
  },
  "dJyZmwLpxnE": {
   "ano": 2026,
@@ -1285,6 +1395,13 @@
   "publicado": "3 de jul. de 2019",
   "visualizacoes": 10763
  },
+ "gLxQXlWgZVI": {
+  "ano": 2023,
+  "canal": "Felipe Rocha • Full Stack Club",
+  "curtidas": 566,
+  "publicado": "12 de abr. de 2023",
+  "visualizacoes": 5756
+ },
  "gadMAObZ_1Y": {
   "ano": 2022,
   "canal": "Eduardo Mendes",
@@ -1374,6 +1491,13 @@
   "publicado": "10 de jan. de 2024",
   "visualizacoes": 1499
  },
+ "j3nAKSF_jbU": {
+  "ano": 2023,
+  "canal": "TecEdu4All",
+  "curtidas": 44,
+  "publicado": "31 de mar. de 2023",
+  "visualizacoes": 1322
+ },
  "jSFkCqMCuLE": {
   "ano": 2025,
   "canal": "Fernando Leonid",
@@ -1439,6 +1563,13 @@
   "publicado": "3 de nov. de 2025",
   "visualizacoes": 3763
  },
+ "m-IGibAiJo8": {
+  "ano": 2026,
+  "canal": "Pixel Grid UI",
+  "curtidas": 270,
+  "publicado": "25 de abr. de 2026",
+  "visualizacoes": 7010
+ },
  "m1_48lmAX-Y": {
   "ano": 2023,
   "canal": "Eduardo Mendes",
@@ -1469,6 +1600,13 @@
   "motivo": "o assunto não mudou, e é o único que achei só sobre os erros do fetch",
   "publicado": "13 de abr. de 2018",
   "visualizacoes": 2839
+ },
+ "n3Aj575jnpI": {
+  "ano": 2025,
+  "canal": "Gus Quem Fala",
+  "curtidas": 406,
+  "publicado": "14 de fev. de 2025",
+  "visualizacoes": 4858
  },
  "n3e0HVcNml0": {
   "ano": 2025,
@@ -1538,6 +1676,13 @@
   "publicado": "24 de jul. de 2017",
   "visualizacoes": 2109201
  },
+ "ojzuilNld1s": {
+  "ano": 2022,
+  "canal": "Matheus Battisti - Hora de Codar",
+  "curtidas": 2403,
+  "publicado": "2 de ago. de 2022",
+  "visualizacoes": 32923
+ },
  "onoPSeN7V5I": {
   "ano": 2024,
   "canal": "Igor Faustino | Dev",
@@ -1560,6 +1705,13 @@
   "publicado": "15 de abr. de 2025",
   "visualizacoes": 11587
  },
+ "pF3rqQzS3Jo": {
+  "ano": 2023,
+  "canal": "Dev Junior Alves",
+  "curtidas": 330,
+  "publicado": "25 de jan. de 2023",
+  "visualizacoes": 4027
+ },
  "pOmdL9LzDJg": {
   "ano": 2020,
   "canal": "Matheus Castiglioni",
@@ -1567,6 +1719,21 @@
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "24 de set. de 2020",
   "visualizacoes": 11503
+ },
+ "pR1r-1KGtNU": {
+  "ano": 2024,
+  "canal": "Code Radiance",
+  "curtidas": 44,
+  "idioma": "en",
+  "publicado": "9 de jan. de 2024",
+  "visualizacoes": 3136
+ },
+ "pr9CMCHuEjg": {
+  "ano": 2023,
+  "canal": "Codeboost",
+  "curtidas": 335,
+  "publicado": "29 de ago. de 2023",
+  "visualizacoes": 8511
  },
  "pyZmtVB7ofY": {
   "ano": 2022,
@@ -1612,12 +1779,27 @@
   "publicado": "6 de out. de 2025",
   "visualizacoes": 482
  },
+ "rKsevEpvCck": {
+  "ano": 2025,
+  "canal": "WebTech Network",
+  "curtidas": 8,
+  "publicado": "7 de out. de 2025",
+  "visualizacoes": 177
+ },
  "rfR3dUumo0U": {
   "ano": 2024,
   "canal": "Prof. Marcel Rios",
   "curtidas": 311,
   "publicado": "10 de jan. de 2024",
   "visualizacoes": 4429
+ },
+ "rk_WSjrmHp8": {
+  "ano": 2024,
+  "canal": "Usman Abdur Rehman",
+  "curtidas": 469,
+  "idioma": "en",
+  "publicado": "8 de out. de 2024",
+  "visualizacoes": 17258
  },
  "rzIP5Ud8FGw": {
   "ano": 2022,
@@ -1681,12 +1863,28 @@
   "publicado": "30 de set. de 2018",
   "visualizacoes": 11223
  },
+ "vk2hvacAdFk": {
+  "ano": 2021,
+  "canal": "Leandro Rezende",
+  "curtidas": 543,
+  "motivo": "o assunto não mudou, e é o mais visto que achei em português",
+  "publicado": "29 de set. de 2021",
+  "visualizacoes": 15905
+ },
  "vvAnhZ4Mo34": {
   "ano": 2024,
   "canal": "Vale Cursos",
   "curtidas": 11,
   "publicado": "5 de mar. de 2024",
   "visualizacoes": 328
+ },
+ "w9r55wd2CAk": {
+  "ano": 2025,
+  "canal": "LearnWebCode",
+  "curtidas": 787,
+  "idioma": "en",
+  "publicado": "28 de abr. de 2025",
+  "visualizacoes": 22832
  },
  "wVBPDWmVIF4": {
   "ano": 2024,
@@ -1723,6 +1921,14 @@
   "curtidas": 211,
   "publicado": "16 de set. de 2024",
   "visualizacoes": 7513
+ },
+ "xN0Y4FnxCG0": {
+  "ano": 2024,
+  "canal": "Borstch",
+  "curtidas": 0,
+  "idioma": "en",
+  "publicado": "23 de mar. de 2024",
+  "visualizacoes": 113
  },
  "xhg1dJHLqSM": {
   "ano": 2024,

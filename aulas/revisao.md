@@ -1225,3 +1225,255 @@ R: Ele é simples de conferir. Rodando a mesma fórmula nos dois, um vira o test
 ### Segurança local
 P: O CORS impede que outro site faça um pedido à sua API local?
 R: Não. Ele só impede o site de ler a resposta. Quem barra a ação é o token, com a conferência do `Host` como segunda camada.
+
+## Semana 67
+
+### Grafos
+P: O que é um grafo?
+R: Um conjunto de coisas (nós) e de ligações entre elas (arestas).
+
+### DAG
+P: O que o "acíclico" de DAG garante?
+R: Que, seguindo as setas, você nunca volta ao começo. Então sempre existe uma ordem possível.
+
+### Ordenação topológica
+P: Como o algoritmo de Kahn acha a ordem?
+R: Faz as tarefas que não esperam ninguém, risca essas da espera das outras e repete.
+
+### Ciclos
+P: Por que não basta listar os nós que sobraram na fila?
+R: Alguns só esperam alguém do ciclo e não fazem parte dele. É melhor mostrar o caminho exato da volta.
+
+### NetworkX
+P: Para que servem os ancestrais e os descendentes de um nó?
+R: Ancestrais: o que preciso rodar para ver este nó. Descendentes: o que ficou velho se este mudou.
+
+### **Prática paralela F4
+P: Por que conferir os tipos da fórmula antes de rodar?
+R: Para avisar do erro na hora, sem olhar nenhum dado e sem esperar a execução.
+
+## Semana 68
+
+### Representação intermediária
+P: O que não deve entrar na representação intermediária?
+R: O que é só da tela, como posição, cor e zoom. Ela guarda o que deve ser feito.
+
+### Inferência de esquema
+P: O que passa de um nó para o outro na inferência?
+R: Só o esquema, com nomes e tipos de colunas. Nenhuma linha de dado.
+
+## Semana 69
+
+### CTEs
+P: Como um fluxo vira SQL de um jeito quase mecânico?
+R: Cada nó vira uma CTE com nome, e o seguinte lê da anterior.
+
+### Fusão
+P: Por que uma consulta só ganha de uma tabela por nó?
+R: O banco vê o plano inteiro: empurra os filtros para a leitura e nem lê as colunas que ninguém usa.
+
+### **Prática paralela F5
+P: Como saber se o compilador de fórmulas está certo?
+R: Com um teste diferencial: a mesma fórmula sorteada no interpretador e no SQL, comparando as respostas.
+
+## Semana 70
+
+### Fronteira
+P: Por que juntar os nós SQL em "ilhas"?
+R: Para atravessar menos vezes entre o banco e o Python. Cada travessia tem um custo.
+
+### Parquet/Arrow
+P: Quando passar dados em Arrow, e quando em Parquet?
+R: Arrow para uso imediato, na memória. Parquet quando não cabe na memória ou será usado de novo depois.
+
+### Contratos
+P: Por que um nó Python precisa declarar as colunas de saída?
+R: O motor não tem como adivinhar antes de rodar. Com o contrato, confere cada lote e aponta o nó culpado.
+
+## Semana 71
+
+### Hash
+P: Por que não usar o `hash()` do Python em um cache no disco?
+R: Para textos, ele muda a cada execução do programa. Use o `hashlib`.
+
+### Invalidação
+P: Como a mudança de um nó chega sozinha aos seguintes?
+R: A chave de cada nó inclui a chave das entradas. Mudou uma, mudam todas depois dela.
+
+### **Prática paralela F6
+P: O que fazer quando nenhuma coluna se parece com a que a pessoa digitou?
+R: Não chutar. Mostrar a lista das colunas que existem.
+
+## Semana 72
+
+### Amostragem
+P: Por que `LIMIT 1000` é uma amostra ruim?
+R: Pega só o que aparece primeiro. Se os dados estão em ordem de data, só vem o começo.
+
+### Execução parcial
+P: O que roda no "rodar até aqui"?
+R: O nó escolhido e os ancestrais dele. O irmão e os seguintes ficam de fora, e nada é gravado.
+
+### Cancelamento cooperativo
+P: A resposta de uma prévia chegou. O que conferir antes de mostrar?
+R: Se ela ainda é a do pedido mais novo. Se não for, descarte.
+
+## Semana 73
+
+### Linhagem de colunas
+P: O que a linhagem de coluna não mostra?
+R: Quem decidiu quais linhas entram: filtros e junções. Eles merecem uma lista à parte.
+
+## Semana 74
+
+### Metodologia
+P: Por que usar a mediana, e não a média?
+R: Um soluço da máquina puxa a média para longe. A mediana quase não se mexe.
+
+### Medição de memória
+P: Por que o `tracemalloc` não serve para medir o DuckDB?
+R: Ele só vê a memória pedida pelo Python. O DuckDB pede direto ao sistema.
+
+### Como apresentar
+P: O que torna um benchmark honesto?
+R: Máquina, versões, dados e comando para repetir, os outros bem configurados, e os casos em que você perde.
+
+## Semana 75
+
+### Instalar Rust
+P: Qual a diferença entre rodar Python e rodar Rust?
+R: O Python lê o código e vai fazendo. O Rust traduz tudo antes para um executável, e muitos erros aparecem nessa hora.
+
+### `cargo`
+P: Qual opção usar antes de medir a velocidade de um programa em Rust?
+R: `--release`. Sem ela, a construção não é otimizada, e a medida engana.
+
+### Ownership
+P: Qual a regra dos empréstimos em Rust?
+R: Muita gente pode ler ao mesmo tempo, ou uma pessoa só pode escrever. Nunca as duas coisas juntas.
+
+## Semana 76
+
+### Structs
+P: O que significa um método que recebe `self`, sem o `&`?
+R: Ele consome o valor. Depois da chamada, o valor não existe mais para quem chamou.
+
+### Enums
+P: O que um enum do Rust tem que o `Enum` do Python não tem?
+R: Cada forma pode carregar os seus próprios dados.
+
+### Pattern matching
+P: Por que evitar o `_` em um `match`?
+R: Ele pega todo o resto e cala o aviso do compilador quando surge uma forma nova.
+
+### `Result`/`Option`
+P: O que o `?` faz?
+R: Se deu erro, devolve esse erro na hora. Senão, entrega o valor de dentro.
+
+## Semana 77
+
+### Traits
+P: Qual a diferença entre um trait e um `Protocol` do Python?
+R: O trait é declarado com `impl`. Ter um método com o nome certo não basta.
+
+### Genéricos
+P: Quando usar `Box<dyn Trait>` em vez de `<T: Trait>`?
+R: Quando a mesma lista precisa misturar tipos diferentes.
+
+### Coleções
+P: Por que `"cuíca".len()` dá 6?
+R: O `len` conta bytes, e o í ocupa dois. Para letras, use `chars().count()`.
+
+### Lifetimes
+P: O `'a` faz um valor viver mais?
+R: Não. Ele só descreve por quanto tempo o empréstimo vale.
+
+## Semana 78
+
+### Módulos
+P: Por que separar `lib.rs` de `main.rs`?
+R: A biblioteca tem funções fáceis de testar. O programa só lê argumentos, imprime e escolhe o código de saída.
+
+### Testes
+P: O que os testes da pasta `tests/` enxergam?
+R: Só o que é `pub`. Eles usam o pacote como quem está de fora.
+
+### `clippy`
+P: Para que serve o `-D warnings` na CI?
+R: Transforma os avisos em erros. Assim, eles não se acumulam.
+
+### Crates
+P: O que é um crate?
+R: Um pacote do Rust. O crates.io é o lugar de onde eles vêm, como o PyPI.
+
+## Semana 79
+
+### Arquitetura do Tauri
+P: Por que limitar o que a sua própria tela pode pedir?
+R: Se alguém conseguir rodar código nela, só terá o que você liberou.
+
+## Semana 80
+
+### Processos filhos
+P: Como o motor percebe que a janela morreu, mesmo sem aviso?
+R: Ele fica lendo a entrada. Quando o dono morre, o sistema fecha essa ponta, a leitura termina, e ele sai.
+
+### Portas livres
+P: Como escolher uma porta sem risco de conflito?
+R: Pedir a porta zero. O sistema entrega uma livre, e o motor conta qual foi.
+
+### Captura de logs
+P: O que acontece se você pede a saída de um processo e nunca a lê?
+R: O cano enche, e o processo trava ao tentar escrever.
+
+## Semana 81
+
+### APIs de diálogos
+P: O que volta da janela de escolher arquivo?
+R: O caminho, e não o conteúdo. E `null` quando a pessoa cancela, o que não é um erro.
+
+### Eventos de arrastar
+P: O que o Tauri conta de um arquivo solto, e o navegador não?
+R: O caminho dele no disco.
+
+### Permissões e escopo
+P: Por que não instalar o plugin de arquivos "por garantia"?
+R: Quem lê os dados é o motor. Uma permissão que não existe não pode ser abusada.
+
+## Semana 82
+
+### PyInstaller
+P: Por que preferir `onedir` a `onefile`?
+R: O arquivo único se desfaz a cada abertura, o que custa segundos, e pode deixar um processo órfão.
+
+### Tamanho e tempo
+P: Um programa que só usa DuckDB ficou enorme. Por quê?
+R: O empacotador seguiu imports opcionais, como PyArrow e Polars. Excluir o que não se usa resolve, com um teste no pacote pronto.
+
+## Semana 83
+
+### GitHub Actions em matriz
+P: Por que construir a versão de Linux em um sistema mais antigo?
+R: O que é feito nele roda nos mais novos. O contrário não é verdade.
+
+### Assinatura de código
+P: O que uma assinatura garante?
+R: De quem é o arquivo, e que ele não foi mudado. Não garante que o programa é bom.
+
+### Atualização automática
+P: O que acontece se você perder a chave que assina as atualizações?
+R: Quem já instalou não recebe mais nenhuma. Terá de baixar tudo de novo.
+
+## Semana 84
+
+### Estratégia de testes
+P: O que testar no aplicativo instalado?
+R: Só o que quebra ali: abrir, achar o motor, conversar com ele e fechar sem deixar processos.
+
+### Checklist de release
+P: O que quer dizer "beta"?
+R: Funciona, tem defeitos, e conto com você para achá-los. Não quer dizer que ninguém testou.
+
+### Como coletar
+P: A testadora pediu "um botão vermelho". O que anotar?
+R: O problema por trás, como "não achei onde clicar". A solução é com você.

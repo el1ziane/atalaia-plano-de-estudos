@@ -90,7 +90,8 @@ Para testar, sem mexer no computador: no inspetor, aba **Rendering**, opção *E
 
 ## Contraste se mede
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Contraste no CSS: ferramentas e boas práticas](https://www.youtube.com/watch?v=DQ7J1xrjvOo)
+- 🎬 [3 ferramentas para testar contraste de cor na sua interface](https://www.youtube.com/watch?v=Y9qp2jr52ZQ)
 - 📄 [Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) (W3C, em inglês)
 
 "Dá para ler" depende do monitor, do sol e da idade de quem lê. Por isso há uma conta. O contraste vai de 1 (igual) a 21 (preto no branco). A regra pede **4,5** para texto comum e **3** para texto grande.
