@@ -78,7 +78,7 @@ Quem filtra por `mes` abre só uma pasta. Escolha uma coluna com **poucos** valo
 
 ## Sair do Spark custa
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [PySpark UDFs: desempenho](https://www.youtube.com/watch?v=RLuh7oHbAjE)
 - 📄 [Spark: Apache Arrow in PySpark](https://spark.apache.org/docs/latest/api/python/tutorial/sql/arrow_pandas.html) (documentação oficial, em inglês)
 
 O Spark roda na máquina virtual do Java. Uma função sua, em Python, obriga cada linha a sair, ser calculada e voltar. A mesma conta, em 10 milhões de linhas:

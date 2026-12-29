@@ -4,7 +4,8 @@ Você conheceu o Iceberg por fora na semana 131. Agora vai abrir a tampa. O exem
 
 ## O caderno de registros
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [What is Apache Iceberg?](https://www.youtube.com/watch?v=SQ3smAu4KWQ)
+- 🎬 [Um guia das tabelas de metadados](https://www.youtube.com/watch?v=4K0HBWUIEKI)
 - 📄 [Apache Iceberg: Spec](https://iceberg.apache.org/spec/) (documentação oficial, em inglês)
 
 A tabela é uma pasta com duas partes:
@@ -29,7 +30,7 @@ E o truque está no fim: trocar de versão é trocar **qual** arquivo de metadad
 
 ## Voltar no tempo
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Modificações, snapshots e viagem no tempo](https://www.youtube.com/watch?v=kEd2HowSW-U)
 - 📄 [Iceberg: Spark Queries](https://iceberg.apache.org/docs/latest/spark-queries/) (documentação oficial, em inglês)
 
 ```sql

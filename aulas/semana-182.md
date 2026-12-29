@@ -4,7 +4,7 @@ A outra metade da semana não tem código. É sobre propor, ouvir, explicar e aj
 
 ## Propor antes de construir
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [O que são design docs e como criar um](https://www.youtube.com/watch?v=q5EoKCntCbw)
 - 📄 [Rust RFCs](https://github.com/rust-lang/rfcs) (propostas reais, em inglês)
 
 Uma **RFC** é um pedido de comentários: "o problema é este, pensei em fazer assim, o que não vi?" O ADR, que você já escreve, registra uma decisão tomada. A RFC vem antes, quando ainda dá para mudar de ideia.

@@ -190,7 +190,7 @@ Com `-detailed-exitcode`, o comando devolve 0 se está igual, 2 se há diferenç
 
 ## Mudar com aprovação
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Terraform e GitHub Actions com OIDC](https://www.youtube.com/watch?v=zIXtfpUAQWE)
 - 📄 [GitHub: OpenID Connect in AWS](https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws) (documentação oficial, em inglês)
 
 O caminho de uma mudança:

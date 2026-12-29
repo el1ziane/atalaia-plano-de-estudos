@@ -174,7 +174,7 @@ O histórico também cobra um preço. O Gemma achou que `latitude` era contagem 
 
 ## Aprender com o não
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Regressão logística na prática em Python](https://www.youtube.com/watch?v=HPqnyOMCp8c)
 - 📄 [scikit-learn: Logistic Regression](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression) (documentação oficial, em inglês)
 
 Cada aceite e cada recusa é um exemplo, com o nome do teste, de onde veio a sugestão e o tipo da coluna. Com algumas centenas, uma regressão logística aprende a **ordem**: o que costuma ser aceito aparece primeiro.

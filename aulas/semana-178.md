@@ -29,7 +29,7 @@ Aprenda **uma** a fundo. As ideias passam para as outras, os nomes você procura
 
 ## Guardar arquivos
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Classes de armazenamento do S3](https://www.youtube.com/watch?v=n2YAglub1Mo)
 - 📄 [AWS: S3 storage classes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html) (documentação oficial, em inglês)
 
 O armazenamento de objetos parece uma pasta, e não é: é uma lista de chaves. `bruto/2026/a.parquet` é um nome só, com barras no meio.

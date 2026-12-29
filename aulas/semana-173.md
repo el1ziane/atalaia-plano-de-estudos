@@ -170,7 +170,7 @@ Por isso, muito conselho antigo da internet não vale mais. Meça **com** a AQE 
 
 ## Dez mil arquivos
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Small files problem in Apache Spark](https://www.youtube.com/watch?v=4E7iUPW20mw)
 - 📄 [Databricks: Tune file size](https://docs.databricks.com/aws/en/delta/tune-file-size) (documentação oficial, em inglês)
 
 O mesmo milhão de linhas, em 10 mil arquivos e em 4:

@@ -78,7 +78,7 @@ O `lsn` é a posição no diário. Ele só cresce, e será a chave de tudo.
 
 ## Aplicar sem medo de repetir
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Idempotent data pipelines](https://www.youtube.com/watch?v=GcU2vxYrA3g)
 - 📄 [DuckDB: MERGE INTO](https://duckdb.org/docs/current/sql/statements/merge_into) (documentação oficial, em inglês)
 
 O Kafka entrega pelo menos uma vez, então o mesmo lote pode chegar de novo. O destino guarda a **posição** de cada linha, e só aceita o que for mais novo:

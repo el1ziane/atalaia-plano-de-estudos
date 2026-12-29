@@ -189,7 +189,7 @@ E um modelo pode corrigir outro? Para textos livres, ajuda, com três cuidados: 
 
 ## Atacar o próprio sistema
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Injeção de instruções em modelos](https://www.youtube.com/watch?v=Uz8CfV4SkdY)
 - 📄 [OWASP: Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) (guia da OWASP, em inglês)
 
 O pedido leva as descrições das colunas. E quem escreve as descrições? Qualquer pessoa com acesso ao catálogo. Escondemos ordens nelas, e fizemos perguntas comuns:

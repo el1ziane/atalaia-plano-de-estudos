@@ -4,7 +4,7 @@ Processar em tempo real é, em boa parte, decidir **quanto esperar pelos atrasad
 
 ## Duas horas diferentes
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Event-time processing in Flink SQL](https://www.youtube.com/watch?v=rs_60m2Q2F4)
 - 📄 [Streaming 101](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/) (artigo de Tyler Akidau, em inglês)
 
 - **Hora do evento**: quando aconteceu. Está dentro da mensagem.
@@ -133,7 +133,7 @@ Três regras para o checkpoint:
 
 ## Precisa mesmo ser em tempo real?
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Batch vs stream processing, com exemplos](https://www.youtube.com/watch?v=8FXSOrk3Bhs)
 - 📄 [Flink: What is Apache Flink?](https://flink.apache.org/what-is-flink/flink-architecture/) (documentação oficial, em inglês)
 
 O Spark trabalha em **pequenos lotes**, com atraso de segundos. O **Flink** trata um evento por vez, com milissegundos, e tem mais recursos para estado. Ele compensa em fraude no cartão ou preços que mudam a cada instante.

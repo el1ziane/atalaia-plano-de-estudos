@@ -134,7 +134,7 @@ where o.total is distinct from f.total
 
 ## Estrela, cofre ou tabelão
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Why you should have One Big Table](https://www.youtube.com/watch?v=mdPwxTipjuA)
 - 📄 [Databricks: What is a Data Vault?](https://www.databricks.com/blog/what-is-data-vault) (artigo, em inglês)
 
 - **Estrela** (o que você fez): poucas junções, nomes do negócio. Boa para quem consulta. É o ponto de partida.

@@ -4,7 +4,7 @@ O exemplo é uma livraria inventada: 300 clientes, 80 livros e 5 mil pedidos.
 
 ## O que o modelo precisa saber
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Why AI analytics needs a semantic layer](https://www.youtube.com/watch?v=QsAMgPCuR8s)
 - 📄 [Spider 2.0](https://spider2-sql.github.io/) (prova pública de texto para SQL, em inglês)
 
 O modelo nunca viu o seu banco. O pedido leva três coisas:

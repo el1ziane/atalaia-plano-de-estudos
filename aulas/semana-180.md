@@ -26,7 +26,7 @@ E uma sexta, que quase ninguém faz: **que decisão alguém toma com isso?** Se 
 
 ## A conta de guardanapo
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [System design math](https://www.youtube.com/watch?v=R1CYnjGJY-E)
 - 📄 [Google SRE Workbook: Non-Abstract Large System Design](https://sre.google/workbook/non-abstract-design/) (livro gratuito, em inglês)
 
 Um dia tem 86.400 segundos. Arredonde para 100 mil, e tudo dá para fazer de cabeça.
@@ -48,7 +48,7 @@ Compare com o que você já mediu. Na semana 175, o seu computador publicou 158 
 
 ## Lote, fluxo ou os dois
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Lambda, Kappa ou plataforma de streaming](https://www.youtube.com/watch?v=vOYpLg5uB2g)
 - 📄 [Questioning the Lambda Architecture](https://www.oreilly.com/radar/questioning-the-lambda-architecture/) (artigo de Jay Kreps, em inglês)
 
 - **Lote**: tudo o que chegou, de tempos em tempos. Fácil de refazer.

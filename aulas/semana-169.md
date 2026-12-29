@@ -4,7 +4,7 @@ O exemplo vigia as **cargas diárias** de um banco inventado: quantas linhas che
 
 ## Anotar cada tentativa
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [MLflow: curso rápido](https://www.youtube.com/watch?v=bDflB17YUNc)
 - 📄 [MLflow: Tracking](https://mlflow.org/docs/latest/ml/tracking/) (documentação oficial, em inglês)
 
 Qual foi o melhor modelo da semana passada, e com quais dados? Sem anotação, ninguém sabe. O **MLflow** guarda, para cada treino, os parâmetros, as medidas e o próprio modelo.
@@ -152,7 +152,7 @@ Voltar levou 2,7 segundos, quase tudo para ligar o Python. Nada é treinado de n
 
 ## Arquivo de modelo é código
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Let's exploit pickle, and skops to the rescue](https://www.youtube.com/watch?v=4WMnMGduG_E)
 - 📄 [scikit-learn: Model persistence](https://scikit-learn.org/stable/model_persistence.html) (documentação oficial, em inglês)
 
 Abrir um `pickle` pode **executar** qualquer coisa escrita por quem o criou. Por isso, use o formato `skops`, que lista o que há dentro e recusa o desconhecido. A nossa primeira tentativa parou assim:
@@ -227,7 +227,7 @@ Três cuidados: o modelo é carregado uma vez, ao ligar; a entrada tem limites; 
 
 ## Quando o mundo muda
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Data drift](https://www.youtube.com/watch?v=lE2NPXb1DqU)
 - 📄 [Evidently: What is data drift?](https://www.evidentlyai.com/ml-in-production/data-drift) (artigo, em inglês)
 
 A empresa cresceu, e as cargas ficaram 35% maiores. Nada está quebrado. Mas o modelo aprendeu com o mundo antigo:
