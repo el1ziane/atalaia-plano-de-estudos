@@ -919,3 +919,309 @@ R: Ele se acostuma. Um problema que continua vira o novo normal, e o alarme se c
 ### Guardar um modelo
 P: Por que não abrir um modelo salvo com `joblib` que veio de um desconhecido?
 R: Porque abrir o arquivo pode executar código.
+
+## Semana 47
+
+### HTML semântico
+P: Uma página feita só com `div` fica igual na tela. O que ela perde?
+R: A estrutura. O leitor de tela não acha títulos, navegação nem o conteúdo principal, e os buscadores entendem menos.
+
+### Formulários
+P: Qual a diferença entre o `id` e o `name` de um campo?
+R: O `id` liga o campo ao rótulo. O `name` é o nome com que o valor viaja no envio.
+
+### Acessibilidade
+P: Quando usar `alt=""`, vazio de propósito?
+R: Quando a imagem é só enfeite. O leitor de tela a ignora.
+
+### Como a web funciona
+P: O que o DNS faz?
+R: Troca o nome do site pelo endereço numérico do servidor.
+
+## Semana 48
+
+### CSS (box model
+P: Um elemento tem `width: 200px`, 20 de padding e 5 de borda. Qual a largura, sem `border-box`?
+R: 250. O padding e a borda somam dos dois lados. Com `box-sizing: border-box`, seriam 200.
+P: Grid ou flex para uma grade de cartões que se ajusta sozinha?
+R: Grid, com `repeat(auto-fit, minmax(200px, 1fr))`.
+
+### **Prática paralela P2
+P: Para que serve um wireframe sem cor nem detalhe?
+R: Para discutir o que aparece na tela antes de gastar tempo com a aparência.
+
+## Semana 49
+
+### CSS responsivo
+P: O que é *mobile first*?
+R: Escrever primeiro para a tela pequena e acrescentar regras quando há mais espaço, com `min-width`.
+
+### Variáveis
+P: Por que `--cor-destaque` é melhor do que `--verde`?
+R: Porque o nome diz o papel, e continua verdadeiro quando a cor muda no tema escuro.
+
+### Tema escuro
+P: Qual o contraste mínimo para texto comum?
+R: 4,5 para 1. Para texto grande, 3 para 1.
+
+## Semana 50
+
+### JavaScript
+P: `falhas || 'sem dado'` mostra o quê quando `falhas` é 0?
+R: "sem dado", porque zero conta como falso. O `??` manteria o 0.
+
+### DOM e eventos
+P: Por que usar `textContent` em vez de `innerHTML` com dados de fora?
+R: O `innerHTML` interpreta o texto como HTML e pode executar código malicioso (XSS).
+
+### Ferramentas do navegador
+P: A página abriu e nada aparece. Onde olhar primeiro?
+R: No Console, que mostra o erro com arquivo e linha. Depois, na aba Rede.
+
+## Semana 51
+
+### Promises
+P: Uma conta pesada dentro de uma promise deixa de travar a tela?
+R: Não. A promise ajuda a esperar, e não a calcular. Quem trabalha continua sendo um só.
+
+### `fetch`
+P: O servidor respondeu 500. O `fetch` lança erro?
+R: Não. É preciso conferir `resposta.ok`. Ele só lança quando a rede falha ou o pedido é cancelado.
+
+### `async/await`
+P: Três pedidos não dependem um do outro. Como não esperar um de cada vez?
+R: Com `Promise.all`, ou `Promise.allSettled` se um puder falhar sem derrubar os outros.
+
+### Módulos ES
+P: O que um módulo ES deixa os outros arquivos verem?
+R: Só o que tem `export`.
+
+## Semana 52
+
+### TypeScript
+P: O `tsc` passou sem erros. Os dados que vêm da API estão conferidos?
+R: Não. Os tipos somem antes de rodar. O que vem de fora se confere com código.
+P: Para que serve o `never` no fim de um `switch`?
+R: Para o compilador avisar quando surgir um caso novo sem tratamento.
+
+## Semana 53
+
+### Node
+P: Que versão do Node usar em um projeto?
+R: Uma LTS, escrita em um arquivo do projeto para a CI e os colegas usarem a mesma.
+
+### Pnpm
+P: O que faz o `--frozen-lockfile` na CI?
+R: Falha se o arquivo de versões estiver desatualizado, em vez de mudar as versões sem avisar.
+
+### Vite
+P: O Vite confere os tipos do TypeScript?
+R: Não, ele só os apaga. Por isso o build roda o `tsc` antes.
+
+### ESLint
+P: Qual a diferença entre o ESLint e o Prettier?
+R: O ESLint aponta código suspeito. O Prettier só arruma a aparência.
+
+### Vitest
+P: Um teste mostra dois textos idênticos e diz que são diferentes. O que suspeitar?
+R: De um caractere invisível, como o espaço que não quebra depois do `R$`.
+
+## Semana 54
+
+### Organização de projeto
+P: Em um projeto de telas, a pasta de contas pode importar algo da pasta de telas?
+R: Não. As telas conhecem as contas, e nunca o contrário.
+
+### Como separar dados mock
+P: Por que a fonte de dados de mentira devolve uma promise?
+R: Porque a API de verdade vai demorar. Assim a tela já nasce com o estado "carregando", e a troca é fácil.
+
+## Semana 55
+
+### Componentes
+P: O que é um componente em React?
+R: Uma função que recebe props e devolve um pedaço de tela.
+
+### Props
+P: Um filho precisa avisar algo ao pai. Como?
+R: O pai entrega uma função como prop, e o filho a chama. As props descem, e nunca são alteradas.
+
+### JSX
+P: Por que não usar a posição na lista como `key`?
+R: Se a ordem muda, o React confunde os itens, e o que foi digitado em um vai parar em outro.
+
+## Semana 56
+
+### `useState`
+P: `setN(n + 1)` três vezes seguidas, com `n` igual a 0. Quanto dá?
+R: 1. As três leram o mesmo `n`. Com `setN((x) => x + 1)`, daria 3.
+
+### `useEffect`
+P: Para que serve o `useEffect`?
+R: Para sincronizar com algo fora do React, como um relógio. Calcular um valor a partir do estado não precisa dele.
+
+### `useMemo`
+P: O que tentar antes de memorizar qualquer coisa?
+R: Mover o estado para mais perto de quem o usa. Assim o resto da tela nem roda.
+
+### `useCallback`
+P: Por que o `memo` sozinho não adiantou quando a linha recebia uma função?
+R: A função era criada de novo a cada vez, então a prop sempre mudava. O `useCallback` mantém a mesma.
+
+### Como o React renderiza
+P: Quando um componente muda de estado, quem roda de novo?
+R: Ele e todos os que estão dentro dele, salvo os memorizados com as mesmas props.
+
+### **Prática paralela P3
+P: Qual a diferença entre um token de base e um de papel?
+R: O de base diz o que é (`verde-700`). O de papel diz para que serve (`cor-destaque`), e é o que as telas usam.
+
+## Semana 57
+
+### Zustand
+P: Para que serve o seletor no Zustand?
+R: Para o componente só rodar quando aquele pedaço da loja mudar.
+
+### TanStack Query
+P: A lista já estava na tela e a atualização falhou. O que mostrar?
+R: Os dados antigos, com um aviso e a hora deles. O `data` continua lá, mesmo com `isError`.
+
+### Roteamento
+P: Por que guardar o filtro no endereço?
+R: O link pode ser compartilhado, e o botão Voltar desfaz o filtro.
+
+## Semana 58
+
+### Tailwind
+P: Por que `text-${cor}` não funciona no Tailwind?
+R: Ele lê o código como texto e procura nomes completos. Não roda o programa para montar o nome.
+
+### Radix/shadcn
+P: Qual a diferença entre o shadcn/ui e uma biblioteca de componentes?
+R: Ele copia o código para o seu projeto. Você pode mudar tudo, e também cuida dele.
+
+### Acessibilidade
+P: Qual a primeira regra do ARIA?
+R: Não usar ARIA se o HTML já resolve.
+
+### Tema escuro
+P: Qual a melhor opção padrão de tema?
+R: Seguir o sistema da pessoa.
+
+## Semana 59
+
+### React Flow
+P: Por que a regra de conexão deve devolver um motivo, e não só sim ou não?
+R: Porque o motivo ensina a pessoa a corrigir.
+P: Ligar A em B fecharia um ciclo. Como descobrir?
+R: Vendo se já existe um caminho de B até A.
+
+## Semana 60
+
+### Histórico
+P: Por que guardar a foto no começo do arraste, e não a cada movimento?
+R: Para um Ctrl+Z desfazer o arraste inteiro, e não um pixel.
+
+### Serialização
+P: Qual teste pega quase todo erro ao salvar um arquivo?
+R: Salvar, abrir e salvar de novo, e conferir se os dois textos são idênticos.
+
+### Copiar/colar
+P: O que precisa mudar ao colar um grupo de nós?
+R: Os `id`, que têm que ser novos também nas ligações, e a posição, um pouco para o lado.
+
+### Containers
+P: O que acontece com a posição de um nó ao entrar em um grupo?
+R: Passa a ser contada a partir do canto do grupo. É preciso subtrair a posição dele.
+
+## Semana 61
+
+### Virtualização
+P: Uma lista virtual abriu com 5 milhões de linhas, sem erro. O que ainda testar?
+R: A última linha. O navegador limita a altura da página, e o fim pode sumir em silêncio.
+
+### Glide Data Grid
+P: Por que pintar a tabela em um canvas é mais leve?
+R: Não cria um elemento para cada célula. Em troca, o navegador deixa de saber que ali há uma tabela.
+
+### UPlot/ECharts
+P: Como reduzir 1 milhão de pontos sem esconder um pico?
+R: Guardando o menor e o maior de cada pedaço, e não um a cada mil nem a média.
+
+## Semana 62
+
+### Vitest
+P: Quais testes devem existir em maior quantidade?
+R: Os de contas, sem tela: são os mais rápidos e os que menos quebram por motivo bobo.
+
+### Testing Library
+P: Qual a primeira forma de procurar um elemento?
+R: Pelo papel e nome, com `getByRole`, como faz o leitor de tela.
+
+### Playwright
+P: Por que não usar uma espera fixa de 2 segundos?
+R: É lenta quando a página é rápida, e falha quando ela é lenta. O `expect` já espera a condição.
+
+### **Prática paralela P4
+P: A pessoa travou no teste de usabilidade. O que você faz?
+R: Fica em silêncio e observa. Se ela perguntar, devolve: "o que você esperava?".
+
+## Semana 63
+
+### REST
+P: "Rodar os testes" é uma ação. Como isso vira um endereço REST?
+R: Vira uma coisa: uma execução. `POST /execucoes` cria uma, e `GET /execucoes/42` mostra como ela está.
+
+### FastAPI
+P: Qual a diferença entre 404 e 422?
+R: 404 é "isso não existe". 422 é "entendi o pedido, mas os dados estão errados", e o FastAPI responde sozinho.
+
+### OpenAPI
+P: O que é o arquivo `openapi.json`?
+R: A descrição da API: endereços, campos e tipos, em um formato que outros programas leem.
+
+### Geração de cliente
+P: Qual a vantagem de gerar os tipos da tela a partir da API?
+R: Se um campo muda no Python, a tela para de compilar bem onde precisa ser corrigida.
+
+### **Prática paralela F1
+P: Como a gramática garante que `2 + 3 * 4` seja 14?
+R: Com andares de regras: a multiplicação fica mais fundo do que a soma, então gruda primeiro.
+
+## Semana 64
+
+### WebSocket/SSE
+P: Quando o SSE basta, sem WebSocket?
+R: Quando só o servidor fala, como em um progresso. E o navegador reconecta sozinho.
+
+### Cancelamento
+P: Por que cancelar a tarefa do asyncio não para uma consulta do DuckDB?
+R: A consulta roda em uma thread, sem `await` no meio. É preciso chamar `interrupt()` na conexão que está rodando.
+
+### **Prática paralela F2
+P: O que a árvore do Lark já resolve para quem vem depois?
+R: A ordem das contas. Quem gruda primeiro fica mais fundo na árvore.
+
+## Semana 65
+
+### Arrow IPC
+P: Por que ler Arrow é mais rápido do que ler JSON?
+R: O que viaja é a própria memória, em colunas. Ninguém precisa transformar texto em número.
+
+### Compressão
+P: Vale a pena comprimir quando o servidor está no mesmo computador?
+R: Em geral, não. A "rede" é a memória, e comprimir só gasta processador.
+
+### Janelas
+P: Cancelar o pedido antigo basta para não desenhar a janela errada?
+R: Não. A resposta pode já estar a caminho. Confira ao chegar se ainda é a janela que você quer.
+
+### **Prática paralela F3
+P: Por que ter um interpretador, se depois virá um compilador para SQL?
+R: Ele é simples de conferir. Rodando a mesma fórmula nos dois, um vira o teste do outro.
+
+## Semana 66
+
+### Segurança local
+P: O CORS impede que outro site faça um pedido à sua API local?
+R: Não. Ele só impede o site de ler a resposta. Quem barra a ação é o token, com a conferência do `Host` como segunda camada.
