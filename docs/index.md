@@ -69,7 +69,7 @@ São cerca de 10 horas, sempre na mesma ordem.
 | Etapa | Tempo | O que acontece |
 |---|---|---|
 | **Em palavras simples** | 5 min | A ideia da semana, sem termos difíceis |
-| **Tópicos de estudo** | 2 h | O que ler e assistir, com [aulas opcionais](curso/index.md) nas semanas 1 a 144 |
+| **Tópicos de estudo** | 2 h | O que ler e assistir, com [aulas opcionais](curso/index.md) nas semanas 1 a 165 |
 | **Exercícios** | 5 h | O que fazer com as mãos |
 | **Projeto no Git** | 2 h | O que publicar, com arquivos, commits e critério de pronto |
 | **Revisão** | 1 h | O diário de estudos e as perguntas para se testar |

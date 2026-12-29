@@ -2225,3 +2225,507 @@ R: Do JSON Schema dos parâmetros. A tela valida para ajudar, e o servidor valid
 ### Compartilhamento
 P: Que perigos há em importar um pacote `.zip`?
 R: Caminhos que saem da pasta, arquivos que crescem demais ao abrir e código que roda sem aviso.
+
+## Semana 163
+
+### Tokens, janela
+P: O que é a janela de contexto?
+R: O máximo de tokens que o modelo enxerga de uma vez, contando a pergunta e a resposta. O que passa disso é cortado ou recusado.
+
+### Por que um LLM
+P: Por que um modelo inventa com ar de certeza?
+R: Ele escolhe o próximo pedaço mais provável. Provável não é o mesmo que verdadeiro, e nada nele confere os fatos.
+
+### Rodar um modelo
+P: Por que chamar o modelo por HTTP, e não por dentro do programa?
+R: Trocar de modelo ou de máquina vira mudar um endereço, e uma queda dele não derruba o seu programa.
+
+### Instrução de sistema
+P: Por que guardar o prompt em um arquivo com versão?
+R: Para saber qual texto gerou cada resposta e comparar dois na mesma prova.
+
+### Saída estruturada
+P: O esquema garante uma resposta certa?
+R: Não. Garante o formato. O conteúdo ainda precisa ser conferido.
+
+## Semana 164
+
+### O que é um vetor
+P: O que quer dizer similaridade de cosseno alta?
+R: Que os dois textos apontam para direções parecidas: falam de assuntos próximos. Não quer dizer que dizem a mesma coisa.
+
+### Gerar embeddings
+P: Você trocou o modelo de embeddings. O que refazer?
+R: Todos os vetores. Os de modelos diferentes não se comparam.
+
+### Busca exata
+P: O que se perde com o HNSW?
+R: A garantia. Ele pode deixar passar um vizinho, em troca de muita velocidade. Meça quantos ele acha.
+
+### Extensão `vss`
+P: Por que não confiar no índice `vss` gravado em disco?
+R: A gravação ainda é experimental. Guarde os vetores na tabela e recrie o índice.
+
+### Busca híbrida
+P: Quando a palavra ganha do significado?
+R: Em códigos, siglas e nomes próprios. O significado ganha quando a pessoa usa outras palavras.
+
+## Semana 165
+
+### As etapas do RAG
+P: Quais são as cinco etapas do RAG?
+R: Dividir, indexar, buscar, montar o contexto e responder.
+
+### Tamanho dos trechos
+P: O que acontece com trechos grandes demais?
+R: O vetor mistura vários assuntos, e o modelo recebe muito texto que não ajuda.
+
+### Citar a fonte
+P: O modelo citou uma fonte. A resposta está certa?
+R: Não necessariamente. A fonte permite conferir, e só isso.
+
+### Avaliar a busca
+P: Por que avaliar a busca separada da resposta?
+R: Para saber onde consertar. Se o trecho certo não veio, mudar o prompt não ajuda.
+
+### Permissões
+P: Onde filtrar os trechos que a pessoa não pode ler?
+R: Na busca, antes do modelo. O que entra no contexto pode sair na resposta.
+
+## Semana 166
+
+### Texto para SQL
+P: Que três coisas o modelo precisa receber?
+R: Tabelas e colunas com os valores possíveis, um ou dois exemplos, e o que fazer na dúvida.
+
+### Camada semântica
+P: Para que serve a camada semântica?
+R: Para que "receita" tenha uma definição só, usada por pessoas, painéis e modelo.
+
+### Validar o SQL
+P: Por que não basta procurar a palavra DROP no texto?
+R: Barra nomes inocentes e deixa passar truques novos. Entender a estrutura e listar o que pode é mais seguro.
+
+### Conexão somente
+P: Por que trancar a conexão, se o SQL já foi validado?
+R: O validador pode ter um defeito. São duas camadas, e cada uma funciona sem a outra.
+
+### Mostrar sempre
+P: Por que mostrar o SQL e uma frase explicando?
+R: Para a pessoa conferir o que foi contado. Quem não lê SQL confere pela frase.
+
+### Streamlit para
+P: Por que não mostrar a resposta com `unsafe_allow_html`?
+R: O texto veio da pessoa ou do modelo, e poderia carregar código para dentro da página.
+
+## Semana 167
+
+### Conjunto de referência
+P: De onde vem um bom gabarito?
+R: De perguntas reais, com SQL escrito e conferido por uma pessoa, em níveis de dificuldade.
+
+### Acurácia de execução
+P: Por que comparar o resultado, e não o texto do SQL?
+R: Há muitos jeitos certos de escrever a mesma consulta.
+
+### Avaliação automática
+P: Como avaliar na CI sem ter um modelo lá?
+R: Com as respostas gravadas. A CI confere a correção; a prova com o modelo roda à parte.
+
+### LLM como avaliador
+P: Quando um LLM pode corrigir respostas?
+R: Em texto livre, com uma amostra conferida por pessoas. Para números, compare o resultado.
+
+### Injeção de prompt
+P: Que proteção vale mesmo se o modelo for enganado?
+R: As que ficam fora dele: lista do que pode, conexão só de leitura e permissões do usuário.
+
+### Registrar pergunta
+P: O que registrar, e o que não?
+R: Versão do prompt, SQL, tempo e resultado. Dados pessoais da pergunta devem ser trocados ou ficar de fora.
+
+## Semana 168
+
+### Revisão do sugestor
+P: O que as regras não enxergam?
+R: O significado. Elas não sabem que "cpf" pede uma validação própria.
+
+### O que enviar
+P: O que vai para o modelo?
+R: Nome, tipo e estatísticas. Valores só de categorias muito repetidas, nunca de pessoas.
+
+### Gerar apenas
+P: O modelo sugeriu um teste que não existe. E agora?
+R: A sugestão é descartada na validação do esquema.
+
+### Confirmar cada
+P: Para que rodar a sugestão nos dias passados?
+R: Uma regra que já falhou em dias normais daria alarme falso amanhã.
+
+### Aprender com a pessoa
+P: O que se aprende com aceites e recusas?
+R: A ordem. As sugestões parecidas com as aceitas aparecem primeiro.
+
+### Medir precisão
+P: Qual a diferença entre precisão e cobertura?
+R: Precisão: das sugeridas, quantas prestam. Cobertura: das que prestam, quantas foram sugeridas.
+
+## Semana 169
+
+### Pipeline do
+P: Por que juntar o preparo e o modelo em uma peça?
+R: Para que o mesmo preparo do treino seja usado na previsão, sem cópia que se desencontra.
+
+### MLflow
+P: Para que serve um apelido como `campeao`?
+R: O programa pede o apelido, e trocar de modelo é mover a etiqueta.
+
+### Previsão em lote
+P: Quando a previsão em lote basta?
+R: Quando ninguém espera a resposta na hora. É mais simples, e é a maioria dos casos.
+
+### Arquivo de modelo
+P: Por que não abrir um `pickle` desconhecido?
+R: Abrir pode executar código escrito por quem o criou.
+
+### Monitorar entrada
+P: Como perceber drift sem gabarito?
+R: Comparando a entrada de hoje com a do treino, e olhando a proporção de suspeitas.
+
+### Voltar para
+P: O que torna a volta rápida?
+R: A versão antiga continua registrada. Voltar é mover o apelido e reiniciar.
+
+## Semana 170
+
+### Arquitetura do módulo
+P: Qual é a ordem do módulo `ask`?
+R: Buscar o contexto, gerar o SQL, validar, executar com limites e mostrar a conta.
+
+### Juntar a resposta
+P: A resposta usa uma tabela com teste falhando. O que fazer?
+R: Responder com o aviso ao lado, dizendo qual teste falhou e quando.
+
+### Trocar de modelo
+P: Para que uma interface de provedor?
+R: Para trocar o modelo sem mexer no resto, e testar com um falso.
+
+### Quando usar agentes
+P: Quando um fluxo fixo basta?
+R: Quando os passos são sempre os mesmos. É mais barato, previsível e fácil de testar.
+
+### Do protótipo
+P: O que muda do Streamlit para o React?
+R: A tela. As regras ficam na API, e as duas telas chamam a mesma.
+
+## Semana 171
+
+### Processo de negócio
+P: O que é o grão?
+R: A frase que diz o que é uma linha da tabela, em palavras do negócio.
+
+### Tipos de fato
+P: Qual tipo de fato muda depois de gravado?
+R: A foto acumulada: a linha recebe a data de cada etapa do processo.
+
+### Medidas aditivas
+P: Por que não somar o estoque dos dias do mês?
+R: É uma medida semiaditiva. Some entre lojas; entre dias, use o último valor ou a média.
+
+### Dimensões conformadas
+P: O que o SCD tipo 2 preserva?
+R: O passado. Cada versão tem um período, e a venda aponta para a que valia no dia.
+
+### Fato que chega
+P: A venda chegou antes do cadastro. O que fazer?
+R: Apontar para a linha "desconhecido" e religar quando o cadastro chegar.
+
+### Data Vault
+P: Quando pensar em Data Vault?
+R: Com muitas origens e exigência de auditoria. Para começar, estrela.
+
+## Semana 172
+
+### Driver, executors
+P: O que cria um novo stage?
+R: Uma troca de dados entre partições, o shuffle. Dentro do stage, cada partição é uma task.
+
+### DataFrame, Spark SQL
+P: Por que o `filter` termina na hora, e o `count` demora?
+R: O `filter` só anota o plano. O `count` é uma ação, e executa tudo.
+
+### Partições e transformações
+P: Cite uma transformação estreita e uma larga.
+R: `filter` é estreita: cada partição se resolve sozinha. `groupBy` é larga: os dados viajam.
+
+### Ler e gravar
+P: Por qual coluna particionar as pastas?
+R: Uma usada nos filtros e com poucos valores, como o mês. Nunca o id.
+
+### Funções nativas
+P: Por que uma UDF em Python é lenta?
+R: Cada linha sai do Spark, vai para o Python e volta, e o otimizador não vê o que há dentro.
+
+### Quando escolher
+P: Quando o Spark compensa?
+R: Quando os dados ou o trabalho não cabem bem em uma máquina, ou a empresa já tem o ambiente.
+
+## Semana 173
+
+### Shuffle
+P: Por que um `join` pode custar caro?
+R: As linhas de mesma chave precisam se encontrar, então viajam pela rede e passam pelo disco.
+
+### Broadcast join
+P: Quando usar broadcast?
+R: Quando um lado é pequeno: ele é copiado para todos, e o grande não viaja.
+
+### Dados desbalanceados
+P: Como o desbalanceamento aparece na Spark UI?
+R: Uma tarefa leva muito mais tempo que a mediana das outras.
+
+### Execução adaptativa
+P: O que a AQE faz?
+R: Muda o plano durante a execução: junta fatias pequenas, divide as enormes e troca o tipo de join.
+
+### Número e tamanho
+P: Por que muitos arquivos pequenos são lentos?
+R: Cada um custa abrir e ler o rodapé. O tempo vai para isso, e não para os dados.
+
+### Cache, memória
+P: Quando o cache atrapalha?
+R: Quando a tabela é usada uma vez só, ou não cabe na memória e vai para o disco.
+
+## Semana 174
+
+### Metadados
+P: Como o Iceberg sabe quais arquivos valem?
+R: Pelo caderno: metadados, versão, manifestos. Um arquivo fora dele não existe para a tabela.
+
+### Transações
+P: Por que renomear uma coluna não reescreve os dados?
+R: Cada coluna tem um número. O nome é uma etiqueta nos metadados.
+
+### Particionamento oculto
+P: O que é particionamento oculto?
+R: A tabela sabe que agrupa por mês do dia. Quem consulta filtra só por dia.
+
+### Atualizar e apagar
+P: Cópia na escrita ou junção na leitura?
+R: Muita leitura e pouca correção: cópia na escrita. Mudança o tempo todo: junção na leitura.
+
+### Manutenção
+P: Por que expirar versões?
+R: Os arquivos antigos ocupam disco para sempre. Mas depois disso não dá para voltar a elas.
+
+### Catálogos
+P: O que o catálogo guarda?
+R: Qual é o arquivo de metadados atual de cada tabela. É ele que evita duas gravações se atropelarem.
+
+## Semana 175
+
+### Tópico, partição
+P: Ler uma mensagem a apaga?
+R: Não. Ela fica até o fim da retenção, e cada grupo marca a sua página.
+
+### Chave da mensagem
+P: O que a chave garante?
+R: Que mensagens com a mesma chave caem na mesma partição, em ordem.
+
+### Grupos de consumidores
+P: O que um atraso (lag) que só cresce diz?
+R: Que o grupo lê mais devagar do que se escreve.
+
+### Entrega no máximo
+P: Gravar e depois marcar a página dá qual garantia?
+R: Pelo menos uma vez. Por isso, gravar de novo precisa dar o mesmo resultado.
+
+### Contrato de evento
+P: Que mudança não quebra quem já lê?
+R: Um campo novo e opcional. Tirar ou mudar o tipo quebra.
+
+### Mensagens com defeito
+P: O banco caiu. As mensagens vão para o descarte?
+R: Não. Elas estão boas: espere e tente de novo. O descarte é para o que nunca vai dar certo.
+
+## Semana 176
+
+### Hora do evento
+P: Por qual hora agrupar as vendas?
+R: Pela hora do evento. A do processamento cria buracos e picos que não existiram.
+
+### Janelas fixas
+P: Por que não somar janelas deslizantes?
+R: Cada evento aparece em várias, e o total sai multiplicado.
+
+### Marca d'água
+P: O que se troca ao esperar mais pelos atrasados?
+R: Acerta-se mais, mas o resultado sai mais tarde e ocupa mais memória.
+
+### Estado, checkpoint
+P: O que o checkpoint guarda?
+R: Até onde foi lido e as contas das janelas abertas.
+
+### Spark Structured
+P: Que pergunta fazer antes de escolher tempo real?
+R: Que decisão muda se o número tiver 5 minutos ou 1 hora?
+
+### Testes de qualidade
+P: Por que uma janela sem eventos engana um teste?
+R: Ela não vira linha. É preciso procurar os buracos entre as janelas.
+
+## Semana 177
+
+### Carga completa
+P: O que a carga por data não vê?
+R: Exclusões, e mudanças em que ninguém atualizou a coluna de data.
+
+### Log do PostgreSQL
+P: O que acontece se o Debezium ficar parado?
+R: O banco guarda o diário até ele voltar, e o disco pode encher.
+
+### Foto inicial
+P: Para que serve a foto inicial?
+R: Para copiar o que já existia, e depois seguir o diário da posição exata.
+
+### `MERGE` idempotente
+P: Como evitar que um evento velho desfaça um novo?
+R: Guardando a posição de cada linha e só aceitando a maior. A linha apagada fica marcada.
+
+### Reprocessar um período
+P: Quais cuidados ao refazer 30 dias?
+R: Em fatias, trocando em vez de somar, com o progresso anotado na mesma transação.
+
+### Conciliação
+P: Como comparar 2 bilhões de linhas sem trazê-las?
+R: Contagem e soma, depois um resumo por faixas, e linhas só das faixas diferentes.
+
+## Semana 178
+
+### Regiões, zonas
+P: Qual a diferença entre região e zona?
+R: Região é um lugar; zonas são prédios independentes dentro dela.
+
+### Armazenamento de objetos
+P: Por que milhões de arquivos pequenos custam caro?
+R: Paga-se por pedido, e cada consulta abre todos.
+
+### Identidade e permissões
+P: Uma chave vazou em um commit. O que fazer primeiro?
+R: Desativar a chave. Apagar o commit não resolve.
+
+### Warehouses gerenciados
+P: Quais são os dois jeitos de cobrar?
+R: Por dado lido e por tempo ligado.
+
+### Alerta de orçamento
+P: O alerta de orçamento desliga os recursos?
+R: Não. Ele avisa, às vezes com horas de atraso.
+
+### Equivalências
+P: Vale aprender as três nuvens juntas?
+R: Melhor uma a fundo. As ideias passam para as outras.
+
+## Semana 179
+
+### Terraform e OpenTofu
+P: O que o Terraform faz diferente de um script?
+R: Recebe o resultado desejado e faz só a diferença. Rodar de novo não repete nada.
+
+### Estado remoto
+P: Por que o estado não vai para o Git?
+R: Guarda valores em texto puro, senhas inclusive, e precisa de trava.
+
+### `plan` no pull
+P: O que ler com mais atenção em um plano?
+R: A última linha: quantos recursos serão destruídos.
+
+### Ambientes de
+P: Como manter teste e produção parecidos?
+R: O mesmo módulo com variáveis diferentes, e um estado para cada.
+
+### Entrega de pipelines
+P: Como publicar uma tabela com volta fácil?
+R: Gravar em uma tabela nova, comparar, e trocar o nome no fim.
+
+### Desvio entre
+P: Você achou um desvio. Roda `apply` logo?
+R: Primeiro pergunte quem mudou e por quê. Pode ter sido o conserto de um incidente.
+
+## Semana 180
+
+### Requisitos
+P: Que pergunta vem antes de volume e pressa?
+R: Que decisão alguém toma com isso?
+
+### Contas de estimativa
+P: 50 milhões de eventos por dia são quantos por segundo?
+R: Cerca de 580, em média. O pico pode ser várias vezes isso.
+
+### Lote, tempo real
+P: Qual é o preço do desenho misto?
+R: A mesma regra escrita duas vezes, e números que não batem.
+
+### Replicação
+P: O que a replicação divide, e o que o particionamento divide?
+R: A replicação divide a leitura e protege de quedas. O particionamento divide a escrita e o tamanho.
+
+### Pontos únicos
+P: O que é degradação controlada?
+R: Falhar aos poucos: oferecer algo mais simples em vez de parar tudo.
+
+### Documento de desenho
+P: Qual seção evita refazer a discussão daqui a um ano?
+R: A das alternativas recusadas, com o motivo.
+
+## Semana 181
+
+### SLI, SLO
+P: Quanto é a margem de 95% em 30 dias?
+R: Um dia e meio ruim por mês.
+
+### Alertas que pedem
+P: O que um alerta bom traz?
+R: O que está errado para quem usa, a urgência e o link do roteiro.
+
+### Papéis e comunicação
+P: O que vem primeiro: entender ou estancar?
+R: Estancar. A causa se procura depois.
+
+### Análise pós
+P: Por que não escrever "fulano errou"?
+R: Não previne nada. Pergunte o que no sistema permitiu o erro.
+
+### Custo por pipeline
+P: Que número colocar ao lado do custo?
+R: Quantas vezes alguém usou o resultado.
+
+### Recuperação de
+P: O que são RPO e RTO?
+R: Quanto dado pode se perder, e em quanto tempo é preciso voltar.
+
+## Semana 182
+
+### Proposta técnica
+P: Qual a diferença entre RFC e ADR?
+R: A RFC pede opiniões antes de decidir. O ADR registra a decisão tomada.
+
+### Revisão de código
+P: Como dizer que algo está errado em uma revisão?
+R: Com o caso que falha e uma pergunta, dizendo se precisa mudar ou é sugestão.
+
+### Dividir um projeto
+P: O que é uma boa fatia?
+R: Uma que funciona de ponta a ponta, mesmo fina.
+
+### Traduzir problema
+P: O que uma diretora precisa ouvir sobre um erro?
+R: O que houve com o número, o que ela deve fazer, e se vai repetir.
+
+### Mentoria
+P: Perguntaram a mesma coisa pela segunda vez. E agora?
+R: Escreva a resposta e mande o link.
+
+### Entrevista sênior
+P: Quais são as quatro partes de uma boa história?
+R: Situação, tarefa, ação e resultado com número.

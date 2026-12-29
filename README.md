@@ -24,7 +24,7 @@ Este é o plano que estou seguindo para aprender a programar e construir o **Ata
 
 - 🗓️ 25 trilhas e 182 semanas, com uma página para cada etapa
 - 💡 Explicação "em palavras simples" em todas as semanas
-- 🎓 Curso opcional com explicações, vídeos, leituras e laboratórios (semanas 1 a 144 no ar)
+- 🎓 Curso opcional com explicações, vídeos, leituras e laboratórios (semanas 1 a 165 no ar)
 - ✅ Caixa para marcar cada tópico e exercício, com horas e meses que faltam no topo
 - ☁️ Progresso salvo na branch `progresso` por uma GitHub Action, a partir de uma issue aberta pela conta dona do repositório
 - 🔁 Revisão espaçada: cada tópico concluído volta como pergunta 2, 7, 21 e 60 dias depois
