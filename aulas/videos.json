@@ -1,4 +1,12 @@
 {
+ "-0J0MKwCI5k": {
+  "ano": 2025,
+  "canal": "Open Source",
+  "curtidas": 29,
+  "idioma": "en",
+  "publicado": "10 de nov. de 2025",
+  "visualizacoes": 1093
+ },
  "-GPQNQzeO7M": {
   "ano": 2024,
   "canal": "O Nobre",
@@ -202,6 +210,13 @@
   "publicado": "23 de jul. de 2025",
   "visualizacoes": 1060
  },
+ "5eo87qHNPDU": {
+  "ano": 2022,
+  "canal": "Manual do Código",
+  "curtidas": 2270,
+  "publicado": "26 de out. de 2022",
+  "visualizacoes": 27435
+ },
  "5gILJVRVdIs": {
   "ano": 2023,
   "canal": "Tiago Linhares",
@@ -277,6 +292,14 @@
   "publicado": "24 de jun. de 2019",
   "visualizacoes": 105596
  },
+ "7EOFv_0t438": {
+  "ano": 2020,
+  "canal": "Rust Lang BR",
+  "curtidas": 80,
+  "motivo": "um dos poucos encontros longos em português sobre posse e empréstimo, e a regra não mudou",
+  "publicado": "20 de set. de 2020",
+  "visualizacoes": 983
+ },
  "7dw7D6j8TzI": {
   "ano": 2025,
   "canal": "Paulo Cordeiro | Governança de Dados e IA",
@@ -298,6 +321,14 @@
   "idioma": "en",
   "publicado": "19 de mai. de 2025",
   "visualizacoes": 115705
+ },
+ "87SbZs-phmA": {
+  "ano": 2022,
+  "canal": "Cameron",
+  "curtidas": 177,
+  "idioma": "en",
+  "publicado": "24 de ago. de 2022",
+  "visualizacoes": 9133
  },
  "8XO_6R9o5jo": {
   "ano": 2023,
@@ -365,6 +396,15 @@
   "motivo": "foi o único que achei em português dedicado a caminhos, e os comandos não mudaram",
   "publicado": "9 de jun. de 2019",
   "visualizacoes": 4668
+ },
+ "B9cHhfspDDE": {
+  "ano": 2017,
+  "canal": "Tensor Programming",
+  "curtidas": 463,
+  "idioma": "en",
+  "motivo": "traits e genéricos continuam iguais, e é um dos mais vistos",
+  "publicado": "10 de dez. de 2017",
+  "visualizacoes": 17978
  },
  "BImF-dZYass": {
   "ano": 2022,
@@ -714,6 +754,13 @@
   "publicado": "9 de nov. de 2023",
   "visualizacoes": 4517
  },
+ "JiAYv4UgyJ0": {
+  "ano": 2024,
+  "canal": "Dev Jonatas",
+  "curtidas": 43,
+  "publicado": "22 de nov. de 2024",
+  "visualizacoes": 385
+ },
  "Ju2J9cYzKSA": {
   "ano": 2024,
   "canal": "Programador Aventureiro",
@@ -793,6 +840,14 @@
   "publicado": "27 de out. de 2025",
   "visualizacoes": 111203
  },
+ "MBpyouQtY_M": {
+  "ano": 2022,
+  "canal": "Mickey Gousset",
+  "curtidas": 85,
+  "idioma": "en",
+  "publicado": "6 de set. de 2022",
+  "visualizacoes": 5597
+ },
  "MDADbtNLLnI": {
   "ano": 2020,
   "canal": "Vagner Fonseca",
@@ -831,6 +886,13 @@
   "motivo": "é uma segunda opção, longa e a mais vista em português sobre pytest nesta lista",
   "publicado": "7 de jun. de 2021",
   "visualizacoes": 34372
+ },
+ "Mpa30aWK5YE": {
+  "ano": 2022,
+  "canal": "Priscilla de Araujo",
+  "curtidas": 116,
+  "publicado": "16 de fev. de 2022",
+  "visualizacoes": 1463
  },
  "N2URwj2fbZg": {
   "ano": 2025,
@@ -881,6 +943,14 @@
   "publicado": "28 de fev. de 2024",
   "visualizacoes": 1134
  },
+ "OZBOJjgKaBA": {
+  "ano": 2026,
+  "canal": "Codynn",
+  "curtidas": 99,
+  "idioma": "en",
+  "publicado": "12 de dez. de 2026",
+  "visualizacoes": 6265
+ },
  "Ofg2WlrSLfs": {
   "ano": 2020,
   "canal": "Daniel Bergholz [EN]",
@@ -903,6 +973,15 @@
   "idioma": "en",
   "publicado": "22 de set. de 2025",
   "visualizacoes": 281
+ },
+ "OrL0DEChwpQ": {
+  "ano": 2021,
+  "canal": "300 seconds of Rust",
+  "curtidas": 338,
+  "idioma": "en",
+  "motivo": "curto, muito visto, e o Option não mudou",
+  "publicado": "9 de mai. de 2021",
+  "visualizacoes": 11061
  },
  "OtyNfSxpgoI": {
   "ano": 2021,
@@ -950,6 +1029,14 @@
   "idioma": "en",
   "publicado": "31 de mai. de 2023",
   "visualizacoes": 2049
+ },
+ "PX4dEky1pxA": {
+  "ano": 2025,
+  "canal": "Rustfully",
+  "curtidas": 169,
+  "idioma": "en",
+  "publicado": "8 de jul. de 2025",
+  "visualizacoes": 3683
  },
  "PfT8_2sKReo": {
   "ano": 2021,
@@ -1321,6 +1408,15 @@
   "publicado": "11 de out. de 2023",
   "visualizacoes": 1142
  },
+ "YXpa-2gDJI0": {
+  "ano": 2020,
+  "canal": "franchyze923",
+  "curtidas": 203,
+  "idioma": "en",
+  "motivo": "o comando principal do PyInstaller é o mesmo até hoje",
+  "publicado": "19 de dez. de 2020",
+  "visualizacoes": 17125
+ },
  "Z0nZ9JJvveM": {
   "ano": 2025,
   "canal": "Ronaldo Lima Jr.",
@@ -1356,6 +1452,14 @@
   "curtidas": 0,
   "publicado": "13 de out. de 2024",
   "visualizacoes": 1020
+ },
+ "_iCVWEeF90I": {
+  "ano": 2025,
+  "canal": "Apple Developer",
+  "curtidas": 10,
+  "idioma": "en",
+  "publicado": "3 de fev. de 2025",
+  "visualizacoes": 540
  },
  "aA31cVca_hI": {
   "ano": 2024,
@@ -1409,6 +1513,14 @@
   "publicado": "19 de ago. de 2025",
   "visualizacoes": 948
  },
+ "bwjBqrO4sZs": {
+  "ano": 2021,
+  "canal": "GlobalSign Segurança Digital",
+  "curtidas": 7,
+  "motivo": "explica em português o que é o certificado, e isso não mudou",
+  "publicado": "4 de ago. de 2021",
+  "visualizacoes": 615
+ },
  "c4bCbxPQ23c": {
   "ano": 2026,
   "canal": "Desvendando o Código",
@@ -1437,6 +1549,14 @@
   "curtidas": 3463,
   "publicado": "12 de jan. de 2026",
   "visualizacoes": 54853
+ },
+ "dMJKXUFxD0Y": {
+  "ano": 2022,
+  "canal": "Jacob Bolda",
+  "curtidas": 105,
+  "idioma": "en",
+  "publicado": "13 de out. de 2022",
+  "visualizacoes": 7078
  },
  "dryNwWvSd4M": {
   "ano": 2024,
@@ -1611,6 +1731,13 @@
   "publicado": "4 de fev. de 2025",
   "visualizacoes": 1990
  },
+ "hX0QMS5a3XI": {
+  "ano": 2023,
+  "canal": "leandronsp",
+  "curtidas": 72,
+  "publicado": "12 de nov. de 2023",
+  "visualizacoes": 846
+ },
  "hffLfipa5fw": {
   "ano": 2023,
   "canal": "Learn Data with Mark",
@@ -1758,6 +1885,14 @@
   "publicado": "21 de mar. de 2023",
   "visualizacoes": 52508
  },
+ "kJENhpGdBOs": {
+  "ano": 2026,
+  "canal": "Will Velida",
+  "curtidas": 31,
+  "idioma": "en",
+  "publicado": "13 de jul. de 2026",
+  "visualizacoes": 1609
+ },
  "kkYpqKZ4dUU": {
   "ano": 2023,
   "canal": "Statplace",
@@ -1793,6 +1928,14 @@
   "curtidas": 553,
   "publicado": "1 de mai. de 2023",
   "visualizacoes": 7295
+ },
+ "mHjrqMDjx4Q": {
+  "ano": 2021,
+  "canal": "Dev Eficiente",
+  "curtidas": 68,
+  "motivo": "a ideia não envelheceu, e quase não há aula em português",
+  "publicado": "21 de ago. de 2021",
+  "visualizacoes": 1096
  },
  "mKcPWYefA8Q": {
   "ano": 2020,
@@ -1892,6 +2035,15 @@
   "motivo": "o módulo random continua igual, e a aula é muito aprovada",
   "publicado": "24 de jul. de 2017",
   "visualizacoes": 2109201
+ },
+ "oW5MOjv6kBo": {
+  "ano": 2020,
+  "canal": "Cameron McKenzie",
+  "curtidas": 33,
+  "idioma": "en",
+  "motivo": "a matriz de sistemas funciona do mesmo jeito; use as versões das ações que estão no texto",
+  "publicado": "9 de nov. de 2020",
+  "visualizacoes": 3154
  },
  "oXiCPiWBRbw": {
   "ano": 2024,
@@ -2171,6 +2323,14 @@
   "publicado": "14 de out. de 2026",
   "visualizacoes": 96
  },
+ "wx1dNwa4Vi4": {
+  "ano": 2023,
+  "canal": "Cameron",
+  "curtidas": 37,
+  "idioma": "en",
+  "publicado": "19 de jul. de 2023",
+  "visualizacoes": 2783
+ },
  "xAOBQtSVI_k": {
   "ano": 2020,
   "canal": "Curso em Vídeo",
@@ -2193,6 +2353,14 @@
   "idioma": "en",
   "publicado": "23 de mar. de 2024",
   "visualizacoes": 113
+ },
+ "xVAU6JLkKj8": {
+  "ano": 2025,
+  "canal": "Codegiz — Built by Claude AI",
+  "curtidas": 14,
+  "idioma": "en",
+  "publicado": "28 de dez. de 2025",
+  "visualizacoes": 3492
  },
  "xhg1dJHLqSM": {
   "ano": 2024,

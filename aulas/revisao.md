@@ -1721,3 +1721,65 @@ R: `COMPLETE`, com a reprovação na facet de qualidade. A execução terminou b
 ### Notificações
 P: Por que o aviso é uma tarefa separada na fila?
 R: Se o Slack estiver fora do ar, a validação não é afetada, e o aviso tem as próprias tentativas.
+
+## Semana 107
+
+### Arquitetura
+P: O que é a reconciliação no Kubernetes?
+R: Um laço que compara o que você declarou com o que existe e corrige a diferença. É ela que recria um pod que morreu.
+
+### Pods, Deployments
+P: O Service está de pé, os pods também, mas nada responde. O que olhar primeiro?
+R: `kubectl get endpointslices`. Se a lista está vazia, as etiquetas do Service não batem com as dos pods, ou nenhum pod está pronto.
+
+### ConfigMaps, Secrets
+P: Um Secret do Kubernetes está cifrado?
+R: Não por padrão. É base64, que qualquer pessoa desfaz. Protege quem limita o acesso com RBAC e cifra o etcd.
+
+### Probes, requests
+P: Por que a `livenessProbe` não deve consultar o banco?
+R: Uma queda do banco reiniciaria todas as cópias da API. Quem consulta o banco é a `readinessProbe`, que só tira o pod da fila.
+
+## Semana 109
+
+### Charts, `values.yaml`
+P: Por que uma migração em `post-install` pode travar a instalação com `--wait`?
+R: O hook só roda depois que tudo está pronto, e a API só fica pronta depois da migração. Um espera pelo outro.
+
+### Boas práticas
+P: O que acontece com uma opção digitada errada, sem um `values.schema.json`?
+R: O Helm ignora em silêncio. O esquema com `additionalProperties: false` transforma isso em erro.
+
+### Subcharts
+P: Por que usar `lookup` ao sortear uma senha no chart?
+R: Os modelos são montados de novo a cada atualização. Sem consultar o Secret que já existe, a senha mudaria sem mudar no banco.
+
+### Ingress, HPA
+P: Uma NetworkPolicy aceita pelo cluster já protege?
+R: Não necessariamente. Quem cumpre é a rede do cluster, e nem todas cumprem. Teste com um pod intruso.
+
+### `helm lint`
+P: O que o `helm upgrade` com rollback automático não desfaz?
+R: A migração do banco. Ele volta os manifestos, então a versão antiga precisa funcionar com o banco novo.
+
+## Semana 111
+
+### Job e CronJob
+P: Um teste encontrou linhas erradas. O Job deve sair com erro?
+R: Não com um erro que cause repetição. Resultado ruim não melhora na segunda tentativa: grave o resultado e saia com 0, ou trate o código à parte.
+
+### Um pod por execução
+P: Quando um pod por execução vale mais que um trabalhador permanente?
+R: Em execuções longas ou pesadas, que pedem memória própria. Para testes de meio segundo, abrir o pod custa mais que o teste.
+
+### Recursos por execução
+P: Quem pode criar Jobs, mas não ler Secrets, está impedido de ver os Secrets?
+R: Não. Pode criar um Job que monta o Secret e o escreve no log. Por isso os Jobs ficam em um namespace separado.
+
+### `KubernetesPodOperator`
+P: Qual é a vantagem do `KubernetesPodOperator`?
+R: A tarefa roda em qualquer imagem, com as próprias bibliotecas, sem instalar nada no Airflow.
+
+### Logs e eventos
+P: A imagem do Job não existe. O Job avisa?
+R: Não. Ele fica esperando, e o motivo aparece no pod, como `ImagePullBackOff`. O programa precisa olhar os dois.
