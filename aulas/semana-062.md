@@ -17,7 +17,8 @@ O que você separou da tela nas últimas semanas, como `motivoDaRecusa`, `janela
 
 ## Testing Library
 
-- 🎬 Não achei um vídeo bom só sobre isto. Fique com a leitura e o texto abaixo
+- 🎬 [Testando componentes React com Testing Library](https://www.youtube.com/watch?v=uOpIxoAPuqY)
+- 🎬 [Testes no React com Jest e Testing Library: guia completo](https://www.youtube.com/watch?v=0hVXjqHwvI0) (usa o Jest, que é quase igual ao Vitest)
 - 📄 [About Queries](https://testing-library.com/docs/queries/about/) (documentação oficial, em inglês)
 
 Você vem usando desde a semana 55. A ideia dela em uma frase: quanto mais o teste parece com o uso, mais confiança ele dá. Por isso, procure as coisas nesta ordem:
@@ -41,6 +42,7 @@ Três verbos, três usos:
 
 ## Playwright
 
+- 🎬 [Tutorial de testes E2E com Playwright](https://www.youtube.com/watch?v=iXDkQPcYnso)
 - 🎬 [O teste automatizado mais difícil que já fiz: Playwright e E2E](https://www.youtube.com/watch?v=3A5Pdkt4K-k)
 - 📄 [Best Practices](https://playwright.dev/docs/best-practices) (documentação oficial, em inglês)
 

@@ -1477,3 +1477,79 @@ R: Funciona, tem defeitos, e conto com você para achá-los. Não quer dizer que
 ### Como coletar
 P: A testadora pediu "um botão vermelho". O que anotar?
 R: O problema por trás, como "não achei onde clicar". A solução é com você.
+
+## Semana 85
+
+### Benchmarks automatizados na CI
+P: Por que medir a versão antiga de novo, em vez de usar o número guardado na semana passada?
+R: Porque a máquina da CI muda. Medir as duas na mesma máquina, no mesmo minuto, tira essa diferença da conta.
+
+### Limites de regressão
+P: Como escolher o limite do alerta?
+R: Rode o mesmo código umas 20 vezes, veja o pior desvio sem mudar nada e use o dobro ou mais.
+
+### Publicação de resultados
+P: Se todo pull request já é conferido, para que serve o gráfico entre versões?
+R: Para ver a piora aos poucos. Dez mudanças de 4% passam pelo limite e somam quase 50%.
+
+## Semana 86
+
+### MkDocs Material
+P: O que muda no `mkdocs build` com `--strict`?
+R: Aviso vira erro: um link interno quebrado impede a publicação.
+
+### Os quatro tipos de documentação
+P: Quais são os quatro tipos do Diátaxis, e que pergunta cada um responde?
+R: Tutorial (me leve pela mão), guia prático (como faço isto?), referência (qual é o nome exato?) e explicação (por que é assim?).
+
+## Semana 87
+
+### Segurança de dependências
+P: Por que prender uma action de terceiros ao commit, e não à etiqueta `@v3`?
+R: A etiqueta pode ser movida para outro código, como no ataque ao trivy-action em 2026. O commit é sempre o mesmo código.
+
+### Modelo de ameaças
+P: Quais são as quatro perguntas do modelo de ameaças?
+R: O que estamos construindo? O que pode dar errado? O que vamos fazer? Fizemos um bom trabalho?
+
+### Armazenamento seguro
+P: Você apagou uma senha do código e fez um commit novo. Resolveu?
+R: Não. Ela continua no histórico. O primeiro passo é trocar a senha no serviço; depois, guardar a nova no cofre do sistema.
+
+### Isolamento de código Python
+P: Rodar o código de outra pessoa em um processo separado protege de quê?
+R: De acidentes, como travar ou vazar memória. Não protege de maldade: ele ainda lê arquivos e usa a rede.
+
+## Semana 88
+
+### Boas práticas de projetos open source
+P: Como saber se o CONTRIBUTING funciona?
+R: Seguindo o texto do zero, em uma máquina limpa, sem usar nada que não esteja escrito.
+
+### Como escrever boas `good first issue`
+P: O que não pode faltar em uma `good first issue`?
+R: O que acontece hoje, o que se quer, em qual arquivo mexer, um exemplo parecido e quando está pronto.
+
+### Código de conduta
+P: Quando um código de conduta vale alguma coisa?
+R: Quando há um contato que alguém lê, e alguém disposto a agir.
+
+## Semana 89
+
+### Acessibilidade e internacionalização
+P: Por que a frase traduzida deve ser inteira, com lacunas, e não montada em pedaços?
+R: A ordem das palavras muda de um idioma para outro. Quem traduz precisa poder mover a lacuna.
+
+## Semana 90
+
+### Como escrever um post técnico
+P: Qual parte do post técnico mais ensina, e é a mais cortada?
+R: A primeira tentativa, e por que ela não deu certo.
+
+### Como preparar uma demo
+P: O que a demonstração precisa mostrar nos primeiros 3 segundos?
+R: O problema. Sem ver o dado errado antes, o resultado não significa nada.
+
+### Onde divulgar
+P: Que sinal mostra que o lançamento funcionou melhor do que as estrelas?
+R: Issues abertas por pessoas de fora: elas instalaram, usaram e se importaram.
