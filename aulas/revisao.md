@@ -2087,3 +2087,141 @@ R: Criar o novo sem tirar o velho, copiar em lotes e só apagar o antigo na vers
 ### Versão de suporte
 P: Por que uma pessoa sozinha deve evitar prometer LTS?
 R: Cada correção precisa ser levada e testada em mais de um ramo. É melhor prometer a última 1.x e cumprir.
+
+## Semana 145
+
+### Chamar Rust
+P: Por que receber uma coluna Arrow foi muito mais rápido que receber uma lista de textos?
+R: A coluna não é copiada e pode ser dividida entre os núcleos. Na lista, cada texto vira uma cópia na memória do Rust.
+
+### Profiling para achar
+P: Uma função ocupa 62% do tempo. Qual é o ganho máximo ao torná-la instantânea?
+R: Restam 38%, então 2,6 vezes, no máximo. É a lei de Amdahl.
+
+### Alocação de memória
+P: Em Rust, qual é a diferença entre receber `String` e `&str`?
+R: `String` é uma cópia própria. `&str` só aponta para um texto que já existe, sem alocar.
+
+## Semana 147
+
+### Arquitetura do DataFusion
+P: Quando o DataFusion faz mais sentido que o DuckDB?
+R: Quando você precisa mudar o motor por dentro, com operadores ou regras próprias, em Rust.
+
+### Arrow em Rust
+P: O que uma função própria recebe no DataFusion?
+R: A coluna inteira de um lote, e não uma linha por vez. Os nulos chegam como `Option`.
+
+### Planos lógicos
+P: Qual é a diferença entre o plano lógico e o físico?
+R: O lógico diz o que foi pedido. O físico diz como fazer: algoritmos, partições e paralelismo.
+
+## Semana 149
+
+### Processos isolados
+P: Por que não trocar mensagens em `pickle` com um plugin?
+R: Abrir um pickle pode executar código, dentro do seu processo. Use JSON.
+
+### WebAssembly
+P: Por que um módulo WebAssembly não lê arquivos?
+R: Porque ele só alcança as funções que você entrega. Se nenhuma abre arquivos, não há o que bloquear.
+
+### Limites de CPU
+P: Um plugin isolado ainda pode fazer mal?
+R: Sim: devolvendo um resultado falso. Confira sempre o que ele responde.
+
+## Semana 151
+
+### Ollama e llama.cpp
+P: O que é um modelo quantizado?
+R: Um modelo comprimido, com menos bits por número. Perde um pouco de qualidade e cabe em um computador comum.
+
+### Prompts estruturados
+P: A resposta veio em JSON perfeito. Ela está certa?
+R: Não dá para saber. O esquema garante a forma, e nunca o conteúdo.
+
+### Riscos: alucinação
+P: Todos os números da explicação estão nos fatos. Por que ainda pode estar errada?
+R: Porque o sentido pode ter mudado: "212 leituras fora" virou "212 graus". Leia uma amostra e dê os fatos em frases claras.
+
+## Semana 153
+
+### Flamegraphs
+P: Em um flamegraph, o que a largura e a cor querem dizer?
+R: A largura é o tempo. A cor não quer dizer nada.
+
+### Revisão final
+P: Um ganho de 4%, com ruído de 6%. O que fazer?
+R: Reverter e anotar a tentativa. O ganho não se distingue do acaso, e o código mais difícil ficaria para sempre.
+
+## Semana 155
+
+### Dados geoespaciais
+P: Por que não medir distâncias no Web Mercator?
+R: Ele distorce cada vez mais longe do Equador: em São Paulo, errou 9%. Serve para desenhar. Para medir, use o elipsoide ou a zona UTM.
+
+### Extensão espacial
+P: Por que o DuckDB 2 pede `geometry_always_xy`?
+R: Para você dizer a ordem das coordenadas. Trocar longitude e latitude dá um resultado errado que parece certo.
+
+### Mapas com MapLibre
+P: Como mostrar 2 milhões de pontos em um mapa?
+R: Resumindo no DuckDB, por célula ou bairro, e só buscando os pontos quando a pessoa se aproxima.
+
+### Ponto em polígono
+P: Um ponto está exatamente na borda. `ST_Contains` e `ST_Covers` concordam?
+R: Não. `ST_Contains` diz que está fora, e `ST_Covers`, que está dentro. Escolha, escreva e teste.
+
+## Semana 157
+
+### Relatórios HTML
+P: Que dois ajustes do Jinja evitam surpresas?
+R: `autoescape=True`, para textos de fora não virarem código, e `StrictUndefined`, para um nome errado virar erro.
+
+### Geração de PDF
+P: Como repetir o cabeçalho da tabela em cada página do PDF?
+R: Com `thead { display: table-header-group }`. E teste extraindo o texto de todas as páginas.
+
+### Gráficos estáticos
+P: O que um gráfico para papel precisa, que o da tela não precisa?
+R: Explicar-se sozinho: unidade no eixo, poucas barras e a conclusão em uma frase. Ninguém passa o mouse no papel.
+
+### Envio agendado
+P: O e-mail falhou. O relatório deve ser gerado de novo?
+R: Não. Reenvie o mesmo arquivo. Gerar de novo pode dar outros números.
+
+## Semana 159
+
+### Regressão, classificação
+P: Por que pôr o preparo dos dados dentro da pipeline?
+R: Ele aprende só com o treino e se repete igual na previsão. Fora dela, é fácil vazar o teste.
+
+### Validação cruzada
+P: O erro caiu de 90 para 7 com uma coluna nova. O que perguntar?
+R: "Eu teria esse dado na hora de prever?" Se ele só existe depois do fato, é vazamento.
+
+### Explicabilidade
+P: O SHAP mostra a causa de um fenômeno?
+R: Não. Ele mostra em que o modelo se apoiou.
+
+### Treino em amostra
+P: Como saber se vale treinar com mais linhas?
+R: Pela curva de aprendizado: treine com tamanhos crescentes. Quando o erro para de cair, mais dados só gastam tempo.
+
+## Semana 161
+
+### Sub-workflows
+P: Uma macro ganhou uma versão nova. Os workflows que a usam mudam sozinhos?
+R: Não. Cada uso guarda a versão. A pessoa vê um aviso, compara e decide.
+
+### Entradas e saídas
+P: Por que proibir parâmetros desconhecidos?
+R: Um erro de digitação seria ignorado, e a macro usaria o padrão sem avisar.
+
+### Apps
+P: De onde sai o formulário de um app?
+R: Do JSON Schema dos parâmetros. A tela valida para ajudar, e o servidor valida de novo para proteger.
+
+### Compartilhamento
+P: Que perigos há em importar um pacote `.zip`?
+R: Caminhos que saem da pasta, arquivos que crescem demais ao abrir e código que roda sem aviso.
