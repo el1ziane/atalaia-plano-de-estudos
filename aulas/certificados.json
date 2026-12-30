@@ -1852,6 +1852,102 @@
     ]
    ],
    "nota": ""
+  },
+  {
+   "nome": "AWS Educate",
+   "quem": "AWS",
+   "url": "https://aws.amazon.com/pt/education/awseducate/",
+   "preco": "Gratuito",
+   "idioma": "inglês, com parte em português",
+   "horas": "",
+   "prova": "selo digital",
+   "semanas": [
+    [
+     183,
+     190
+    ]
+   ],
+   "nota": "Sem cartão e com laboratórios. Procure os cursos de nuvem, armazenamento e funções sem servidor."
+  },
+  {
+   "nome": "AWS Security and Cost Management Concepts",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/aws-security-and-cost-management",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     183,
+     183
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to AWS Boto in Python",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-aws-boto-in-python",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     184,
+     184
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Serverless Applications with AWS Lambda",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/serverless-applications-with-aws-lambda",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     186,
+     186
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Streaming Data with AWS Kinesis and Lambda",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/streaming-data-with-aws-kinesis-and-lambda",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     190,
+     190
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Monitoring and Troubleshooting AWS",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/monitoring-and-troubleshooting-aws",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     188,
+     188
+    ]
+   ],
+   "nota": ""
   }
  ]
 }

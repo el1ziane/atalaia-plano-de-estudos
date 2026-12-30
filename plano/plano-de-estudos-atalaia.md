@@ -4,7 +4,7 @@
 
 Plataforma **open source, local-first e muito rápida** de qualidade de dados, com testes plug and play e reutilizáveis, ML gratuito para sugerir testes e detectar anomalias, e editor visual de workflows (estilo Alteryx/KNIME), em **aplicativo desktop** e em **modo servidor self-hosted** (Docker, Kubernetes e Airflow), com catálogo, linhagem, governança, conectores e integração com dbt.
 
-Este plano parte do **zero em programação** e termina no projeto completo. Duração: **182 semanas de conteúdo, com ~10 h por semana, mais ~20% de semanas de folga (cerca de 218 semanas de calendário, ~4,2 anos)**, em quatro fases: **Fase 1 (semanas 1–90)**, motor e aplicativo desktop; **Fase 2 (91–144)**, plataforma servidor com Docker, Kubernetes, Airflow, dbt, catálogo, governança e conectores; **Fase 3 (145–162)**, trilhas avançadas opcionais; **Fase 4 (163–182)**, IA aplicada aos dados e engenharia de dados sênior. A Fase 4 pode vir logo depois da semana 144, antes da Fase 3. Se tiver menos tempo, mantenha a ordem e estique o calendário.
+Este plano parte do **zero em programação** e termina no projeto completo. Duração: **190 semanas de conteúdo, com ~10 h por semana, mais ~20% de semanas de folga (cerca de 228 semanas de calendário, ~4,4 anos)**, em quatro fases: **Fase 1 (semanas 1–90)**, motor e aplicativo desktop; **Fase 2 (91–144)**, plataforma servidor com Docker, Kubernetes, Airflow, dbt, catálogo, governança e conectores; **Fase 3 (145–162)**, trilhas avançadas opcionais; **Fase 4 (163–190)**, IA aplicada aos dados, engenharia de dados sênior e nuvem na prática com AWS. A Fase 4 pode vir logo depois da semana 144, antes da Fase 3. Se tiver menos tempo, mantenha a ordem e estique o calendário.
 
 **Objetivo de carreira:** este plano foi pensado como portfólio de longo prazo. Cada semana termina em um **mini-projeto público no GitHub**, cada trilha em um **post no blog** (seção 3.2), e a plataforma em si é o projeto principal. O ritmo é lento de propósito: o que conta é a evolução visível e o que você consegue explicar e reproduzir.
 
@@ -12,14 +12,14 @@ Este plano parte do **zero em programação** e termina no projeto completo. Dur
 
 ## Como ler este plano
 
-- O plano tem **25 trilhas** (T0 a T24), cada uma com semanas numeradas, mais cinco **trilhas paralelas** de +2 h por semana: **G** (qualidade e governança de dados), **D** (Docker), **C** (computação e algoritmos), **F** (linguagem de fórmulas) e **P** (produto e UX), na seção 3.1.
+- O plano tem **26 trilhas** (T0 a T25), cada uma com semanas numeradas, mais cinco **trilhas paralelas** de +2 h por semana: **G** (qualidade e governança de dados), **D** (Docker), **C** (computação e algoritmos), **F** (linguagem de fórmulas) e **P** (produto e UX), na seção 3.1.
 - **Toda semana tem um mini-projeto em repositório próprio.** A partir da T5, o mini-projeto é pequeno (até ~3 h) e o resto do tempo vai para o repositório principal (`atalaia`).
 - **Blog e carreira:** a seção 3.2 explica como transformar cada trilha em um post e cada marco em oportunidade.
 - Toda semana abre com **Em palavras simples** (a ideia principal, sem termos difíceis) e segue com três blocos: **Tópicos de estudo**, **Exercícios** (pelo menos três) e **Projeto no Git**. No fim de cada trilha há um **Checkpoint** e as **Perguntas para se testar**: se você consegue responder em voz alta, sem consultar, pode seguir.
 - Tempo por semana (~10 h): 2 h de estudo, 5 h de exercícios, 2 h de projeto Git (README, testes, publicação) e 1 h de revisão.
 - Cada trilha traz uma tabela-resumo e **recursos sugeridos**, marcados com 🎓 quando oferecem **certificado**.
 - Seções de apoio: **2** traz o modo servidor, o OpenMetadata × dbt e a comparação com Java; o **Apêndice A** detalha a semana 31, o **Apêndice B** lista os conectores, o **Apêndice C** é o glossário e o **Apêndice D** reúne as colas rápidas.
-- **Curso opcional:** as semanas 1 a 182 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
+- **Curso opcional:** as semanas 1 a 190 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
 - **Estuda em uma instituição de ensino?** A seção 1.3 diz o que ativar do pacote de estudante do GitHub, e em qual semana.
 - **Começando do zero?** Prepare o computador com a seção 1.2 antes da semana 1.
 - Em **Projeto no Git** cada semana indica repositório, commits esperados, conteúdo mínimo e versão. Nomes, estruturas, modelo de README, comandos e boas práticas estão na **seção 1.1**.
@@ -775,8 +775,9 @@ Ferramentas visuais costumam materializar o resultado de cada ferramenta (cada p
 | T22 | Ferramentas avançadas: espacial, relatórios, ML visual e macros (opcional) | 155–162 | **v1.2.0** |
 | T23 | IA aplicada aos dados: perguntas em português, RAG, sugestão de testes e MLOps | 163–170 | **v1.3.0** |
 | T24 | Engenharia de dados sênior: Spark, Kafka, Iceberg, nuvem e desenho de sistemas | 171–182 | `plataforma-de-dados-completa` |
+| T25 | Nuvem na prática com AWS: S3, Athena, Lambda, Glue, Step Functions e Redshift | 183–190 | `feira-na-aws` v1.0 |
 
-**Fases:** Fase 1 (T0–T12) entrega o motor e o aplicativo desktop; Fase 2 (T13–T20) transforma tudo em plataforma servidor; Fase 3 (T21 e T22) é opcional; Fase 4 (T23 e T24) completa a formação sênior e pode ser feita antes da Fase 3.
+**Fases:** Fase 1 (T0–T12) entrega o motor e o aplicativo desktop; Fase 2 (T13–T20) transforma tudo em plataforma servidor; Fase 3 (T21 e T22) é opcional; Fase 4 (T23, T24 e T25) completa a formação sênior e pode ser feita antes da Fase 3.
 
 #### Mapa até o nível sênior
 
@@ -793,7 +794,7 @@ Onde cada competência aparece no plano. A coluna da direita é a prova que voc�
 | Lakehouse | 131–132, 174 | Tabelas Iceberg com manutenção |
 | Qualidade, catálogo e governança | 31–38, 119–126 | O próprio Atalaia |
 | Estatística, ML e IA | 39–46, 163–170 | Anomalias, sugestões e perguntas com avaliação |
-| Contêineres, nuvem e infraestrutura | 91–94, 107–112, 178–179 | Ambientes criados por código |
+| Contêineres, nuvem e infraestrutura | 91–94, 107–112, 178–179, 183–190 | Ambientes criados por código e uma plataforma completa na AWS |
 | Segurança e privacidade | 34, 97–100, 141–142, 167 | Controle de acesso, auditoria e testes de ataque |
 | Operação e custo | 139–144, 181 | SLOs, roteiros e análise de incidente |
 | Desenho e liderança técnica | 31, 180, 182 | ADRs, propostas revisadas e apresentação |
@@ -863,7 +864,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 | Tipo de post | Quando | Tamanho | Para quê |
 |---|---|---|---|
 | Nota curta | Opcional, semanal | 5 a 10 linhas, tirada do `estudo-diario` | Manter o hábito de escrever |
-| Post de trilha | No fim de cada trilha (25 posts; o título sugerido está no fim de cada trilha) | 800 a 1.500 palavras | Mostrar resultado e domínio |
+| Post de trilha | No fim de cada trilha (26 posts; o título sugerido está no fim de cada trilha) | 800 a 1.500 palavras | Mostrar resultado e domínio |
 | Post técnico profundo | Um por fase ou por release, a cada 6 meses, aproximadamente | 1.500 palavras ou mais | Artigo de referência (ex.: o benchmark, o compilador de workflows) |
 
 **Estrutura de um post de trilha:** 1) o problema e o contexto; 2) o que você construiu (link do repositório e um GIF); 3) as decisões e as alternativas descartadas (ligue ao ADR); 4) números (benchmarks, antes e depois, **com a máquina e a metodologia**); 5) o que deu errado e o que aprendeu; 6) próximos passos; 7) créditos e recursos usados.
@@ -887,6 +888,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 | Semanas 84 a 90 | Aplicativo desktop lançado, com instaladores e documentação | Caso completo de produto, do código à divulgação |
 | Semana 118 em diante | Docker, Kubernetes, Airflow e dbt integrados | Perfil de engenharia de dados e plataforma |
 | Semanas 170 a 182 | Perguntas sobre dados com avaliação, Spark, Kafka, nuvem e uma plataforma completa | Preparar entrevistas de nível sênior com o projeto final e as análises de incidente |
+| Semana 190 | Plataforma de dados sem servidor na AWS, com 5 falhas testadas e custo conhecido | Vagas que pedem nuvem: mostrar o desenho, uma falha ao vivo e a conta |
 
 **Como apresentar no currículo:** uma linha por marco, com resultado verificável, por exemplo: "Criei o projeto X, plataforma open source de qualidade de dados (Python, DuckDB, React); 11 testes sobre 50 milhões de linhas em segundos em um notebook de 2 núcleos (benchmark público e reproduzível)". Só use números que você mediu e consegue reproduzir.
 
@@ -6394,6 +6396,310 @@ O Atalaia processa muito em uma máquina só. Esta trilha cobre o que ele não e
 
 **Post no blog:** "Do primeiro comando a uma plataforma de dados completa: decisões, falhas e números" (seção 3.2).
 
+### T25: Nuvem na prática com AWS (semanas 183–190)
+
+A semana 178 apresenta as três nuvens. Aqui você escolhe uma e vai a fundo: **AWS**. Em 8 semanas, um arquivo de vendas entra em um lado e sai do outro como uma tabela conferida, sem nenhum servidor para cuidar.
+
+**Por que AWS?**
+
+| | AWS | Azure | Google Cloud |
+|---|---|---|---|
+| Uso no trabalho por quem é da área de dados no Brasil ([State of Data 2025-26](https://cv10x.escoladados.com/mercado/estado-dos-dados), recalculado pela Escola de Dados) | **48,3%** | 34,8% | 30,9% |
+| Para estudar sem gastar | [US$ 100, e até mais US$ 100 por tarefas](https://aws.amazon.com/free/free-tier-faqs/), por 6 meses | [US$ 200 por 30 dias](https://azure.microsoft.com/en-us/pricing/free-trial-faq/), ou US$ 100 por 12 meses para estudantes (seção 1.3) | [US$ 300 por 90 dias](https://cloud.google.com/signup-faqs?hl=en), ou só o [BigQuery, sem prazo](https://docs.cloud.google.com/bigquery/docs/sandbox) |
+| Cartão | Não é pedido à maioria das contas novas | De crédito, no Brasil. A conta de estudante não pede | Pede para os US$ 300. O BigQuery sozinho não pede |
+| Se o crédito acabar | No plano gratuito, a conta é suspensa e **não cobra** | A conta é desativada, se você não mudar de plano | Não cobra, se você não ativar a conta paga |
+
+A pesquisa mostra o que as pessoas **usam**, e não o número de vagas abertas: não encontrei uma contagem de vagas com método explicado. Se a vaga que você quer pede outra nuvem, as ideias são as mesmas e mudam os nomes.
+
+**Quando fazer:** depois da semana 179, porque a trilha usa Terraform, Spark e Iceberg. Pode vir antes da semana 180 ou depois da 182. **Só crie a conta na AWS no dia em que começar a semana 183**: os 6 meses contam a partir dali, e a trilha dura cerca de 2.
+
+**Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [AWS Educate](https://aws.amazon.com/pt/education/awseducate/) (gratuito, sem cartão, com laboratórios, em inglês e com parte em português): selo digital
+- 🎟️ [AWS Security and Cost Management Concepts](https://www.datacamp.com/courses/aws-security-and-cost-management) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Introduction to AWS Boto in Python](https://www.datacamp.com/courses/introduction-to-aws-boto-in-python) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Serverless Applications with AWS Lambda](https://www.datacamp.com/courses/serverless-applications-with-aws-lambda) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Monitoring and Troubleshooting AWS](https://www.datacamp.com/courses/monitoring-and-troubleshooting-aws) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Streaming Data with AWS Kinesis and Lambda](https://www.datacamp.com/courses/streaming-data-with-aws-kinesis-and-lambda) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 💳 [AWS Certified Data Engineer – Associate](https://aws.amazon.com/certification/certified-data-engineer-associate/) (US$ 150, prova em inglês, opcional)
+- 📘 Documentação do [Athena](https://docs.aws.amazon.com/athena/latest/ug/what-is.html), do [Glue](https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html), do [Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html), do [Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html) e do [Redshift](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html)
+
+| Semana | Tema | Projeto no Git |
+|---|---|---|
+| 183 | Conta segura e gasto sob controle | `feira-na-aws` v0.1 |
+| 184 | Lago de dados com S3 e Athena | `feira-na-aws` v0.2 |
+| 185 | Tabelas Iceberg no Athena | `feira-na-aws` v0.3 |
+| 186 | Arquivos que se processam sozinhos: SQS e Lambda | `feira-na-aws` v0.4 |
+| 187 | Spark sem servidor: AWS Glue | `feira-na-aws` v0.5 |
+| 188 | Fluxo diário com teste de qualidade: Step Functions | `feira-na-aws` v0.6 |
+| 189 | Armazém de dados: Redshift Serverless | `feira-na-aws` v0.7 |
+| 190 (checkpoint) | A plataforma inteira na nuvem | `feira-na-aws` v1.0 |
+
+#### Semana 183: Conta segura e gasto sob controle
+
+**Em palavras simples:** Antes de ligar qualquer coisa na nuvem, você tranca a porta e põe um limite no gasto. É uma semana sem dados, e é a que evita sustos.
+
+**Tópicos de estudo**
+- Conta raiz, usuário de trabalho e segundo fator (MFA)
+- Plano gratuito e plano pago: créditos, prazos e o que acontece no fim
+- Entrar pelo terminal com `aws login`, sem chave fixa
+- Orçamento e alerta antes dos créditos
+- Etiquetas para achar e apagar tudo
+- Criar no começo do dia e destruir no fim
+
+**Exercícios**
+1. Criar a conta, ligar o MFA na conta raiz e nunca mais usá-la no dia a dia
+2. Criar o usuário de trabalho e entrar com `aws login`, sem gerar chave de acesso
+3. Criar o orçamento por código e conferir se o e-mail do alerta está certo
+4. Escrever `docs/custos.md` com o saldo de créditos, a data em que o plano acaba e o que cobra parado
+
+**Projeto no Git**
+- **Repositório:** `feira-na-aws` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Plataforma de dados sem servidor na AWS, com qualidade, custo controlado e infraestrutura como código
+- **Tópicos (topics):** `aws`, `data-engineering`, `terraform`, `iceberg`
+- **Arquivos principais:**
+  - `infra/conta/`: orçamento e alertas
+  - `ferramentas/sobras.py`: lista o que ainda está ligado
+  - `docs/custos.md`: créditos, prazos e preços com fonte
+- **O README deve destacar:**
+  - Como criar e apagar tudo
+  - Quanto custou cada semana
+- **Commits sugeridos:** `feat: cria orçamento com alerta`, `feat: lista recursos que sobraram`, `docs: anota créditos e prazos`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** A conta raiz tem MFA, não existe chave de acesso, o orçamento foi criado por código e o repositório não mostra o seu e-mail.
+
+#### Semana 184: Lago de dados com S3 e Athena
+
+**Em palavras simples:** Os arquivos ficam guardados em um lugar barato, e você faz perguntas em SQL direto neles. Paga pelo que a pergunta lê, então ler menos é economizar.
+
+**Tópicos de estudo**
+- Bucket do lago: pastas, bloqueio público e prazo de validade
+- Glue Data Catalog: a ficha que descreve cada tabela
+- Athena: SQL sobre arquivos e cobrança por dado lido
+- CSV e Parquet na conta do fim do mês
+- Partições e projeção de partições
+- Grupo de trabalho com limite de leitura por consulta
+
+**Exercícios**
+1. Gerar 3 milhões de vendas em CSV e em Parquet e enviar as duas versões
+2. Criar as duas tabelas e rodar a mesma pergunta em cada uma, anotando os MB lidos e o preço
+3. Repetir com e sem filtro de dia e explicar a diferença
+4. Baixar o limite do grupo de trabalho para o mínimo aceito e provocar um cancelamento
+
+**Projeto no Git**
+- **Repositório:** `feira-na-aws` (já existe: trabalhe em uma branch `feat/semana-184` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `gerador/vendas.py`: dados inventados
+  - `infra/plataforma/lago.tf`: bucket, catálogo e grupo de trabalho
+  - `sql/01-tabelas.sql`
+  - `ferramentas/consulta.py`: roda o SQL e mostra o preço
+- **O README deve destacar:**
+  - Tabela com MB lidos e preço: CSV, Parquet e Parquet com filtro
+  - Por que as pastas têm esses nomes
+- **Commits sugeridos:** `feat: gera vendas em dois formatos`, `feat: cria lago e catálogo`, `docs: compara o custo das consultas`
+- **Tag/Release:** `v0.2.0` ao concluir
+- **Pronto quando:** A mesma pergunta aparece medida nos dois formatos, e `terraform destroy` apaga tudo.
+
+#### Semana 185: Tabelas Iceberg no Athena
+
+**Em palavras simples:** Com arquivos soltos, corrigir uma linha é reescrever tudo à mão. O Iceberg dá aos arquivos do lago os poderes de um banco: corrigir, desfazer e voltar no tempo.
+
+**Tópicos de estudo**
+- O que o Iceberg acrescenta aos arquivos Parquet no S3
+- `MERGE` para corrigir e acrescentar de uma vez
+- Fotos da tabela e consulta ao passado
+- Arquivos pequenos: `OPTIMIZE` e `VACUUM`
+- Particionar por mês sem criar coluna nova
+- S3 Tables: quando deixar a manutenção com a AWS
+
+**Exercícios**
+1. Criar uma tabela Iceberg de preços e aplicar uma lista de correções com `MERGE`, duas vezes, sem duplicar
+2. Apagar linhas de propósito e recuperá-las de uma foto antiga
+3. Fazer 20 inserções pequenas, contar os arquivos, compactar e contar de novo
+4. Descobrir o que o `VACUUM` impede de fazer depois
+
+**Projeto no Git**
+- **Repositório:** `feira-na-aws` (já existe: trabalhe em uma branch `feat/semana-185` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `sql/02-painel.sql`: tabela que alimenta o painel
+  - `sql/precos/`: criação, correção e recuperação
+  - `docs/manutencao.md`: quando compactar e quanto guardar
+- **O README deve destacar:**
+  - Passo a passo da recuperação de um erro
+  - Número de arquivos antes e depois
+- **Commits sugeridos:** `feat: tabela de preços em iceberg`, `feat: aplica correções com merge`, `docs: rotina de manutenção`
+- **Tag/Release:** `v0.3.0` ao concluir
+- **Pronto quando:** Rodar a correção duas vezes dá o mesmo resultado, e as linhas apagadas voltaram.
+
+#### Semana 186: Arquivos que se processam sozinhos: SQS e Lambda
+
+**Em palavras simples:** Alguém solta um arquivo na pasta de entrada e, segundos depois, ele já foi conferido e separado. Nenhum computador ficou ligado esperando.
+
+**Tópicos de estudo**
+- Eventos do S3: a pasta que avisa
+- Fila entre o aviso e a função
+- Lambda: tempo, memória e papel com menor privilégio
+- A mesma mensagem pode chegar duas vezes
+- Quarentena para linhas ruins e fila de erros para arquivos ruins
+- Devolver só o que falhou
+
+**Exercícios**
+1. Escrever a função que separa linhas boas e ruins, com testes, sem tocar na AWS
+2. Ligar o bucket, a fila e a função, e enviar um arquivo com 3 linhas, uma delas ruim
+3. Enviar um arquivo ilegível e acompanhar o caminho dele até a fila de erros
+4. Tirar da função a permissão de escrever e ler o erro no CloudWatch
+
+**Projeto no Git**
+- **Repositório:** `feira-na-aws` (já existe: trabalhe em uma branch `feat/semana-186` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `ingestao/separar.py`
+  - `tests/test_separar.py`
+  - `infra/plataforma/ingestao.tf`
+  - `docs/fila-de-erros.md`: o que fazer quando há mensagem nela
+- **O README deve destacar:**
+  - Desenho do caminho de um arquivo
+  - O que acontece com linha ruim e com arquivo ruim
+- **Commits sugeridos:** `feat: separa linhas boas e ruins`, `feat: fila e função`, `docs: roteiro da fila de erros`
+- **Tag/Release:** `v0.4.0` ao concluir
+- **Pronto quando:** Nenhuma linha some: boas mais ruins é igual ao total, mesmo enviando o arquivo duas vezes.
+
+#### Semana 187: Spark sem servidor: AWS Glue
+
+**Em palavras simples:** O Glue empresta um grupo de computadores com Spark por alguns minutos e depois os devolve. Você escreve a transformação e testa tudo no seu computador antes de pagar por ele.
+
+**Tópicos de estudo**
+- O que é um job do Glue e quanto custa uma DPU
+- Transformação em funções, separada do que é da AWS
+- Testar no computador com a mesma versão do Spark
+- Escrever em Iceberg pelo catálogo do Glue
+- Chegada atrasada e correção de venda
+- Lambda, Athena ou Glue: qual usar
+
+**Exercícios**
+1. Escrever os testes de repetição, correção e arquivo atrasado antes do job
+2. Fazer os testes passarem no computador, com Spark e Iceberg locais
+3. Rodar o job na AWS uma vez, anotar as DPUs e os segundos e calcular o preço
+4. Fazer a mesma limpeza com SQL no Athena e dizer qual você manteria
+
+**Projeto no Git**
+- **Repositório:** `feira-na-aws` (já existe: trabalhe em uma branch `feat/semana-187` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `etl/vendas.py`
+  - `tests/test_etl.py`
+  - `infra/plataforma/etl.tf`
+  - `docs/adr/0001-glue-ou-athena.md`
+- **O README deve destacar:**
+  - Como rodar os testes sem conta na AWS
+  - Preço medido de uma execução
+- **Commits sugeridos:** `test: regras da carga de vendas`, `feat: job do glue com merge`, `docs: escolha entre glue e athena`
+- **Tag/Release:** `v0.5.0` ao concluir
+- **Pronto quando:** Os testes passam sem internet da AWS, e rodar o job duas vezes não muda a tabela.
+
+#### Semana 188: Fluxo diário com teste de qualidade: Step Functions
+
+**Em palavras simples:** Um maestro chama cada etapa na ordem, espera, tenta de novo e avisa. Entre juntar e publicar há um porteiro: dado reprovado não chega ao painel.
+
+**Tópicos de estudo**
+- Máquina de estados: tarefa, escolha, nova tentativa e captura de erro
+- Esperar um job terminar com `.sync`
+- Escrever, conferir e só então publicar
+- Aviso por e-mail com SNS
+- Agendar no fuso de São Paulo
+- Step Functions ou Airflow
+
+**Exercícios**
+1. Desenhar o fluxo no papel, com os caminhos de erro, antes de abrir o editor
+2. Testar no computador os três finais: publicou, reprovou e quebrou
+3. Trocar os testes de qualidade em SQL por uma execução do Atalaia e comparar os resultados
+4. Provocar uma reprovação na AWS e conferir que o painel continua com o número de ontem
+
+**Projeto no Git**
+- **Repositório:** `feira-na-aws` (já existe: trabalhe em uma branch `feat/semana-188` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `infra/plataforma/fluxo.asl.json` e `fluxo.tf`
+  - `sql/conferir.sql` e `sql/publicar.sql`
+  - `tests/test_fluxo.py`
+- **O README deve destacar:**
+  - Imagem do fluxo, tirada do painel do Step Functions
+  - Lista dos testes que barram a publicação
+- **Commits sugeridos:** `feat: fluxo diário`, `feat: barra publicação com dado ruim`, `test: três finais do fluxo`
+- **Tag/Release:** `v0.6.0` ao concluir
+- **Pronto quando:** Um dado ruim gera e-mail e não muda a tabela do painel.
+
+#### Semana 189: Armazém de dados: Redshift Serverless
+
+**Em palavras simples:** O Athena cobra por pergunta, e o Redshift cobra por minuto acordado. Para poucas perguntas, vence o primeiro. Para muita gente perguntando o dia todo, o segundo.
+
+**Tópicos de estudo**
+- Armazém e lago: o que cada um faz melhor
+- RPU, cobrança mínima e limite de uso por dia
+- Ler as tabelas Iceberg sem copiar
+- Copiar para dentro: chave de distribuição e de ordenação
+- Visão materializada para o painel
+- A conta: a partir de quantas consultas compensa
+
+**Exercícios**
+1. Calcular, antes de criar, quanto custa um painel que recarrega a cada minuto
+2. Criar o Redshift com limite diário, consultar a tabela do lago e anotar o tempo
+3. Copiar a tabela para dentro, criar a visão materializada e medir de novo
+4. Apagar o Redshift no mesmo dia e conferir a cobrança no dia seguinte
+
+**Projeto no Git**
+- **Repositório:** `feira-na-aws` (já existe: trabalhe em uma branch `feat/semana-189` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `infra/plataforma/armazem.tf`, desligado por padrão
+  - `sql/redshift/`
+  - `ferramentas/preco.py`: compara Athena e Redshift
+  - `docs/adr/0002-athena-ou-redshift.md`
+- **O README deve destacar:**
+  - Tabela com tempo e preço dos três jeitos
+  - Quando você trocaria de escolha
+- **Commits sugeridos:** `feat: redshift com limite diário`, `feat: compara preço de athena e redshift`, `docs: escolha do armazém`
+- **Tag/Release:** `v0.7.0` ao concluir
+- **Pronto quando:** A escolha está escrita com números medidos, e o Redshift foi apagado.
+
+#### Semana 190: A plataforma inteira na nuvem (checkpoint)
+
+**Em palavras simples:** Você junta as peças, quebra cada uma de propósito e mostra que a plataforma percebe. Depois apaga tudo com um comando, com o custo anotado.
+
+**Tópicos de estudo**
+- O caminho completo de uma venda, do arquivo ao painel
+- Integração contínua sem credencial da nuvem
+- Cinco falhas e quem percebe cada uma
+- Custo por mês da plataforma, ligada de verdade
+- O que a certificação AWS Data Engineer Associate cobra além desta trilha
+- Contar o projeto em uma entrevista
+
+**Exercícios**
+1. Subir tudo do zero em uma pasta limpa, seguindo só o seu README, e cronometrar
+2. Provocar as 5 falhas e anotar quem percebeu e em quanto tempo
+3. Estimar o custo mensal com 1 arquivo por hora e com 1.000 arquivos por hora
+4. Responder às questões oficiais de amostra da certificação, ou a uma lista parecida, e marcar os assuntos fracos
+
+**Projeto no Git**
+- **Repositório:** `feira-na-aws` (já existe: trabalhe em uma branch `feat/semana-190` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `Makefile`: subir, enviar, rodar e apagar
+  - `.github/workflows/testes.yml`
+  - `falhas/provocar.py`
+  - `docs/desenho.md`, `docs/roteiro.md` e `docs/custos.md`
+- **O README deve destacar:**
+  - Desenho da arquitetura e vídeo de até 3 minutos
+  - Tabela de falhas: quem percebeu e em quanto tempo
+  - Custo real das 8 semanas
+- **Commits sugeridos:** `feat: sobe e apaga com um comando`, `test: injeta cinco falhas`, `docs: desenho, roteiro e custos`
+- **Tag/Release:** `v1.0.0` ao concluir
+- **Pronto quando:** Outra pessoa entende o projeto só pelo README, as 5 falhas foram percebidas e não sobrou nenhum recurso ligado.
+
+**Perguntas para se testar**
+- Por que filtrar pelo dia deixa a consulta mais barata?
+- O que acontece se o mesmo arquivo chegar duas vezes?
+- Quando você trocaria o Athena pelo Redshift?
+- Qual permissão a função Lambda tem, e por que só essa?
+
+**Checkpoint:** `feira-na-aws` v1.0
+
+**Post no blog:** "Uma plataforma de dados na AWS: desenho, falhas e a conta" (seção 3.2).
+
 ---
 
 ## 5. Marcos do produto
@@ -6424,7 +6730,7 @@ O Atalaia processa muito em uma máquina só. Esta trilha cobre o que ele não e
 
 **Mini-projeto da semana:** toda semana termina com um repositório publicado. Até a T4 ele ocupa a maior parte da prática. A partir da T5, o mini-projeto fica em até ~3 h e o restante vai para o `atalaia`. Se a semana apertar, entregue um mini-projeto menor, nunca nenhum, e adie a contribuição ao `atalaia` para a semana de folga.
 
-**Semana de folga:** a cada 5 semanas de conteúdo, reserve 1 semana sem conteúdo novo (+20%, daí as ~218 semanas de calendário). Use para recuperar atraso, revisar READMEs, escrever o post da trilha, descansar e responder issues. Se não precisar dela para atraso, aproveite para ler código de projetos parecidos.
+**Semana de folga:** a cada 5 semanas de conteúdo, reserve 1 semana sem conteúdo novo (+20%, daí as ~228 semanas de calendário). Use para recuperar atraso, revisar READMEs, escrever o post da trilha, descansar e responder issues. Se não precisar dela para atraso, aproveite para ler código de projetos parecidos.
 
 **Blog:** o post de cada trilha (seção 3.2) leva de 3 a 4 h; escreva na semana de folga mais próxima do checkpoint.
 

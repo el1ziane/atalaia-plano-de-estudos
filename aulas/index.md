@@ -19,7 +19,7 @@ Muitas aulas terminam com cursos gratuitos ou baratos que dão certificado sobre
 ## De onde vem o conteúdo
 
 - As explicações foram escritas com ajuda de IA e se baseiam nas leituras 📄 de cada assunto, quase sempre a documentação oficial. Se algo parecer diferente, vale a documentação.
-- Os exemplos em Python e em SQL foram executados, e os testes dos laboratórios passam com as soluções mostradas ou, a partir da semana 31, com uma solução de conferência que não aparece na aula. Os exemplos com Docker e os que dependem de digitação ou da internet tiveram só a escrita conferida.
+- Os exemplos em Python e em SQL foram executados, e os testes dos laboratórios passam com as soluções mostradas ou, a partir da semana 31, com uma solução de conferência que não aparece na aula. Os exemplos com Docker e os que dependem de digitação ou da internet tiveram só a escrita conferida. Nas semanas 183 a 190, a infraestrutura foi criada em um emulador da AWS, e cada aula diz o que não pôde ser executado sem uma conta de verdade.
 - Os vídeos foram escolhidos por quatro critérios: **assunto, data, visualizações e curtidas**. Ao lado de cada um aparecem o canal, o ano e o público, consultados em dezembro de 2026. Se o vídeo é anterior a 2022, a aula diz por que ele ficou. Quando havia pouca opção sobre um assunto, o mais próximo do tema ganhou do mais visto.
 - Os vídeos não foram assistidos do começo ao fim: a escolha usou título, descrição, capítulos e esses números. Se um link sair do ar ou não ajudar, [abra uma issue](https://github.com/el1ziane/atalaia-plano-de-estudos/issues).
 
@@ -27,4 +27,4 @@ Muitas aulas terminam com cursos gratuitos ou baratos que dão certificado sobre
 
 [[AULAS]]
 
-O curso cobre as 182 semanas do plano.
+O curso cobre as 190 semanas do plano.

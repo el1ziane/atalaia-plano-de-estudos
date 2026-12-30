@@ -1,5 +1,5 @@
 ---
-description: Do zero em programação a uma plataforma open source de qualidade de dados, em 182 semanas.
+description: Do zero em programação a uma plataforma open source de qualidade de dados, em 190 semanas.
 hide:
   - navigation
   - toc
@@ -53,9 +53,9 @@ O plano que estou seguindo para aprender a programar do zero e construir o **Ata
 </div>
 <div markdown>
 
-### Semanas 163 a 182
+### Semanas 163 a 190
 
-**Nível sênior.** Perguntas aos dados com IA, MLOps, Spark, Kafka, Iceberg, nuvem e desenho de sistemas. Pode vir logo depois da versão 1.0.
+**Nível sênior.** Perguntas aos dados com IA, MLOps, Spark, Kafka, Iceberg, desenho de sistemas e uma plataforma completa na AWS. Pode vir logo depois da versão 1.0.
 
 [Ver a trilha T23](trilhas/t23/index.md)
 
@@ -69,7 +69,7 @@ São cerca de 10 horas, sempre na mesma ordem.
 | Etapa | Tempo | O que acontece |
 |---|---|---|
 | **Em palavras simples** | 5 min | A ideia da semana, sem termos difíceis |
-| **Tópicos de estudo** | 2 h | O que ler e assistir, com [aulas opcionais](curso/index.md) nas semanas 1 a 182 |
+| **Tópicos de estudo** | 2 h | O que ler e assistir, com [aulas opcionais](curso/index.md) nas semanas 1 a 190 |
 | **Exercícios** | 5 h | O que fazer com as mãos |
 | **Projeto no Git** | 2 h | O que publicar, com arquivos, commits e critério de pronto |
 | **Revisão** | 1 h | O diário de estudos e as perguntas para se testar |

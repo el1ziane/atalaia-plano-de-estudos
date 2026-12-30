@@ -24,7 +24,7 @@ FASES = [
     ("Fase 1: motor e desktop", 0, 12),
     ("Fase 2: servidor", 13, 20),
     ("Fase 3: avançado (opcional)", 21, 22),
-    ("Fase 4: sênior", 23, 24),
+    ("Fase 4: sênior", 23, 25),
 ]
 TRILHAS_OPCIONAIS = {"T21", "T22"}
 
@@ -473,7 +473,7 @@ def pagina_da_trilha(titulo, corpo):
         int(m[1]): m[2].strip()
         for m in re.finditer(r"(?m)^\| (\d+)[^|]*\|[^|]*\|([^|]*)\|$", abertura)
     }
-    abertura = re.sub(r"(?m)^\|.*\n?", "", abertura)
+    abertura = re.sub(r"(?m)^\| Semanas?.*\n(?:\|.*\n?)+", "", abertura)
     tabela = "## 🗓️ Semanas { #semanas }\n\n| Semana | Tema | Projeto no Git |\n|---|---|---|\n"
     if not projetos:
         tabela = "## 🗓️ Semanas { #semanas }\n\n| Semana | Tema |\n|---|---|\n"

@@ -2729,3 +2729,211 @@ R: Escreva a resposta e mande o link.
 ### Entrevista sênior
 P: Quais são as quatro partes de uma boa história?
 R: Situação, tarefa, ação e resultado com número.
+
+## Semana 183
+
+### Conta raiz
+P: Por que não usar a conta raiz no dia a dia?
+R: Ela pode tudo e ninguém está acima dela. Se a senha do usuário de trabalho vazar, a raiz ainda bloqueia e recupera.
+
+### Plano gratuito e plano pago
+P: No plano gratuito da AWS, o que acontece quando o crédito acaba?
+R: A conta é suspensa, sem cobrança. No plano pago, você paga o que passar do crédito.
+
+### Entrar pelo terminal
+P: Por que usar `aws login` em vez de criar uma chave de acesso?
+R: A sessão expira sozinha. A chave vale até alguém apagá-la, e é ela que vaza em repositórios.
+
+### Orçamento e alerta
+P: O orçamento da AWS impede o gasto?
+R: Não. Ele avisa, e com atraso de horas. Quem impede são os limites de cada serviço e o hábito de apagar.
+
+### Etiquetas
+P: Para que serve a etiqueta `projeto=feira` em todos os recursos?
+R: Para achar tudo o que é do projeto, ver quanto ele custa e conferir se sobrou algo ligado.
+
+### Criar no começo do dia
+P: O que permite destruir tudo no fim do dia sem perder trabalho?
+R: A infraestrutura está escrita em código. Um comando cria tudo de novo.
+
+## Semana 184
+
+### Bucket do lago
+P: Para que serve um prazo de validade em uma pasta do S3?
+R: Apagar sozinho o que é temporário, como os resultados do Athena, para não pagar por lixo.
+
+### Glue Data Catalog
+P: O que o catálogo guarda: os dados ou a descrição?
+R: A descrição: colunas, tipos e a pasta. Os dados continuam nos arquivos do S3.
+
+### Athena
+P: O Athena cobra pelas linhas da resposta?
+R: Não. Cobra pelos dados lidos, com mínimo de 10 MB por consulta.
+
+### CSV e Parquet
+P: Por que a mesma pergunta sai mais barata em Parquet?
+R: O Parquet guarda por coluna e comprimido. O Athena lê só as colunas pedidas.
+
+### Partições
+P: O que a projeção de partições evita?
+R: Cadastrar cada dia no catálogo. O Athena calcula o caminho da pasta a partir de uma regra.
+
+### Grupo de trabalho
+P: Qual é o freio do grupo de trabalho do Athena?
+R: Um limite de dados lidos por consulta. Passou dele, a consulta é cancelada, e você paga o que já foi lido.
+
+## Semana 185
+
+### O que o Iceberg acrescenta
+P: O que o Iceberg põe em volta dos arquivos Parquet?
+R: Metadados que dizem quais arquivos formam a tabela agora. Isso permite corrigir linhas, trocar tudo de uma vez e ver o passado.
+
+### `MERGE`
+P: Por que o `MERGE` pode rodar duas vezes sem duplicar?
+R: Ele compara pela chave: se a linha existe, atualiza; se não existe, insere.
+
+### Fotos da tabela
+P: Apagou linhas por engano. Como recuperar?
+R: Consulte a foto anterior com `FOR VERSION AS OF` e insira de volta só o que falta.
+
+### Arquivos pequenos
+P: Qual a diferença entre `OPTIMIZE` e `VACUUM`?
+R: O `OPTIMIZE` junta arquivos pequenos. O `VACUUM` apaga fotos velhas e os arquivos que só elas usavam.
+
+### Particionar por mês
+P: Com `month(dia)`, quem consulta precisa filtrar por mês?
+R: Não. Filtra por `dia`, e o Iceberg descobre quais meses ler.
+
+### S3 Tables
+P: O que muda com o S3 Tables?
+R: A AWS faz a compactação e a limpeza das tabelas Iceberg, e cobra por isso.
+
+## Semana 186
+
+### Eventos do S3
+P: Por que filtrar o aviso só para a pasta `entrada/`?
+R: A função grava no mesmo bucket. Sem o filtro, ela chamaria a si mesma sem parar.
+
+### Fila entre o aviso
+P: O que a fila faz quando a função está com defeito?
+R: Guarda os avisos. Depois do conserto, eles são processados, e nenhum arquivo se perde.
+
+### Lambda
+P: Quais permissões a função `separar` tem?
+R: Ler `entrada/`, gravar em `limpo/` e `quarentena/`, usar uma fila e escrever no próprio registro.
+
+### A mesma mensagem
+P: Como a função aguenta receber o mesmo aviso duas vezes?
+R: O nome da saída vem do nome da entrada. Repetir troca o arquivo, e não cria outro.
+
+### Quarentena
+P: Quando usar a quarentena e quando usar a fila de erros?
+R: Quarentena para linhas ruins de um arquivo que dá para ler. Fila de erros para arquivos que nem abrem.
+
+### Devolver só o que falhou
+P: Sem `batchItemFailures`, o que acontece se 1 de 10 avisos falhar?
+R: Os 10 voltam para a fila, e os 9 certos são processados de novo.
+
+## Semana 187
+
+### O que é um job do Glue
+P: Quanto custa rodar 2 DPUs por 3 minutos, a 0,44 dólar por DPU-hora?
+R: 2 × 3/60 × 0,44 = 0,044 dólar.
+
+### Transformação em funções
+P: Por que o `import awsglue` fica dentro do `if`?
+R: Essa biblioteca só existe na AWS. Assim, os testes importam o arquivo no computador sem ela.
+
+### Testar no computador
+P: O que o teste local não pega?
+R: Permissões, a configuração do catálogo da AWS e o comportamento com muitos dados.
+
+### Escrever em Iceberg
+P: Quem mais consegue ler a tabela que o Glue escreveu?
+R: O Athena, o Redshift e qualquer ferramenta que entenda Iceberg e o catálogo.
+
+### Chegada atrasada
+P: Um arquivo velho chega depois do novo. Como evitar que ele desfaça a correção?
+R: Comparar a hora de chegada: só atualiza se a linha nova for mais recente.
+
+### Lambda, Athena ou Glue
+P: Um arquivo de 2 MB por hora. Lambda ou Glue?
+R: Lambda. O Glue liga 2 máquinas e cobra no mínimo 1 minuto para um trabalho de um segundo.
+
+## Semana 188
+
+### Máquina de estados
+P: Qual a diferença entre `Retry` e `Catch`?
+R: `Retry` tenta de novo. `Catch` é o caminho para quando as tentativas acabaram.
+
+### Esperar um job
+P: O que acontece sem o `.sync`?
+R: O fluxo segue assim que o job começa, e confere dados que ainda não chegaram.
+
+### Escrever, conferir
+P: Por que existem duas tabelas, `vendas` e `vendas_por_dia`?
+R: O job escreve na primeira. O painel lê a segunda, que só muda se os testes passarem.
+
+### Aviso por e-mail
+P: Depois de avisar, o fluxo termina em sucesso ou em falha?
+R: Em falha. Se terminasse em sucesso, o painel mostraria verde em um dia sem publicação.
+
+### Agendar
+P: O que o EventBridge Scheduler resolve para quem está em São Paulo?
+R: Ele aceita o fuso horário, e ninguém precisa somar 3 horas à mão.
+
+### Step Functions ou Airflow
+P: Quando o Airflow vale mais a pena que o Step Functions?
+R: Com dezenas de fluxos, reprocessamento por data e sistemas fora da AWS.
+
+## Semana 189
+
+### Armazém e lago
+P: Qual a diferença na cobrança entre o Athena e o Redshift Serverless?
+R: O Athena cobra pelos dados lidos em cada pergunta. O Redshift cobra pelo tempo acordado.
+
+### RPU
+P: Um painel recarrega a cada minuto. Por que o Redshift fica caro?
+R: Cada consulta cobra no mínimo 60 segundos, então ele nunca dorme.
+
+### Ler as tabelas Iceberg
+P: O que o esquema externo do Redshift copia para dentro?
+R: Nada. Ele aponta para o catálogo do Glue, e os arquivos continuam no S3.
+
+### Copiar para dentro
+P: Por que `feira` é uma má chave de distribuição?
+R: Tem poucos valores e tamanhos desiguais: um pedaço trabalha muito, e os outros esperam.
+
+### Visão materializada
+P: Por que o painel fica rápido com uma visão materializada?
+R: Ela guarda o resultado pronto. O painel lê poucas linhas, e a conta só é refeita no `REFRESH`.
+
+### A conta
+P: O que decide entre Athena e Redshift?
+R: O uso: quantas perguntas por hora, e quantos dados cada uma lê.
+
+## Semana 190
+
+### O caminho completo
+P: Conte o caminho de uma venda em uma frase.
+R: S3, fila, Lambda, Glue, tabela Iceberg, porteiro, tabela do painel e Athena.
+
+### Integração contínua
+P: Como o GitHub testa o projeto sem credencial da AWS?
+R: Os testes usam funções puras, Spark local e o `moto`. O Terraform só é validado.
+
+### Cinco falhas
+P: Quem percebe uma feira desconhecida?
+R: O teste de qualidade, antes de publicar. A função deixa passar, porque a linha está bem escrita.
+
+### Custo por mês
+P: Com mil arquivos por hora, o que custa mais no S3: guardar ou gravar?
+R: Gravar. São muitos arquivos minúsculos, e cada gravação é cobrada.
+
+### O que a certificação
+P: Cite dois serviços que a prova cobra e a trilha não ensina.
+R: Kinesis, Firehose, EMR, Lake Formation, DMS e DynamoDB são exemplos.
+
+### Contar o projeto
+P: O que dizer sobre os limites do projeto em uma entrevista?
+R: A verdade: dados inventados, 3 milhões de linhas, sem clientes reais.
