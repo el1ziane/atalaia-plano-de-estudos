@@ -823,7 +823,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 
 Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender), **Exercícios** (o que fazer com as mãos) e **Projeto no Git** (o que publicar). Semanas de fechamento de trilha têm também o **Checkpoint**. Cada trilha começa com uma tabela-resumo e com os recursos sugeridos.
 
-**Legenda dos recursos sugeridos:** 🎓 certificado de conclusão gratuito · 💳 certificado ou exame pago · 📘 sem certificado (documentação, livro, tutorial) · ❓ confirme as condições no site antes de começar, pois mudam com frequência. Os cursos com link foram conferidos em 29 de dezembro de 2026, no site de cada um ou em páginas que os descrevem. Os itens marcados com ❓ ainda não foram conferidos.
+**Legenda dos recursos sugeridos:** 🎓 certificado de conclusão gratuito · 💳 certificado ou exame pago · 📘 sem certificado (documentação, livro, tutorial) · ❓ confirme as condições no site antes de começar, pois mudam com frequência. Os cursos com link foram conferidos em 29 e 30 de dezembro de 2026, no site de cada um ou em páginas que os descrevem. Os itens marcados com ❓ ainda não foram conferidos.
 
 ### T0: Ambiente, terminal, Git e GitHub (semanas 1–2)
 
@@ -918,7 +918,6 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 ### T1: Python do zero (semanas 3–10)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 [Lógica de Programação (três cursos)](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, gratuito): certificado
 - 🎓 [Python Fundamental 1](https://aprendamais.mec.gov.br/course/search.php?search=Python+Fundamental+1) (IFSC, no Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
 - 🎓 [Python Fundamental 2](https://aprendamais.mec.gov.br/course/search.php?search=Python+Fundamental+2) (IFSC, no Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
 - 🎓 [CS50P: Introduction to Programming with Python](https://cs50.harvard.edu/python/) (Harvard, em inglês, gratuito): certificado
@@ -1514,8 +1513,7 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 ### T3: SQL e bancos de dados (semanas 19–24)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 [Banco de Dados 1: fundamentos](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 20 h, gratuito): certificado
-- 🎓 [Administrador de Banco de Dados](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 200 h, gratuito): certificado
+- 🎓 [Banco de Dados 1: fundamentos](https://aprendamais.mec.gov.br/course/search.php?search=Banco+de+Dados+1) (Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
 - 🎓 [CS50: Introduction to Databases with SQL](https://cs50.harvard.edu/sql/) (Harvard, em inglês, gratuito): certificado
 - 🎓 [Certificação em Relational Databases](https://www.freecodecamp.org/learn/relational-databases-v9/) (freeCodeCamp, em inglês, gratuito): certificado
 - 🎓 [Intro to SQL](https://www.kaggle.com/learn/intro-to-sql) (Kaggle, em inglês, 3 h, gratuito): certificado
@@ -2230,9 +2228,8 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 ### T6: Estatística e ML para qualidade de dados (semanas 39–46)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 [Estatística: conceitos e representações](https://moodle.ifrs.edu.br/course/index.php?categoryid=82) (IFRS, em português, 20 h, gratuito): certificado
-- 🎓 [Estatística: medidas de posição e dispersão](https://moodle.ifrs.edu.br/course/index.php?categoryid=82) (IFRS, em português, 20 h, gratuito): certificado
-- 🎓 [Probabilidade: conceitos iniciais](https://moodle.ifrs.edu.br/course/index.php?categoryid=82) (IFRS, em português, 40 h, gratuito): certificado
+- 🎓 [Estatística: conceitos e representações](https://aprendamais.mec.gov.br/course/search.php?search=Estat%C3%ADstica) (Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
+- 🎓 [Estatística: medidas de posição e dispersão](https://aprendamais.mec.gov.br/course/index.php?categoryid=3) (Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
 - 🎓 [Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) (Kaggle, em inglês, 3 h, gratuito): certificado
 - 🎓 [Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning) (Kaggle, em inglês, 4 h, gratuito): certificado
 - 🎓 [Time Series](https://www.kaggle.com/learn/time-series) (Kaggle, em inglês, 5 h, gratuito): certificado
@@ -2513,10 +2510,7 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 ### T7: Web: HTML, CSS, JavaScript e TypeScript (semanas 47–54)
 
 **Recursos sugeridos** (legenda no início desta seção):
-- 🎓 [HTML5: Fundamentos para Construção de Páginas Web Modernas](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 40 h, gratuito): certificado
-- 🎓 [CSS3: Estilizando Páginas Web com Estilo](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 40 h, gratuito): certificado
-- 🎓 [JavaScript: Fundamentos para Desenvolvimento Web Interativo](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 40 h, gratuito): certificado
-- 🎓 [Programador Web](https://moodle.ifrs.edu.br/course/index.php?categoryid=79) (IFRS, em português, 200 h, gratuito): certificado
+- 🎓 [HTML5: Fundamentos para Construção de Páginas Web Modernas](https://aprendamais.mec.gov.br/course/search.php?search=HTML5) (Aprenda Mais, MEC, em português, 40 h, gratuito): certificado
 - 🎓 [Certificação em Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design-v9) (freeCodeCamp, em inglês, gratuito): certificado
 - 🎓 [Certificação em JavaScript](https://www.freecodecamp.org/learn/javascript-v9) (freeCodeCamp, em inglês, gratuito): certificado
 - 💳 [TypeScript do básico ao avançado](https://www.udemy.com/course/typescript-do-basico-ao-avancado-c-react-express/) (Matheus Battisti, Udemy, em português, 16 h, pago, R$ 20 a R$ 30 em promoção): certificado

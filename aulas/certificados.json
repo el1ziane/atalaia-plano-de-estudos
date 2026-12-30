@@ -1,5 +1,5 @@
 {
- "conferido_em": "2026-12-29",
+ "conferido_em": "2026-12-30",
  "cursos": [
   {
    "nome": "Linux Fundamental 1",
@@ -48,22 +48,6 @@
     ]
    ],
    "nota": "São 90 dias de acesso depois da inscrição."
-  },
-  {
-   "nome": "Lógica de Programação (três cursos)",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
-   "preco": "Gratuito",
-   "idioma": "português",
-   "horas": "",
-   "prova": "certificado",
-   "semanas": [
-    [
-     3,
-     6
-    ]
-   ],
-   "nota": ""
   },
   {
    "nome": "Python Fundamental 1",
@@ -183,8 +167,8 @@
   },
   {
    "nome": "Banco de Dados 1: fundamentos",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "quem": "Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/search.php?search=Banco+de+Dados+1",
    "preco": "Gratuito",
    "idioma": "português",
    "horas": "20 h",
@@ -196,26 +180,6 @@
     ]
    ],
    "nota": ""
-  },
-  {
-   "nome": "Administrador de Banco de Dados",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
-   "preco": "Gratuito",
-   "idioma": "português",
-   "horas": "200 h",
-   "prova": "certificado",
-   "semanas": [
-    [
-     19,
-     24
-    ],
-    [
-     95,
-     96
-    ]
-   ],
-   "nota": "Passa por SQL, PostgreSQL e MySQL. O certificado pede pelo menos 28 dias de curso."
   },
   {
    "nome": "CS50: Introduction to Databases with SQL",
@@ -379,8 +343,8 @@
   },
   {
    "nome": "Estatística: conceitos e representações",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=82",
+   "quem": "Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/search.php?search=Estat%C3%ADstica",
    "preco": "Gratuito",
    "idioma": "português",
    "horas": "20 h",
@@ -395,27 +359,11 @@
   },
   {
    "nome": "Estatística: medidas de posição e dispersão",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=82",
+   "quem": "Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/index.php?categoryid=3",
    "preco": "Gratuito",
    "idioma": "português",
    "horas": "20 h",
-   "prova": "certificado",
-   "semanas": [
-    [
-     39,
-     40
-    ]
-   ],
-   "nota": ""
-  },
-  {
-   "nome": "Probabilidade: conceitos iniciais",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=82",
-   "preco": "Gratuito",
-   "idioma": "português",
-   "horas": "40 h",
    "prova": "certificado",
    "semanas": [
     [
@@ -483,8 +431,8 @@
   },
   {
    "nome": "HTML5: Fundamentos para Construção de Páginas Web Modernas",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
+   "quem": "Aprenda Mais, MEC",
+   "url": "https://aprendamais.mec.gov.br/course/search.php?search=HTML5",
    "preco": "Gratuito",
    "idioma": "português",
    "horas": "40 h",
@@ -496,54 +444,6 @@
     ]
    ],
    "nota": ""
-  },
-  {
-   "nome": "CSS3: Estilizando Páginas Web com Estilo",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
-   "preco": "Gratuito",
-   "idioma": "português",
-   "horas": "40 h",
-   "prova": "certificado",
-   "semanas": [
-    [
-     48,
-     49
-    ]
-   ],
-   "nota": ""
-  },
-  {
-   "nome": "JavaScript: Fundamentos para Desenvolvimento Web Interativo",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
-   "preco": "Gratuito",
-   "idioma": "português",
-   "horas": "40 h",
-   "prova": "certificado",
-   "semanas": [
-    [
-     50,
-     51
-    ]
-   ],
-   "nota": ""
-  },
-  {
-   "nome": "Programador Web",
-   "quem": "IFRS",
-   "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=79",
-   "preco": "Gratuito",
-   "idioma": "português",
-   "horas": "200 h",
-   "prova": "certificado",
-   "semanas": [
-    [
-     47,
-     51
-    ]
-   ],
-   "nota": "É o mais longo. Escolha este ou os três menores."
   },
   {
    "nome": "Certificação em Responsive Web Design",
