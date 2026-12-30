@@ -1168,6 +1168,690 @@
     ]
    ],
    "nota": "São 30 dias de acesso depois da inscrição."
+  },
+  {
+   "nome": "Introduction to Shell",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-shell",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     1,
+     1
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Git",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-git",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     2,
+     2
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Intermediate Git",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/intermediate-git",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     2,
+     2
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Python for Developers",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-python-for-developers",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     3,
+     6
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Intermediate Python for Developers",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/intermediate-python-for-developers",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     5,
+     8
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to APIs in Python",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-apis-in-python",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     9,
+     9
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Testing in Python",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-testing-in-python",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     11,
+     11
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Object-Oriented Programming in Python",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-object-oriented-programming-in-python",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     12,
+     12
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Software Engineering Principles in Python",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/software-engineering-principles-in-python",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     17,
+     17
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Writing Efficient Python Code",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/writing-efficient-python-code",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     18,
+     18
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to SQL",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-sql",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     19,
+     19
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Intermediate SQL",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/intermediate-sql",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     20,
+     20
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Joining Data in SQL",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/joining-data-in-sql",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     21,
+     21
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "PostgreSQL Summary Stats and Window Functions",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/postgresql-summary-stats-and-window-functions",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     22,
+     22
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Database Design",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/database-design",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     23,
+     23
+    ],
+    [
+     95,
+     96
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Introduction to Data Quality",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-data-quality",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     24,
+     24
+    ],
+    [
+     31,
+     31
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Cleaning Data in PostgreSQL Databases",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/cleaning-data-in-postgresql-databases",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     24,
+     24
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Polars",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-polars",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     27,
+     27
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Improving Query Performance in PostgreSQL",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/improving-query-performance-in-postgresql",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     29,
+     29
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Scaling and Optimizing Data Pipelines with Polars",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/scaling-and-optimizing-data-pipelines-with-polars",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     29,
+     29
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Introduction to Data Quality with Great Expectations",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-data-quality-with-great-expectations",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     30,
+     30
+    ],
+    [
+     35,
+     35
+    ]
+   ],
+   "nota": "⭐ Está na lista dos que mais valem nos 3 meses."
+  },
+  {
+   "nome": "Introduction to Statistics in Python",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-statistics-in-python",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     39,
+     39
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Anomaly Detection in Python",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/anomaly-detection-in-python",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     40,
+     40
+    ],
+    [
+     42,
+     43
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Supervised Learning with scikit-learn",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/supervised-learning-with-scikit-learn",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     41,
+     41
+    ],
+    [
+     159,
+     160
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Monitoring Machine Learning Concepts",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/monitoring-machine-learning-concepts",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     44,
+     44
+    ],
+    [
+     169,
+     169
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Docker",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-docker",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     91,
+     92
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Apache Airflow in Python",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-apache-airflow-in-python",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     101,
+     102
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Building Data Pipelines with Airflow",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/building-data-pipelines-with-airflow",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     103,
+     106
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Kubernetes",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-kubernetes",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     107,
+     108
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to dbt",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-dbt",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     113,
+     114
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Intermediate dbt",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/intermediate-dbt",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     115,
+     118
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Data Governance Concepts",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/data-governance-concepts",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     125,
+     126
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Snowflake SQL",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-snowflake-sql",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     131,
+     132
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Working with Hugging Face",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/working-with-hugging-face",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     163,
+     163
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Developing LLM Applications with LangChain",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/developing-llm-applications-with-langchain",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     165,
+     165
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to MLflow",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-mlflow",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     169,
+     169
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Data Warehousing Concepts",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/data-warehousing-concepts",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     171,
+     171
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to PySpark",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-pyspark",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     172,
+     172
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Introduction to Apache Kafka",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/introduction-to-apache-kafka",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     133,
+     134
+    ],
+    [
+     175,
+     175
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Streaming Concepts",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/streaming-concepts",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     176,
+     176
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Understanding Modern Data Architecture",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/understanding-modern-data-architecture",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "2 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     180,
+     180
+    ]
+   ],
+   "nota": ""
   }
  ]
 }

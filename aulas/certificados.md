@@ -9,6 +9,12 @@ Se for escolher poucos, estes são gratuitos e cobrem a base do plano:
 3. **Intro to Machine Learning**, da Kaggle, com 3 horas (semanas 41 e 42).
 4. **dbt Fundamentals**, da dbt Labs (semanas 113 a 118).
 
+## 🎟️ DataCamp, no pacote de estudante
+
+Quem estuda pode ter **3 meses de DataCamp** pelo pacote de estudante do GitHub. O benefício vale uma vez só, então o melhor momento é a **semana 19**. A página do [pacote de estudante](../comece/pacote-de-estudante.md) mostra os 10 cursos que mais valem, marcados com ⭐ nesta lista, e o que mais ativar em cada semana.
+
+Os cursos são em inglês. O DataCamp oferece tradução para o português, feita com IA e revisão humana, mas nem todo vídeo é dublado.
+
 ## Certificado, selo e prova
 
 - **Certificado de conclusão:** diz que você terminou o curso.

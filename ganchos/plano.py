@@ -43,6 +43,7 @@ BLOCOS = {
 REFERENCIAS = {
     r"[Ss]eção 1\.1": "comece/guia-git.md",
     r"[Ss]eção 1\.2": "comece/preparar-computador.md",
+    r"[Ss]eção 1\.3": "comece/pacote-de-estudante.md",
     r"[Ss]eção 3\.1": "trilhas/paralelas.md",
     r"[Ss]eção 3\.2": "comece/blog-e-carreira.md",
     r"Apêndice A": "apoio/semana-31.md",
@@ -267,6 +268,9 @@ def paginas_do_curso(trilhas):
 
 # ---------- Cursos com certificado ----------
 
+PACOTE = "Incluído nos 3 meses do pacote de estudante"
+
+
 def ler_certificados():
     """Lê aulas/certificados.json e confere os campos obrigatórios."""
     dados = json.loads((AULAS / "certificados.json").read_text(encoding="utf-8"))
@@ -281,8 +285,9 @@ def ler_certificados():
 
 def cursos_da_semana(inicio, fim):
     cursos = [c for c in ler_certificados()["cursos"] if any(a <= fim and b >= inicio for a, b in c["semanas"])]
-    # Primeiro os gratuitos; entre eles, os que estão em português.
-    return sorted(cursos, key=lambda c: (c["preco"] != "Gratuito", c["idioma"] != "português"))
+    # Primeiro os gratuitos, depois os do pacote de estudante e os pagos; em cada grupo, português antes.
+    ordem = {"Gratuito": 0, PACOTE: 1}
+    return sorted(cursos, key=lambda c: (ordem.get(c["preco"], 2), c["idioma"] != "português"))
 
 
 def lista_de_cursos(cursos):
@@ -290,7 +295,7 @@ def lista_de_cursos(cursos):
     for c in cursos:
         dados = ", ".join(x for x in (c["quem"], f"em {c['idioma']}", c.get("horas")) if x)
         nota = f" {c['nota']}" if c.get("nota") else ""
-        linhas.append(f"- 🎓 [{c['nome']}]({c['url']}) ({dados})<br>**{c['preco']}**, com {c['prova']}.{nota}")
+        linhas.append(f"- {'🎟️' if c['preco'] == PACOTE else '🎓'} [{c['nome']}]({c['url']}) ({dados})<br>**{c['preco']}**, com {c['prova']}.{nota}")
     return "\n".join(linhas)
 
 
@@ -301,7 +306,10 @@ def bloco_de_certificados(inicio, fim):
     return (
         "\n\n## 🎓 Cursos com certificado { #certificados }\n\n"
         "São opcionais. Se quiser um certificado sobre o assunto desta aula, escolha **um**. "
-        "Preços e regras mudam: confira no site antes de começar.\n\n"
+        "Preços e regras mudam: confira no site antes de começar."
+        + (" O 🎟️ marca os cursos do DataCamp, incluídos no [pacote de estudante](../comece/pacote-de-estudante.md)."
+           if any(c["preco"] == PACOTE for c in cursos) else "")
+        + "\n\n"
         + lista_de_cursos(cursos)
         + "\n\n[Ver todos os cursos com certificado](certificados.md)\n"
     )
@@ -417,6 +425,7 @@ def pagina_da_semana(titulo, corpo, trilha):
     )
     for antes, depois in BLOCOS.items():
         corpo = re.sub(rf"(?m)^{re.escape(antes)}$", f"{depois}\n", corpo)
+    corpo = re.sub(r"(?m)^\*\*Pacote de estudante:\*\* (.*)$", lambda m: f'!!! tip "Pacote de estudante"\n    {m[1][0].upper()}{m[1][1:]}', corpo)
     corpo = re.sub(r"(?m)^\*\*Checkpoint:\*\* (.*)$", r'!!! success "Checkpoint da trilha"\n    \1', corpo)
     corpo = re.sub(r"(?m)^\*\*Post no blog:\*\* (.*)$", r'!!! note "Post no blog"\n    \1', corpo)
 
@@ -427,7 +436,7 @@ def pagina_da_semana(titulo, corpo, trilha):
         endereco = f"../../curso/aula-{inicio:03d}.md"
         estudo = tabela_de_estudo(aula, endereco)
         if cursos_da_semana(inicio, fim):
-            estudo += f"🎓 Quer um certificado sobre este assunto? Veja os [cursos gratuitos ou baratos]({endereco}#certificados).\n\n"
+            estudo += f"🎓 Quer um certificado sobre este assunto? Veja os [cursos sugeridos]({endereco}#certificados).\n\n"
         corpo = corpo.replace("## ✍️ Exercícios", estudo + "## ✍️ Exercícios", 1)
 
     codigo, nome_trilha = trilha["codigo"], trilha["nome"]
@@ -501,6 +510,7 @@ def montar():
     criar("comece/como-ler.md", "Como usar este plano", pegar("Como ler este plano") + "\n\n## Rotina e obstáculos\n\n" + limpar(pegar("6. Rotina")))
     criar("comece/regras.md", "Regras do jogo", subir_titulos(pegar("1. Regras")))
     criar("comece/preparar-computador.md", "Preparando o computador", subir_titulos(pegar("1.2 Preparando")))
+    criar("comece/pacote-de-estudante.md", "Pacote de estudante do GitHub", subir_titulos(pegar("1.3 Pacote")))
     criar("comece/guia-git.md", "Guia de publicação no Git", subir_titulos(pegar("1.1 Guia")))
 
     # Mapa e seções transversais
@@ -547,7 +557,7 @@ def montar():
     menu_fases = [{nome: menu_trilhas[a : b + 1]} for nome, a, b in FASES]
     return [
         {"Início": "index.md"},
-        {"Comece aqui": ["comece/como-ler.md", "comece/preparar-computador.md", "comece/regras.md", "comece/guia-git.md", "comece/blog-e-carreira.md"]},
+        {"Comece aqui": ["comece/como-ler.md", "comece/preparar-computador.md", "comece/regras.md", "comece/guia-git.md", "comece/pacote-de-estudante.md", "comece/blog-e-carreira.md"]},
         {"Trilhas": ["trilhas/index.md", *menu_fases, "trilhas/paralelas.md"]},
         {"Curso": paginas_do_curso(trilhas)},
         {"Revisão": "revisao.md"},

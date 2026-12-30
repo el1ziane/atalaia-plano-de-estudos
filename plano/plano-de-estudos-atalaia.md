@@ -20,6 +20,7 @@ Este plano parte do **zero em programação** e termina no projeto completo. Dur
 - Cada trilha traz uma tabela-resumo e **recursos sugeridos**, marcados com 🎓 quando oferecem **certificado**.
 - Seções de apoio: **2** traz o modo servidor, o OpenMetadata × dbt e a comparação com Java; o **Apêndice A** detalha a semana 31, o **Apêndice B** lista os conectores, o **Apêndice C** é o glossário e o **Apêndice D** reúne as colas rápidas.
 - **Curso opcional:** as semanas 1 a 182 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
+- **Estuda em uma instituição de ensino?** A seção 1.3 diz o que ativar do pacote de estudante do GitHub, e em qual semana.
 - **Começando do zero?** Prepare o computador com a seção 1.2 antes da semana 1.
 - Em **Projeto no Git** cada semana indica repositório, commits esperados, conteúdo mínimo e versão. Nomes, estruturas, modelo de README, comandos e boas práticas estão na **seção 1.1**.
 
@@ -418,6 +419,84 @@ O `uv init` cria um projeto com um programa de exemplo (`--no-package` pede a ve
 | `ModuleNotFoundError` | A biblioteca não está neste projeto | `uv add nome-da-biblioteca` e rodar com `uv run` |
 | `IndentationError` | Espaços fora do lugar | Usar sempre 4 espaços por nível |
 | `fatal: not a git repository` | Você está na pasta errada | Conferir com `pwd` e entrar na pasta certa com `cd` |
+
+---
+
+## 1.3 Pacote de estudante do GitHub (o que ativar e quando)
+
+O **GitHub Student Developer Pack** é um conjunto de benefícios gratuitos para quem estuda. Nada aqui é obrigatório: o plano inteiro funciona sem o pacote.
+
+### Como pedir
+
+1. Você precisa ter 13 anos ou mais, uma conta pessoal no GitHub e matrícula em um curso que dê diploma, como o ensino médio ou a faculdade.
+2. Abra as [configurações de benefícios](https://github.com/settings/education/benefits) e clique em **Start an application**.
+3. Envie a prova de matrícula. Depois da aprovação, alguns benefícios ainda levam dias para aparecer.
+4. Veja as ofertas em [education.github.com/pack/offers](https://education.github.com/pack/offers).
+
+A validação vale por 2 anos. Depois, é preciso provar de novo que você estuda.
+
+**A regra mais importante:** peça o pacote cedo, mas **não ative tudo de uma vez**. Em várias ofertas o prazo começa a contar quando você ativa. Se a sua matrícula estiver perto do fim, adiante o que mais interessa.
+
+### DataCamp: 3 meses
+
+O DataCamp tem cursos curtos em que você escreve o código no navegador. O pacote dá [3 meses de acesso](https://www.datacamp.com/pt/github-students):
+
+- Vale **uma vez por pessoa**, só para quem ainda não assina, e não pede cartão.
+- Quando os 3 meses acabam, o acesso aos cursos termina.
+- Cada curso concluído dá um certificado de conclusão. **Baixe o PDF de cada um antes do fim do prazo.**
+
+**Quando ativar: na semana 19.** As semanas 19 a 30 (SQL, DuckDB, Polars e desempenho) duram 12 semanas, quase os mesmos 3 meses, e são a parte do plano que mais combina com o DataCamp. Até lá, os cursos gratuitos de Python dão conta.
+
+**O que fazer primeiro.** São 35 horas, cerca de 3 por semana. Elas entram no lugar de parte do estudo da semana, e não como tempo extra:
+
+| Semana | Curso | Horas |
+|---|---|---|
+| 19 | [Introduction to SQL](https://www.datacamp.com/courses/introduction-to-sql) | 2 h |
+| 20 | [Intermediate SQL](https://www.datacamp.com/courses/intermediate-sql) | 4 h |
+| 21 | [Joining Data in SQL](https://www.datacamp.com/courses/joining-data-in-sql) | 4 h |
+| 22 | [PostgreSQL Summary Stats and Window Functions](https://www.datacamp.com/courses/postgresql-summary-stats-and-window-functions) | 4 h |
+| 23 | [Database Design](https://www.datacamp.com/courses/database-design) | 4 h |
+| 24 | [Introduction to Data Quality](https://www.datacamp.com/courses/introduction-to-data-quality) | 2 h |
+| 27 | [Introduction to Polars](https://www.datacamp.com/courses/introduction-to-polars) | 3 h |
+| 29 | [Improving Query Performance in PostgreSQL](https://www.datacamp.com/courses/improving-query-performance-in-postgresql) | 4 h |
+| 29 | [Scaling and Optimizing Data Pipelines with Polars](https://www.datacamp.com/courses/scaling-and-optimizing-data-pipelines-with-polars) | 4 h |
+| 30 | [Introduction to Data Quality with Great Expectations](https://www.datacamp.com/courses/introduction-to-data-quality-with-great-expectations) | 4 h |
+
+**Se sobrar tempo**, nesta ordem: Data Warehousing Concepts (semana 171), Introduction to dbt (semana 113), Introduction to Apache Airflow in Python (semana 101) e Introduction to PySpark (semana 172). Eles adiantam assuntos de trilhas que só chegam depois do fim do acesso.
+
+**E a certificação com prova?** A [Data Engineer Associate](https://www.datacamp.com/certification/data-engineer) tem uma prova de 2 horas e outra prática, de SQL, de 4 horas. As duas precisam ser feitas em até 30 dias depois da inscrição. Ela faz parte do plano Premium, mas a página do pacote de estudante não diz se está incluída. Confira na sua conta logo depois de ativar. Se estiver, comece no segundo mês.
+
+**Se já passou da semana 30**, ative quando for ter 3 meses com tempo livre e escolha até 10 cursos marcados com 🎟️ nas trilhas que faltam. Sem o acesso, o plano gratuito do DataCamp abre só o começo de cada curso.
+
+### O que ativar em cada semana
+
+| Semana | Benefício | O que é | Prazo |
+|---|---|---|---|
+| 2 | O próprio pacote, com GitHub Pro e Codespaces | Conta Pro e computador na nuvem para programar pelo navegador | Enquanto estudar |
+| 2 | 1Password | Cofre de senhas e chaves | 2 anos |
+| 17 | Codecov | Mostra quanto do código os testes cobrem | Não informado |
+| 19 | DataCamp | Cursos de dados com certificado | 3 meses |
+| 19 | JetBrains (DataGrip e PyCharm) | Editores para SQL e Python. O VS Code já basta | Renova todo ano |
+| 31 | Copilot Student | IA que sugere código | Enquanto estudar, com verificação mensal |
+| 47 | Frontend Masters | Cursos de front-end em vídeo, em inglês | 6 meses |
+| 86 | Domínio: .me (Namecheap), .tech ou Name.com | Endereço próprio para o site | 1 ano no .me e no .tech, depois é pago |
+| 93 | Heroku | US$ 13 por mês para pôr uma demonstração no ar. **Pede cartão** e 18 anos | 24 meses |
+| 99 | Doppler | Guarda senhas de projetos | Enquanto estudar |
+| 135 | MongoDB | US$ 50 de crédito no Atlas e cursos | Não informado |
+| 139 | Datadog e Sentry | Observam servidores e avisam de erros | 2 anos e 1 ano |
+| 178 | Azure for Students | US$ 100 de crédito, sem cartão. Pede 18 anos e universidade em tempo integral | 12 meses |
+| 178 | LocalStack | Simula a AWS no seu computador | Enquanto estudar |
+
+Por que o Copilot só na semana 31? Nas primeiras trilhas, escrever cada linha é o próprio exercício. Com a base pronta, fica mais fácil perceber quando a sugestão está errada.
+
+**Só se precisar:** Boot.dev (3 meses de cursos de Python e back-end), Educative (6 meses e mais de 70 cursos) e BrowserStack (1 ano de testes em celulares de verdade). Veja a lista de cursos antes de ativar, porque o prazo é curto.
+
+### Cuidados
+
+- **Só para estudo:** cada empresa tem regras próprias, e algumas licenças de estudante proíbem uso comercial. Não use esses benefícios no trabalho.
+- **Heroku:** o que passar do crédito do mês é cobrado no cartão. Só ative se aceitar esse risco.
+- **Nuvem:** apague o que criou ao terminar o exercício e acompanhe o saldo.
+- **As ofertas mudam:** as regras acima foram conferidas em 30 de dezembro de 2026, na página do pacote, nos sites das empresas ou em cópias recentes deles. Confira antes de ativar.
 
 ---
 
@@ -823,7 +902,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 
 Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender), **Exercícios** (o que fazer com as mãos) e **Projeto no Git** (o que publicar). Semanas de fechamento de trilha têm também o **Checkpoint**. Cada trilha começa com uma tabela-resumo e com os recursos sugeridos.
 
-**Legenda dos recursos sugeridos:** 🎓 certificado de conclusão gratuito · 💳 certificado ou exame pago · 📘 sem certificado (documentação, livro, tutorial) · ❓ confirme as condições no site antes de começar, pois mudam com frequência. Os cursos com link foram conferidos em 29 e 30 de dezembro de 2026, no site de cada um ou em páginas que os descrevem. Os itens marcados com ❓ ainda não foram conferidos.
+**Legenda dos recursos sugeridos:** 🎓 certificado de conclusão gratuito · 💳 certificado ou exame pago · 🎟️ incluído nos 3 meses de DataCamp do pacote de estudante (seção 1.3; ⭐ marca os que mais valem) · 📘 sem certificado (documentação, livro, tutorial) · ❓ confirme as condições no site antes de começar, pois mudam com frequência. Os cursos com link foram conferidos em 29 e 30 de dezembro de 2026, no site de cada um ou em páginas que os descrevem. Os itens marcados com ❓ ainda não foram conferidos.
 
 ### T0: Ambiente, terminal, Git e GitHub (semanas 1–2)
 
@@ -831,6 +910,9 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - 🎓 [Linux Fundamental 1](https://aprendamais.mec.gov.br/course/search.php?search=Linux+Fundamental+1) (Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
 - 💳 [Git e GitHub do básico ao avançado](https://www.udemy.com/course/git-e-github-do-basico-ao-avancado-c-gist-e-github-pages/) (Matheus Battisti, Udemy, em português, 9 h, pago, R$ 20 a R$ 30 em promoção): certificado
 - 🎓 [Introduction to Linux (LFS101)](https://training.linuxfoundation.org/training/introduction-to-linux/) (Linux Foundation, em inglês, 60 h, gratuito): selo digital
+- 🎟️ [Introduction to Shell](https://www.datacamp.com/courses/introduction-to-shell) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Introduction to Git](https://www.datacamp.com/courses/introduction-to-git) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Intermediate Git](https://www.datacamp.com/courses/intermediate-git) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 *Pro Git* (livro gratuito) e Git Docs
 - 📘 GitHub Skills (cursos interativos gratuitos, dentro do próprio GitHub)
 - 🎓 *Introduction to Git and GitHub* (Google, Coursera): auditoria grátis, certificado pago, com auxílio financeiro ❓
@@ -879,6 +961,8 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 
 **Em palavras simples:** O Git guarda o histórico de um projeto, como um "salvar versão" que nunca se perde. O GitHub é o lugar na internet onde esse histórico fica visível para outras pessoas.
 
+**Pacote de estudante:** agora que você tem conta no GitHub, peça o pacote de estudante. A seção 1.3 mostra como. Ative só o GitHub Pro, o Codespaces e, se quiser, o 1Password.
+
 **Tópicos de estudo**
 - Git (`init`, `add`, `commit`, `branch`, `merge`, `pull request`, `.gitignore`)
 - Markdown
@@ -923,6 +1007,9 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - 🎓 [CS50P: Introduction to Programming with Python](https://cs50.harvard.edu/python/) (Harvard, em inglês, gratuito): certificado
 - 🎓 [Certificação em Python](https://www.freecodecamp.org/learn/python-v9) (freeCodeCamp, em inglês, gratuito): certificado
 - 🎓 [Python](https://www.kaggle.com/learn/python) (Kaggle, em inglês, 5 h, gratuito): certificado
+- 🎟️ [Introduction to Python for Developers](https://www.datacamp.com/courses/introduction-to-python-for-developers) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Intermediate Python for Developers](https://www.datacamp.com/courses/intermediate-python-for-developers) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Introduction to APIs in Python](https://www.datacamp.com/courses/introduction-to-apis-in-python) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 🎓 *Python for Everybody* (Coursera): auditoria grátis, certificado pago ❓
 - 📘 Curso em Vídeo (Python, em português; confirme se emite certificado) ❓
 - 📘 *Automate the Boring Stuff with Python* (gratuito online) e o tutorial oficial do Python
@@ -1234,6 +1321,10 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - 🎓 [Certificação em Python](https://www.freecodecamp.org/learn/python-v9) (freeCodeCamp, em inglês, gratuito): certificado
 - 🎓 [Introduction to pytest](https://testautomationu.applitools.com/pytest-tutorial/) (Test Automation University, em inglês, gratuito): certificado
 - 🎓 [Programação com Python: do Objeto ao Banco de Dados](https://aprendamais.mec.gov.br/course/search.php?search=Python+do+Objeto+ao+Banco+de+Dados) (Aprenda Mais, MEC, em português, 20 h, gratuito): certificado
+- 🎟️ [Introduction to Testing in Python](https://www.datacamp.com/courses/introduction-to-testing-in-python) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Introduction to Object-Oriented Programming in Python](https://www.datacamp.com/courses/introduction-to-object-oriented-programming-in-python) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Software Engineering Principles in Python](https://www.datacamp.com/courses/software-engineering-principles-in-python) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Writing Efficient Python Code](https://www.datacamp.com/courses/writing-efficient-python-code) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 Documentação do pytest, do Pydantic, do Typer e do Ruff
 - 📘 Real Python (parte gratuita) e o livro *Fluent Python* (consulta)
 - 💳 Python Institute: PCEP e PCAP (cursos gratuitos, exames pagos), opcionais ❓
@@ -1438,6 +1529,8 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 
 **Em palavras simples:** Empacotar é deixar o projeto instalável com um comando. CI é um robô que roda seus testes a cada envio ao GitHub.
 
+**Pacote de estudante:** dá para ligar o Codecov na sua CI (seção 1.3).
+
 **Tópicos de estudo**
 - `pyproject.toml`
 - Build
@@ -1519,6 +1612,13 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 - 🎓 [Intro to SQL](https://www.kaggle.com/learn/intro-to-sql) (Kaggle, em inglês, 3 h, gratuito): certificado
 - 🎓 [Advanced SQL](https://www.kaggle.com/learn/advanced-sql) (Kaggle, em inglês, 4 h, gratuito): certificado
 - 🎓 [Data Cleaning](https://www.kaggle.com/learn/data-cleaning) (Kaggle, em inglês, 4 h, gratuito): certificado
+- 🎟️ [Introduction to SQL](https://www.datacamp.com/courses/introduction-to-sql) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Intermediate SQL](https://www.datacamp.com/courses/intermediate-sql) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Joining Data in SQL](https://www.datacamp.com/courses/joining-data-in-sql) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [PostgreSQL Summary Stats and Window Functions](https://www.datacamp.com/courses/postgresql-summary-stats-and-window-functions) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Database Design](https://www.datacamp.com/courses/database-design) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Introduction to Data Quality](https://www.datacamp.com/courses/introduction-to-data-quality) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Cleaning Data in PostgreSQL Databases](https://www.datacamp.com/courses/cleaning-data-in-postgresql-databases) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 🎓 HackerRank: certificação de habilidades em SQL (gratuita) ❓
 - 📘 SQLBolt, Mode SQL Tutorial, *Use The Index, Luke* e a documentação do DuckDB
 - 💳 Microsoft DP-900 (Azure Data Fundamentals): trilha de estudo gratuita no Microsoft Learn, exame pago ❓
@@ -1535,6 +1635,8 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 #### Semana 19: SQL básico
 
 **Em palavras simples:** SQL é a língua para fazer perguntas a tabelas. Você descreve o que quer e o banco decide como buscar.
+
+**Pacote de estudante:** semana de ativar os 3 meses de DataCamp. A seção 1.3 lista os 10 cursos para fazer até a semana 30. Se quiser, ative também a licença da JetBrains.
 
 **Tópicos de estudo**
 - `SELECT`
@@ -1730,6 +1832,10 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 **Recursos sugeridos** (legenda no início desta seção):
 - 🎓 [Pandas](https://www.kaggle.com/learn/pandas) (Kaggle, em inglês, 4 h, gratuito): certificado
 - 🎓 [Data Cleaning](https://www.kaggle.com/learn/data-cleaning) (Kaggle, em inglês, 4 h, gratuito): certificado
+- 🎟️ [Introduction to Polars](https://www.datacamp.com/courses/introduction-to-polars) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Improving Query Performance in PostgreSQL](https://www.datacamp.com/courses/improving-query-performance-in-postgresql) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Scaling and Optimizing Data Pipelines with Polars](https://www.datacamp.com/courses/scaling-and-optimizing-data-pipelines-with-polars) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Introduction to Data Quality with Great Expectations](https://www.datacamp.com/courses/introduction-to-data-quality-with-great-expectations) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
 - 📘 Documentação do DuckDB, do Polars e do Apache Arrow
 - 📘 *Designing Data-Intensive Applications* (livro, capítulos de armazenamento)
 - 🎓 *Data Engineering* (DeepLearning.AI, Coursera): auditoria grátis, certificado pago ❓
@@ -1944,6 +2050,8 @@ Cada semana tem sempre os mesmos blocos: **Tópicos de estudo** (o que aprender)
 Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como monorepo (`engine/`, `app/`, `docs/`).
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Introduction to Data Quality](https://www.datacamp.com/courses/introduction-to-data-quality) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
+- 🎟️ [Introduction to Data Quality with Great Expectations](https://www.datacamp.com/courses/introduction-to-data-quality-with-great-expectations) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
 - 📘 Documentação e código dos testes do dbt, do Soda Core e do Great Expectations; documentação do SQLGlot e do pluggy
 - 📘 *Fundamentals of Data Engineering* (Reis e Housley, livro)
 
@@ -1961,6 +2069,8 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 #### Semana 31: Arquitetura do Atalaia
 
 **Em palavras simples:** Antes de levantar a torre, a planta. Você vai registrar as decisões e o porquê de cada uma, para o seu "eu" de daqui a dois anos entender.
+
+**Pacote de estudante:** boa hora para ligar o Copilot Student, agora que você já escreve código sem ajuda (seção 1.3).
 
 **Tópicos de estudo**
 - Documentos de decisão de arquitetura (ADRs)
@@ -2233,6 +2343,10 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 - 🎓 [Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) (Kaggle, em inglês, 3 h, gratuito): certificado
 - 🎓 [Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning) (Kaggle, em inglês, 4 h, gratuito): certificado
 - 🎓 [Time Series](https://www.kaggle.com/learn/time-series) (Kaggle, em inglês, 5 h, gratuito): certificado
+- 🎟️ [Introduction to Statistics in Python](https://www.datacamp.com/courses/introduction-to-statistics-in-python) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Anomaly Detection in Python](https://www.datacamp.com/courses/anomaly-detection-in-python) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Supervised Learning with scikit-learn](https://www.datacamp.com/courses/supervised-learning-with-scikit-learn) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Monitoring Machine Learning Concepts](https://www.datacamp.com/courses/monitoring-machine-learning-concepts) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 🎓 *Machine Learning Specialization* (Andrew Ng, Coursera): auditoria grátis, certificado pago ❓
 - 📘 User Guide do scikit-learn e *Hands-On Machine Learning* (Géron)
 - 📘 *Forecasting: Principles and Practice* (Hyndman, gratuito online) e a documentação do PyOD e do ruptures
@@ -2531,6 +2645,8 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 #### Semana 47: HTML
 
 **Em palavras simples:** HTML é o esqueleto da página: diz o que é título, parágrafo, lista ou botão. A aparência vem depois.
+
+**Pacote de estudante:** se quiser cursos de front-end em vídeo, ative os 6 meses de Frontend Masters (seção 1.3).
 
 **Tópicos de estudo**
 - HTML semântico
@@ -3865,6 +3981,8 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 
 **Em palavras simples:** Documentação é a diferença entre um projeto que só você usa e um que outras pessoas adotam. O site deste plano já é um exemplo de MkDocs para consultar.
 
+**Pacote de estudante:** se quiser um endereço próprio para a documentação, use o domínio gratuito de 1 ano (seção 1.3). Depois ele é pago.
+
 **Tópicos de estudo**
 - MkDocs Material e o seu sucessor, o Zensical (confira qual está em uso quando chegar aqui: o suporte ao Material vai até 05/05/2027)
 - Os quatro tipos de documentação (Diátaxis): tutorial, guia prático, referência e explicação
@@ -4033,6 +4151,7 @@ Aqui nasce o repositório principal, **`atalaia`** (Apache-2.0), organizado como
 Você já viu o básico de Docker nas semanas 20 e 22. Aqui você aprofunda e entrega o **primeiro modo servidor**: a plataforma inteira subindo com um único comando.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Introduction to Docker](https://www.datacamp.com/courses/introduction-to-docker) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 Documentação oficial do Docker ("Get started" e "Build best practices")
 - 📘 *Docker Deep Dive* (Nigel Poulton, livro pago)
 - 🎓 Google Cloud Skills Boost e Microsoft Learn: trilhas de contêineres gratuitas com selos de conclusão ❓
@@ -4083,6 +4202,8 @@ Você já viu o básico de Docker nas semanas 20 e 22. Aqui você aprofunda e en
 
 **Em palavras simples:** Um único comando passa a ligar todas as peças juntas: a tela, a API, os trabalhadores e o banco.
 
+**Pacote de estudante:** o crédito mensal da Heroku pode pagar uma demonstração do servidor no ar, mas pede cartão e cobra o que passar do limite (seção 1.3).
+
 **Tópicos de estudo**
 - Separar processos (UI, API, workers) e configuração por variáveis de ambiente (12-factor)
 - Migrações de banco na inicialização
@@ -4132,6 +4253,7 @@ Você já viu o básico de Docker nas semanas 20 e 22. Aqui você aprofunda e en
 O desktop usa SQLite; o servidor precisa de PostgreSQL, usuários, permissões e segredos bem guardados.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Database Design](https://www.datacamp.com/courses/database-design) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão ⭐
 - 📘 Documentação do PostgreSQL, SQLAlchemy 2.0 e Alembic
 - 📘 oauth.net e documentação do OpenID Connect e do Keycloak
 - 📘 OWASP ASVS e OWASP API Security Top 10
@@ -4217,6 +4339,8 @@ O desktop usa SQLite; o servidor precisa de PostgreSQL, usuários, permissões e
 
 **Em palavras simples:** As senhas dos bancos das pessoas vão morar no Atalaia. Esta etapa trata de guardá-las cifradas e de nunca deixá-las aparecer em um log.
 
+**Pacote de estudante:** o Doppler é uma opção para guardar segredos (seção 1.3).
+
 **Tópicos de estudo**
 - Criptografia de credenciais em repouso (chave mestra, rotação)
 - Cofres: HashiCorp Vault, Kubernetes Secrets, gerenciadores de segredos de nuvem
@@ -4264,6 +4388,8 @@ O desktop usa SQLite; o servidor precisa de PostgreSQL, usuários, permissões e
 Estude e teste só com **dados e DAGs próprios**, nunca com código de uma empresa.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Introduction to Apache Airflow in Python](https://www.datacamp.com/courses/introduction-to-apache-airflow-in-python) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Building Data Pipelines with Airflow](https://www.datacamp.com/courses/building-data-pipelines-with-airflow) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 💳 Certificações Astronomer (Airflow 3 Fundamentals e DAG Authoring): exame de US$ 150, com selo digital
 - 📘 Documentação do Apache Airflow e do OpenLineage
 - 📘 Documentação de providers de terceiros (padrão `airflow-provider-<nome>`)
@@ -4395,6 +4521,7 @@ Estude e teste só com **dados e DAGs próprios**, nunca com código de uma empr
 Estude com um cluster local (kind) próprio. **Não use um cluster de trabalho** para experimentos.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Introduction to Kubernetes](https://www.datacamp.com/courses/introduction-to-kubernetes) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 Documentação oficial do Kubernetes (tutoriais) e do kind
 - 💳 CKA e CKAD (Linux Foundation): exames pagos, opcionais
 - 📘 Documentação do Helm e do `helm-unittest`
@@ -4527,6 +4654,8 @@ Estude com um cluster local (kind) próprio. **Não use um cluster de trabalho**
 O cenário desta trilha é comum em equipes de dados: dbt orquestrado pelo Airflow, em Kubernetes. Construa os exemplos com **dados sintéticos e código próprio**. Nada de uma empresa vai para repositórios públicos.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Introduction to dbt](https://www.datacamp.com/courses/introduction-to-dbt) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Intermediate dbt](https://www.datacamp.com/courses/intermediate-dbt) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 🎓 dbt Learn (cursos gratuitos da dbt Labs: Fundamentals, Macros e Packages com Jinja, Materializações avançadas, Refatoração de SQL); o Fundamentals dá um selo (*badge*)
 - 📘 Documentação do dbt (testes, artefatos, `dbt docs generate`)
 - 📘 [Documentação do OpenMetadata sobre dbt](https://docs.open-metadata.org/v2.1.x/connectors/database/dbt) (como referência de modelo de ingestão)
@@ -4662,6 +4791,7 @@ O cenário desta trilha é comum em equipes de dados: dbt orquestrado pelo Airfl
 Aqui o produto deixa de ser só "testes de qualidade" e passa a ser também catálogo e governança. Os módulos G1 a G10 (seção 3.1) já devem estar feitos.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Data Governance Concepts](https://www.datacamp.com/courses/data-governance-concepts) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 Documentação do OpenMetadata, do OpenLineage e do DataHub (como referências de modelo)
 - 📘 *Data Governance: The Definitive Guide* (O'Reilly) e *Data Mesh* (Zhamak Dehghani)
 - 📘 DAMA-DMBOK (livro pago) e 💳 CDMP (certificação da DAMA, exame pago) ❓
@@ -4836,6 +4966,8 @@ Aqui o produto deixa de ser só "testes de qualidade" e passa a ser também cat�
 A meta de cobrir a lista do OpenMetadata (Apêndice B) é de longo prazo. Esta trilha constrói o SDK e as ondas 1 a 3; o resto continua depois, com a comunidade.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Introduction to Snowflake SQL](https://www.datacamp.com/courses/introduction-to-snowflake-sql) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Introduction to Apache Kafka](https://www.datacamp.com/courses/introduction-to-apache-kafka) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 Documentação do SQLAlchemy (dialetos), do ADBC e do DuckDB (scanners e extensões)
 - 📘 Documentação de conectores do OpenMetadata (como referência do que extrair)
 - 📘 Documentação de emuladores (Floci, moto, SeaweedFS, Azurite; o LocalStack aberto foi arquivado em 2026) e do Testcontainers
@@ -4991,6 +5123,8 @@ A meta de cobrir a lista do OpenMetadata (Apêndice B) é de longo prazo. Esta t
 
 **Em palavras simples:** É a hora de escolher. Dez conectores bem mantidos ajudam mais do que cinquenta abandonados.
 
+**Pacote de estudante:** o crédito do MongoDB Atlas serve para testar o conector na nuvem, só com dados sintéticos (seção 1.3).
+
 **Tópicos de estudo**
 - Lidar com APIs proprietárias (limites de taxa, versões, sandboxes)
 - Respostas gravadas para testar sem acesso ao serviço
@@ -5084,6 +5218,8 @@ A meta de cobrir a lista do OpenMetadata (Apêndice B) é de longo prazo. Esta t
 #### Semanas 139–140: Observabilidade e testes de carga
 
 **Em palavras simples:** Observabilidade é o painel do carro: mostra velocidade, temperatura e luzes de alerta. O teste de carga descobre até onde o motor aguenta.
+
+**Pacote de estudante:** semana de ativar a Datadog e o Sentry, se quiser comparar com as ferramentas abertas do plano (seção 1.3).
 
 **Tópicos de estudo**
 - OpenTelemetry (traces, métricas, logs)
@@ -5369,6 +5505,7 @@ Cada módulo dura 2 semanas e vira um repositório ou uma contribuição ao `ata
 Opcional, depois do **v1.1.0**. Aproxima a plataforma das ferramentas mais conhecidas dos produtos de workflow visual.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Supervised Learning with scikit-learn](https://www.datacamp.com/courses/supervised-learning-with-scikit-learn) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 Documentação da extensão espacial do DuckDB, do MapLibre GL, do Playwright, do scikit-learn e do SHAP
 - Cada módulo vira um repositório público
 
@@ -5529,6 +5666,10 @@ Aqui o Atalaia aprende a **responder perguntas sobre os dados**, a sugerir teste
 **Recursos sugeridos** (legenda no início desta seção):
 - 🎓 [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) (DataTalks.Club, gratuito, em inglês): RAG, busca vetorial e avaliação; o certificado só sai para quem entrega o projeto na turma ao vivo
 - 🎓 [MLOps Zoomcamp](https://datatalks.club/blog/mlops-zoomcamp.html) (DataTalks.Club, gratuito, em inglês) ❓
+- 🎟️ [Monitoring Machine Learning Concepts](https://www.datacamp.com/courses/monitoring-machine-learning-concepts) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Working with Hugging Face](https://www.datacamp.com/courses/working-with-hugging-face) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Developing LLM Applications with LangChain](https://www.datacamp.com/courses/developing-llm-applications-with-langchain) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Introduction to MLflow](https://www.datacamp.com/courses/introduction-to-mlflow) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 Documentação do [MLflow](https://mlflow.org/docs/latest/ml/model-registry/), do [Ollama](https://docs.ollama.com/capabilities/structured-outputs), da [busca vetorial do DuckDB](https://duckdb.org/docs/2.0/core_extensions/vss) e do [Streamlit](https://docs.streamlit.io/get-started/fundamentals/main-concepts.md)
 - 📘 [OWASP Top 10 para aplicações com LLM, edição de 2026](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters) (resumo)
 
@@ -5824,6 +5965,11 @@ Aqui o Atalaia aprende a **responder perguntas sobre os dados**, a sugerir teste
 O Atalaia processa muito em uma máquina só. Esta trilha cobre o que ele não exige, mas que uma pessoa sênior precisa dominar: dados distribuídos, tempo real, nuvem, desenho de sistemas e decisões em equipe. **Estudo e projetos dão a base; a senioridade se completa com tempo de trabalho real**, com sistemas em uso, incidentes e pessoas dependendo de você. Por isso, os exercícios simulam essas situações.
 
 **Recursos sugeridos** (legenda no início desta seção):
+- 🎟️ [Data Warehousing Concepts](https://www.datacamp.com/courses/data-warehousing-concepts) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Introduction to PySpark](https://www.datacamp.com/courses/introduction-to-pyspark) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Introduction to Apache Kafka](https://www.datacamp.com/courses/introduction-to-apache-kafka) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Streaming Concepts](https://www.datacamp.com/courses/streaming-concepts) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Understanding Modern Data Architecture](https://www.datacamp.com/courses/understanding-modern-data-architecture) (DataCamp, em inglês, com opção de tradução, 2 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
 - 📘 Livro *Fundamentals of Data Engineering* (Reis e Housley) e livro *Designing Data-Intensive Applications* (Kleppmann)
 - 📘 [Técnicas de modelagem dimensional](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling/) (Kimball Group)
 - 📘 [Documentação do Apache Spark](https://spark.apache.org/docs/latest/), do [Apache Kafka](https://kafka.apache.org/44/design/design/), do [Apache Iceberg](https://iceberg.apache.org/) e do [Debezium](https://debezium.io/documentation/)
@@ -6075,6 +6221,8 @@ O Atalaia processa muito em uma máquina só. Esta trilha cobre o que ele não e
 #### Semana 178: Nuvem para dados
 
 **Em palavras simples:** Nuvem é alugar computadores e serviços por uso. O segredo sênior é dar só a permissão necessária e saber quanto custa antes de ligar.
+
+**Pacote de estudante:** semana de ativar o Azure for Students e a licença da LocalStack (seção 1.3). Os 12 meses do crédito do Azure começam quando você ativa.
 
 **Tópicos de estudo**
 - Regiões, zonas, redes, sub-redes e pontos de acesso privados
