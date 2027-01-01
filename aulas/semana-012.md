@@ -8,6 +8,7 @@ Suas verificações eram funções soltas. Quando elas ganham nome, gravidade e 
 
 A classe é o molde; o objeto é a peça. O molde diz quais **atributos** (dados) e **métodos** (ações) cada peça tem.
 
+<!-- rodar -->
 ```python
 class Faixa:
     def __init__(self, coluna, minimo, maximo):
@@ -33,6 +34,7 @@ print(nota.aceita(37))   # → False
 **Experimente:** crie o método `descrever()`, que devolve `"idade entre 0 e 120"`.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```python
     class Faixa:
         def __init__(self, coluna, minimo, maximo):
@@ -51,6 +53,7 @@ print(nota.aceita(37))   # → False
 
 Herança diz que uma coisa **é um tipo de** outra. O que é comum fica na classe base, e cada filha completa o que falta:
 
+<!-- rodar -->
 ```python
 class Check:
     def __init__(self, coluna):
@@ -87,6 +90,7 @@ O laço não sabe qual check está rodando, e nem precisa: todos têm `run()`. I
 
 Composição diz que uma coisa **tem** outra. Em vez de criar uma classe filha por regra, você entrega a regra pronta:
 
+<!-- rodar -->
 ```python
 class Check:
     def __init__(self, nome, coluna, contar_falhas):
@@ -143,6 +147,7 @@ Big-O responde a uma pergunta: **se os dados dobrarem, o que acontece com o trab
 
 O dicionário e o conjunto são rápidos por causa do **hash**: uma conta transforma a chave em um número, e o número diz a gaveta onde olhar. A lista não tem gavetas, então o Python confere item por item. O O(1) é o caso médio: na semana 14, você vai ver o que acontece quando muitas chaves caem na mesma gaveta.
 
+<!-- rodar -->
 ```python
 from timeit import timeit
 

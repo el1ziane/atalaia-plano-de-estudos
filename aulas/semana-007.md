@@ -5,6 +5,7 @@ Esta é a semana em que você começa a trabalhar com dados de verdade: ler um a
 - 🎬 [Como criar, ler e escrever arquivos com Python](https://www.youtube.com/watch?v=UCOJWSnKCT0)
 - 📄 [Lendo e escrevendo arquivos](https://docs.python.org/pt-br/3/tutorial/inputoutput.html#reading-and-writing-files) (tutorial oficial, em português)
 
+<!-- rodar -->
 ```python
 with open("notas.txt", "w", encoding="utf-8") as arquivo:
     arquivo.write("ana;8\n")
@@ -29,6 +30,7 @@ O `for` lê **uma linha por vez**. Assim, um arquivo maior que a memória també
 
 `Path` representa um caminho e funciona igual em Windows, Mac e Linux. O sinal `/` junta as partes:
 
+<!-- rodar -->
 ```python
 from pathlib import Path
 
@@ -64,6 +66,7 @@ else:
 
 CSV parece simples: valores separados por vírgula. Dá vontade de usar `linha.split(",")`, mas isso quebra quando o valor contém uma vírgula entre aspas:
 
+<!-- rodar -->
 ```python
 import csv
 import io
@@ -90,6 +93,7 @@ O `io.StringIO` finge ser um arquivo, o que é prático para treinar. Três fato
 
 Como no Brasil a vírgula separa os centavos, muitas planilhas exportam colunas separadas por `;`. É preciso avisar o leitor e converter os números:
 
+<!-- rodar -->
 ```python
 import csv
 import io
@@ -109,6 +113,7 @@ A ordem importa: primeiro tire os pontos de milhar, depois troque a vírgula. E 
 
 Um arquivo guarda só números de 0 a 255, chamados *bytes*. A **codificação** é a tabela que diz qual número vira qual letra. Em UTF-8, o `ç` ocupa dois bytes; em Latin-1, ocupa um. Se você grava com uma tabela e lê com outra, a letra sai trocada:
 
+<!-- rodar -->
 ```python
 dados = "ação".encode("utf-8")
 print(dados.decode("latin-1"))  # → aÃ§Ã£o
@@ -124,6 +129,7 @@ No caminho contrário, ler Latin-1 como UTF-8 costuma dar `UnicodeDecodeError`, 
 
 O JSON guarda listas e dicionários em texto, e quase toda linguagem sabe ler.
 
+<!-- rodar -->
 ```python
 import json
 
@@ -143,6 +149,7 @@ print(json.loads(texto) == resumo)  # → True
 
 `03/04/2026` é 3 de abril no Brasil e 4 de março nos Estados Unidos. Guarde sempre no formato ISO, ano-mês-dia: ele não tem dúvida e fica em ordem certa até como texto.
 
+<!-- rodar -->
 ```python
 from datetime import date, datetime
 

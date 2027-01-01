@@ -60,6 +60,7 @@ Duas ressalvas importantes:
 - Bibliotecas como DuckDB, Polars e NumPy fazem o trabalho pesado fora do Python e podem usar vários núcleos sem esbarrar nisso. É uma das razões para o Atalaia deixar o processamento com elas.
 - Desde o Python 3.13 existe uma versão **sem GIL**, instalada à parte. Ela é opcional e pode ser um pouco mais lenta em programas de uma thread só.
 
+<!-- rodar -->
 ```python
 import sys
 

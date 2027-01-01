@@ -89,6 +89,7 @@ O isolamento tem níveis. No padrão do PostgreSQL, `READ COMMITTED`, você só 
 
 Isso importa porque cargas falham e são repetidas, muitas vezes por um robô de madrugada. Com um `INSERT` simples, repetir duplica. Com `ON CONFLICT`, a linha que já existe é atualizada:
 
+<!-- rodar -->
 ```sql
 CREATE OR REPLACE TABLE destino (
     id INTEGER PRIMARY KEY, valor DECIMAL(10, 2), atualizado TIMESTAMP
@@ -123,6 +124,7 @@ Para trazer só as novidades, muitos usam a **marca d'água**: buscar o que é m
 
 A regra de ouro: **a receita devolve as linhas com defeito**. Zero linhas é sucesso. Assim, quem recebe o alerta já vê o que corrigir. Dados com defeitos plantados:
 
+<!-- rodar -->
 ```sql title="data/defeitos.sql"
 CREATE OR REPLACE TABLE vendas_ruins (id INTEGER, cliente_id INTEGER, email TEXT, valor DECIMAL(10, 2), dia DATE);
 INSERT INTO vendas_ruins VALUES
@@ -136,6 +138,7 @@ INSERT INTO vendas_ruins VALUES
 
 **Nulos.** Conte também a porcentagem: 1 vazio em 6 é bem diferente de 1 em 6 milhões.
 
+<!-- rodar -->
 ```sql title="receitas/01-nulos.sql"
 SELECT COUNT(*) FILTER (WHERE email IS NULL) AS vazios,
     round(100.0 * COUNT(*) FILTER (WHERE email IS NULL) / COUNT(*), 1) AS porcentagem
@@ -145,6 +148,7 @@ FROM vendas_ruins;
 
 **Duplicados.**
 
+<!-- rodar -->
 ```sql title="receitas/02-duplicados.sql"
 SELECT id, COUNT(*) AS vezes FROM vendas_ruins GROUP BY id HAVING COUNT(*) > 1;
 -- → 3 | 2
@@ -152,6 +156,7 @@ SELECT id, COUNT(*) AS vezes FROM vendas_ruins GROUP BY id HAVING COUNT(*) > 1;
 
 **Formato.** Uma expressão regular simples pega o grosso. Só mandar uma mensagem prova que o e-mail existe.
 
+<!-- rodar -->
 ```sql title="receitas/04-formatos.sql"
 SELECT id, email FROM vendas_ruins
 WHERE NOT regexp_full_match(email, '[^@\s]+@[^@\s]+\.[^@\s]+');
@@ -162,6 +167,7 @@ O e-mail vazio da linha 4 não apareceu, por causa dos três valores. Cada recei
 
 **Valores fora do comum.** A média é puxada pelo próprio valor estranho. Prefira os **quartis**: meça a distância entre o quarto de baixo e o quarto de cima, e desconfie do que passa de uma vez e meia essa distância.
 
+<!-- rodar -->
 ```sql title="receitas/06-outliers.sql"
 WITH limites AS (
     SELECT quantile_cont(valor, 0.25) AS q1, quantile_cont(valor, 0.75) AS q3

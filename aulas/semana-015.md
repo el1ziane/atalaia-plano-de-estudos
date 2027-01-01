@@ -7,6 +7,7 @@ Duas ideias que parecem difíceis pelo nome e são simples por dentro: um gerado
 
 O `for` esconde uma conversa. Ele pede um iterador com `iter()` e chama `next()` até acabar:
 
+<!-- rodar -->
 ```python
 letras = iter(["a", "b"])
 print(next(letras))  # → a
@@ -20,6 +21,7 @@ except StopIteration:
 
 Um iterador anda só para a frente. Depois de percorrido, ele está vazio, e percorrer de novo não dá erro: só não traz nada.
 
+<!-- rodar -->
 ```python
 quadrados = map(lambda n: n * n, [1, 2, 3])
 print(sum(quadrados))  # → 14
@@ -35,6 +37,7 @@ Se um total aparecer zerado sem explicação, desconfie disso.
 
 Uma função com `yield` entrega um item e **pausa**. Quando alguém pede o próximo, ela continua de onde parou, com as variáveis no lugar.
 
+<!-- rodar -->
 ```python
 def contar(ate):
     print("começou")
@@ -51,6 +54,7 @@ print(next(gerador))  # → 2
 
 A vantagem é a memória: só existe um item por vez. É assim que se lê um arquivo maior que a memória do computador.
 
+<!-- rodar -->
 ```python
 import tracemalloc
 
@@ -72,6 +76,7 @@ A única diferença entre as duas são os colchetes. Sem eles, é uma **express�
 **Experimente:** escreva `em_lotes(linhas, tamanho)`, um gerador que entrega listas de até `tamanho` itens.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```python
     def em_lotes(linhas, tamanho):
         lote = []
@@ -95,6 +100,7 @@ A única diferença entre as duas são os colchetes. Sem eles, é uma **express�
 
 O `with` garante que algo aconteça **no fim**, mesmo se der erro no meio: fechar um arquivo, soltar uma conexão, parar um cronômetro. Para criar o seu, use um gerador com um único `yield`:
 
+<!-- rodar -->
 ```python
 from contextlib import contextmanager
 from time import perf_counter
@@ -121,6 +127,7 @@ O que vem antes do `yield` é a entrada; o que está no `finally` é a saída. S
 
 Em Python, uma função é um valor como outro qualquer: dá para guardar, passar e devolver. O decorador recebe uma função e devolve outra, com algo a mais:
 
+<!-- rodar -->
 ```python
 from functools import wraps
 

@@ -5,6 +5,8 @@ hide:
   - toc
 ---
 
+<section id="hoje" class="hoje" aria-label="Hoje" hidden></section>
+
 <div class="capa" markdown>
 <div class="capa-texto" markdown>
 

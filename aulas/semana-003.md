@@ -26,6 +26,7 @@ SAÍDA: mostrar a média com uma casa decimal
 
 Variável é um **nome ligado a um valor**. O sinal `=` não é o "igual" da matemática: ele quer dizer "calcule o lado direito e ponha este nome no resultado".
 
+<!-- rodar -->
 ```python
 saldo = 100
 saldo = saldo + 50
@@ -39,6 +40,7 @@ Use nomes que contem a história: `preco_unitario` explica mais que `x`. A conve
 **Experimente:** com `a = 1` e `b = 2`, troque os valores entre as duas.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```python
     a = 1
     b = 2
@@ -53,6 +55,7 @@ Use nomes que contem a história: `preco_unitario` explica mais que `x`. A conve
 
 O tipo define o que dá para fazer com o valor. O mesmo sinal `+` soma números e junta textos:
 
+<!-- rodar -->
 ```python
 print(2 + 3)      # → 5
 print("2" + "3")  # → 23
@@ -61,6 +64,7 @@ print(type(2.5))  # → <class 'float'>
 
 Quando você mistura os dois, o Python para e avisa, em vez de adivinhar:
 
+<!-- rodar -->
 ```python
 # demonstra erro
 print("Idade: " + 30)  # TypeError
@@ -80,6 +84,7 @@ print("Idade: " + 30)  # TypeError
 
 O `input` faz uma pergunta e **sempre devolve texto**, mesmo que a pessoa digite um número. Por isso é preciso converter:
 
+<!-- rodar -->
 ```python
 nota = float(input("Digite a nota: "))
 print(nota + 1)
@@ -87,6 +92,7 @@ print(nota + 1)
 
 Se a pessoa digitar `7,5` com vírgula, o `float` falha: em Python, a casa decimal usa ponto. Dá para aceitar os dois assim:
 
+<!-- rodar -->
 ```python
 texto = "7,5"
 nota = float(texto.replace(",", "."))
@@ -101,6 +107,7 @@ print(nota)  # → 7.5
 
 Além de `+`, `-` e `*`, há quatro que costumam surpreender:
 
+<!-- rodar -->
 ```python
 print(7 / 2)   # → 3.5
 print(7 // 2)  # → 3
@@ -115,6 +122,7 @@ A ordem segue a matemática: potência, depois multiplicação e divisão, depoi
 **Experimente:** transforme 135 minutos em horas e minutos usando `//` e `%`.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```python
     total = 135
     print(total // 60, "h", total % 60, "min")  # → 2 h 15 min
@@ -127,6 +135,7 @@ A ordem segue a matemática: potência, depois multiplicação e divisão, depoi
 
 Com um `f` antes das aspas, tudo o que estiver entre chaves é calculado e encaixado no texto. Depois de `:` você diz como mostrar:
 
+<!-- rodar -->
 ```python
 nome = "Ana"
 media = 7.6666
@@ -143,6 +152,7 @@ O `.1f` muda **só o que aparece**. A variável continua valendo 7.6666.
 
 O computador guarda números decimais em base 2. Assim como 1/3 não tem fim em base 10 (0,3333...), 0,1 não tem fim em base 2. Ele guarda o vizinho mais próximo, e o errinho aparece na soma:
 
+<!-- rodar -->
 ```python
 import math
 from decimal import Decimal

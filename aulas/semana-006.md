@@ -14,6 +14,7 @@ Um valor por variável não basta quando você tem mil contatos. As coleções g
 
 A contagem das posições começa em **zero**, e posições negativas contam do fim:
 
+<!-- rodar -->
 ```python
 precos = [30, 10, 20]
 precos.append(40)
@@ -23,6 +24,7 @@ print(len(precos))            # → 4
 
 Para percorrer, use `for preco in precos`. Se também precisar da posição, `enumerate` entrega os dois:
 
+<!-- rodar -->
 ```python
 for posicao, nome in enumerate(["ana", "bia"], start=1):
     print(posicao, nome)
@@ -42,6 +44,7 @@ for posicao, nome in enumerate(["ana", "bia"], start=1):
 
 A tupla é uma sequência que não pode ser alterada. Serve para coisas que andam juntas, como cidade e estado, e permite "desempacotar":
 
+<!-- rodar -->
 ```python
 local = ("Recife", "PE")
 cidade, estado = local
@@ -56,6 +59,7 @@ print(f"{cidade}/{estado}")  # → Recife/PE
 
 O dicionário liga uma **chave** a um **valor**, como uma agenda liga um nome a um telefone:
 
+<!-- rodar -->
 ```python
 agenda = {"ana": "11 99999-0000"}
 agenda["bia"] = "21 98888-0000"
@@ -71,6 +75,7 @@ print("bia" in agenda)                # → True
 **Experimente:** conte quantas vezes cada letra aparece em "banana" usando um dicionário.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```python
     contagem = {}
     for letra in "banana":
@@ -85,6 +90,7 @@ print("bia" in agenda)                # → True
 
 O conjunto guarda cada valor uma vez só e responde bem a perguntas de comparação:
 
+<!-- rodar -->
 ```python
 esperadas = {"id", "nome", "valor"}
 recebidas = {"id", "nome", "preco"}
@@ -102,6 +108,7 @@ Isto já é um teste de qualidade: descobrir quais colunas faltam em um arquivo.
 
 É um jeito curto de criar uma coleção a partir de outra. Leia da seguinte forma: "quero **isto**, para cada item, **se** a condição valer".
 
+<!-- rodar -->
 ```python
 precos = [5, 120, 80]
 com_taxa = [p * 2 for p in precos if p >= 80]
@@ -115,6 +122,7 @@ Se precisar de duas condições e três contas, volte ao `for` comum. O objetivo
 - 🎬 [Aprenda Python do zero absoluto, parte "Métodos de dicionários"](https://www.youtube.com/watch?v=XGtNomRje6o&t=5814s)
 - 📄 [Ordenação](https://docs.python.org/pt-br/3/howto/sorting.html) e [`collections.Counter`](https://docs.python.org/pt-br/3/library/collections.html#collections.Counter) (documentação oficial, em português)
 
+<!-- rodar -->
 ```python
 from collections import Counter
 
@@ -134,6 +142,7 @@ print(sorted(pessoas, key=lambda p: p[1]))  # → [('Bia', 25), ('Ana', 31)]
 
 Lembre: variável é um nome ligado a um valor. Com `b = a`, você cria um **segundo nome para a mesma lista**:
 
+<!-- rodar -->
 ```python
 a = [1, 2]
 b = a

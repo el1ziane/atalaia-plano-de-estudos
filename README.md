@@ -25,8 +25,11 @@ Este é o plano que estou seguindo para aprender a programar e construir o **Ata
 - 🗓️ 28 trilhas e 193 semanas, com uma página para cada etapa
 - 💡 Explicação "em palavras simples" em todas as semanas
 - 🎓 Curso opcional com explicações, vídeos, leituras e laboratórios (semanas 1 a 193 no ar)
+- 🏠 Painel "Hoje" na capa: o próximo passo, as revisões do dia e os dias estudados na semana
+- ⌨️ Prática de Python e SQL dentro da aula, com correção na hora e sem servidor (semanas 3 a 24)
 - ✅ Caixa para marcar cada tópico e exercício, com horas e meses que faltam no topo
 - ☁️ Progresso salvo na branch `progresso` por uma GitHub Action, a partir de uma issue aberta pela conta dona do repositório
+- 🃏 Flashcards das semanas concluídas, iguais no celular e no computador
 - 🔁 Revisão espaçada: cada tópico concluído volta como pergunta 2, 7, 21 e 60 dias depois
 - 🔎 Busca em português
 - 📚 Glossário e colas rápidas para quem está começando
@@ -34,7 +37,7 @@ Este é o plano que estou seguindo para aprender a programar e construir o **Ata
 
 ## 🛠️ Tecnologias
 
-[MkDocs](https://www.mkdocs.org) com o tema [Material](https://squidfunk.github.io/mkdocs-material/), Python e GitHub Actions.
+[MkDocs](https://www.mkdocs.org) com o tema [Material](https://squidfunk.github.io/mkdocs-material/), Python e GitHub Actions. A prática roda no navegador com [Pyodide](https://pyodide.org) e [DuckDB-Wasm](https://github.com/duckdb/duckdb-wasm), escolhidos para você usar o mesmo Python e quase o mesmo banco das aulas, sem servidor e sem custo.
 
 ## 🚀 Como usar
 
@@ -54,7 +57,8 @@ Abra <http://127.0.0.1:8000>. A página se atualiza sozinha quando você salva u
 
 1. Para mudar o plano, edite [`plano/plano-de-estudos-atalaia.md`](plano/plano-de-estudos-atalaia.md). Para mudar uma aula, edite o arquivo dela em [`aulas/`](aulas/).
 2. Confira com `uv run mkdocs build --strict`, que avisa se algum link quebrou.
-3. Faça o commit e o push. O site é publicado sozinho em alguns minutos.
+3. Para mudar a prática, edite [`aulas/pratica.md`](aulas/pratica.md) e confira com `uv run python .github/scripts/conferir_pratica.py`.
+4. Faça o commit e o push. O site é publicado sozinho em alguns minutos.
 
 ## 🗂️ Estrutura do projeto
 

@@ -467,3 +467,229 @@
 @media (prefers-reduced-motion: reduce) {
   .md-typeset .flashcard { animation: none; }
 }
+
+/* Painel "Hoje", na capa */
+.capa[hidden] {
+  display: none;
+}
+
+.hoje {
+  margin-bottom: 1.6rem;
+}
+
+.md-typeset .hoje h1 {
+  margin: 0;
+}
+
+.md-typeset .hoje-semana {
+  margin: 0.2rem 0 0;
+}
+
+.md-typeset ol.hoje-passos:not([hidden]) {
+  display: block;
+  margin: 1rem 0;
+}
+
+.md-typeset ol.hoje-passos > li {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  margin: 0 0 0 1.2rem;
+  padding: 0.8rem 0;
+}
+
+.hoje-passos strong,
+.hoje-passos span {
+  display: block;
+}
+
+.md-typeset .hoje-passos .md-button {
+  margin-top: 0.5rem;
+}
+
+.hoje-dias {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+}
+
+.md-typeset .hoje-dias p {
+  margin: 0;
+}
+
+.md-typeset .hoje-dias ul:not([hidden]) {
+  display: flex;
+  gap: 0.3rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .hoje-dias ul li {
+  background: var(--trilho);
+  border-radius: 0.25rem;
+  font-size: 0.7rem;
+  margin: 0;
+  padding: 0.3rem 0;
+  text-align: center;
+  width: 2rem;
+}
+
+.md-typeset .hoje-dias ul li.feito-no-dia {
+  background: #1f7a49;
+  color: #fff;
+}
+
+.md-typeset .hoje-dias ul li.dia-de-hoje {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 1px;
+}
+
+.md-typeset .feito {
+  scroll-margin-top: 6rem;
+}
+
+.md-typeset .feito:target {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+
+/* Prática no navegador */
+.md-typeset .rodar-barra {
+  margin: -0.6rem 0 1rem;
+}
+
+.md-typeset .rodar-barra button {
+  color: var(--md-typeset-a-color);
+  cursor: pointer;
+  font-size: 0.7rem;
+  padding: 0.3rem 0;
+}
+
+.md-typeset .rodar-barra button:hover {
+  text-decoration: underline;
+}
+
+.editor {
+  margin: 1rem 0 1.4rem;
+}
+
+.md-typeset .editor textarea {
+  background: var(--md-code-bg-color);
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: 0.3rem;
+  box-sizing: border-box;
+  color: var(--md-code-fg-color);
+  display: block;
+  font: 0.7rem/1.5 var(--md-code-font-family), monospace;
+  padding: 0.6rem 0.8rem;
+  resize: vertical;
+  tab-size: 4;
+  width: 100%;
+}
+
+.editor-entradas:not([hidden]) {
+  display: block;
+  font-size: 0.7rem;
+  margin-top: 0.6rem;
+}
+
+.editor-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.6rem 0;
+}
+
+.md-typeset .editor-botoes .md-button {
+  font-size: 0.7rem;
+  margin: 0;
+}
+
+.md-typeset .editor-botoes .md-button[hidden] {
+  display: none;
+}
+
+.md-typeset .editor-saida p {
+  margin: 0.4rem 0;
+}
+
+.md-typeset pre.pratica-texto {
+  background: var(--md-code-bg-color);
+  border-radius: 0.3rem;
+  color: var(--md-code-fg-color);
+  font-size: 0.7rem;
+  margin: 0.5rem 0;
+  max-height: 20rem;
+  overflow: auto;
+  padding: 0.6rem 0.8rem;
+  white-space: pre-wrap;
+}
+
+.md-typeset .pratica-nota {
+  font-weight: 700;
+}
+
+.md-typeset ul.pratica-testes:not([hidden]) {
+  display: block;
+  list-style: none;
+  margin: 0.4rem 0;
+  padding: 0;
+}
+
+.md-typeset ul.pratica-testes li {
+  margin: 0 0 0.3rem;
+}
+
+.pratica-detalhe {
+  display: block;
+  padding-left: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset .pratica-feito,
+.editor-saida .certo {
+  color: #1f7a49;
+}
+
+.editor-saida .errado > span:first-child,
+.editor-saida .pratica-nota.errado {
+  color: #b3261e;
+}
+
+[data-md-color-scheme="slate"] .pratica-feito,
+[data-md-color-scheme="slate"] .editor-saida .certo {
+  color: #6fd39b;
+}
+
+[data-md-color-scheme="slate"] .editor-saida .errado > span:first-child,
+[data-md-color-scheme="slate"] .editor-saida .pratica-nota.errado {
+  color: #ff9d94;
+}
+
+.md-typeset .pratica-feito {
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+.pratica-tabela {
+  max-height: 22rem;
+  overflow: auto;
+}
+
+.md-typeset .pratica-tabela table {
+  border-collapse: collapse;
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pratica-tabela th,
+.pratica-tabela td {
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  padding: 0.3rem 0.8rem 0.3rem 0;
+  text-align: left;
+}
+
+.pratica-tabela .nulo {
+  color: var(--md-default-fg-color--light);
+  font-style: italic;
+}

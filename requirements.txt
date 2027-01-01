@@ -1,3 +1,5 @@
 # Versões fixas: o MkDocs 2.0 não é compatível com o tema Material.
 mkdocs==1.6.1
 mkdocs-material==9.8.3
+# Usado só para conferir os exercícios de SQL antes de publicar.
+duckdb==2.0.1

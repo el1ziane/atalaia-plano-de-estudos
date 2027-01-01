@@ -32,6 +32,7 @@ O comando `uv init --package csv-doctor` já cria essa base. O nome do projeto u
 
 O `sys.argv` entrega textos crus. O `argparse` confere os argumentos, converte os tipos e escreve o `--help` por você:
 
+<!-- rodar -->
 ```python
 import argparse
 
@@ -66,6 +67,7 @@ Programas também falam com outros programas, por um número de saída: **0 quer
 
 Tudo chega do CSV como texto. Para descobrir o tipo, tente converter:
 
+<!-- rodar -->
 ```python
 def tipo_de(valor):
     for nome, conversor in (("inteiro", int), ("decimal", float)):
@@ -89,6 +91,7 @@ Uma coluna com `inteiro` e `texto` ao mesmo tempo merece um aviso. Pense nos cas
 
 Para achar repetidos sem comparar todos com todos, guarde o que já viu em um conjunto. Listas não podem entrar em conjuntos, mas tuplas podem:
 
+<!-- rodar -->
 ```python
 linhas = [["1", "ana"], ["2", "bia"], ["1", "ana"]]
 vistas = set()

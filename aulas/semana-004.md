@@ -7,6 +7,7 @@ Até aqui o programa andava em linha reta. Agora ele decide e repete.
 
 O Python testa as condições de cima para baixo e entra **só na primeira verdadeira**. Por isso a ordem importa:
 
+<!-- rodar -->
 ```python
 nota = 9
 if nota >= 7:
@@ -32,6 +33,7 @@ Os 4 espaços no começo da linha não são enfeite: eles dizem o que pertence a
 
 `and` exige que tudo seja verdade; `or` aceita que uma parte seja; `not` inverte.
 
+<!-- rodar -->
 ```python
 idade = 25
 print(idade >= 18 and idade <= 60)  # → True
@@ -42,6 +44,7 @@ Um erro clássico é escrever `if cor == "azul" or "verde"`. Um texto não vazio
 
 O `and` e o `or` param assim que sabem a resposta. Isso protege contas perigosas:
 
+<!-- rodar -->
 ```python
 total = 0
 if total > 0 and 100 / total > 5:
@@ -59,6 +62,7 @@ Com `total` igual a zero, a divisão nunca é feita.
 
 Use `for` quando souber **sobre o que** repetir. O `range(1, 4)` produz 1, 2 e 3: o fim fica de fora.
 
+<!-- rodar -->
 ```python
 for n in range(1, 4):
     print(f"5 x {n} = {5 * n}")
@@ -69,6 +73,7 @@ for n in range(1, 4):
 
 Um padrão que você usará a vida inteira é o **acumulador**: começar de um valor, percorrer e ir atualizando.
 
+<!-- rodar -->
 ```python
 soma = 0
 for n in range(1, 101):
@@ -89,6 +94,7 @@ print(soma)  # → 2550
 
 Use `while` quando não souber quantas vezes vai repetir, só **até quando**. Toda volta precisa aproximar o fim; se nada muda, o laço não termina.
 
+<!-- rodar -->
 ```python
 saldo = 100
 meses = 0
@@ -107,6 +113,7 @@ Se o programa travar repetindo sem parar, interrompa com `Ctrl+C`.
 
 `break` sai do laço. `continue` pula para a próxima volta. Juntos, eles resolvem a validação de entrada:
 
+<!-- rodar -->
 ```python
 while True:
     texto = input("Digite um número inteiro: ")
@@ -129,6 +136,7 @@ O `while True` parece perigoso, mas o `break` garante a saída quando a entrada 
 
 Os números parecem aleatórios, mas vêm de uma conta que parte de uma **semente**. Com a mesma semente, a sequência se repete:
 
+<!-- rodar -->
 ```python
 import random
 
