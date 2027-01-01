@@ -65,7 +65,7 @@ Não precisa de faixas e serve para números contínuos. Para texto e categorias
 ## P-valor: diferença que existe ou que importa?
 
 - 🎬 [Valor de p explicado de forma simples](https://www.youtube.com/watch?v=Z0nZ9JJvveM)
-- 📄 [The ASA's Statement on p-Values](https://pmc.ncbi.nlm.nih.gov/articles/PMC5017929) (em inglês; guia de interpretação de vários estatísticos)
+- 📄 [“P < 0.05” Might Not Mean What You Think](https://pmc.ncbi.nlm.nih.gov/articles/PMC5017929) (Beatrice Grabowski, em inglês; resume a declaração da associação americana de estatística sobre o p-valor)
 
 O KS também devolve um **p-valor**. Ele responde uma pergunta bem específica: **se as duas cargas viessem do mesmo lugar**, qual a chance de ver uma diferença deste tamanho ou maior, só por sorte?
 

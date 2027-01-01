@@ -4,6 +4,7 @@
   "canal": "EdsInfoBR - Tecnologia e Informação",
   "curtidas": 33,
   "publicado": "27 de dez. de 2025",
+  "titulo": "Guia Rápido para o Exame AWS Data Engineer Associate",
   "visualizacoes": 793
  },
  "-0J0MKwCI5k": {
@@ -12,6 +13,7 @@
   "curtidas": 29,
   "idioma": "en",
   "publicado": "10 de nov. de 2025",
+  "titulo": "Stop Writing Messy Rust Code! Learn Modules & Crates the Right Way",
   "visualizacoes": 1093
  },
  "-4fXiIeWzTE": {
@@ -19,6 +21,7 @@
   "canal": "Matheus Gentil",
   "curtidas": 923,
   "publicado": "27 de out. de 2025",
+  "titulo": "Tudo que você precisa saber sobre Databricks (em 12 minutos)",
   "visualizacoes": 17756
  },
  "-GPQNQzeO7M": {
@@ -26,6 +29,7 @@
   "canal": "O Nobre",
   "curtidas": 592,
   "publicado": "17 de jan. de 2024",
+  "titulo": "Curso React Completo Para Iniciantes 2025 🧑‍💻⚛",
   "visualizacoes": 10365
  },
  "-PydAYt22kc": {
@@ -34,6 +38,7 @@
   "curtidas": 288,
   "motivo": "variáveis de ambiente funcionam do mesmo jeito, e o vídeo é curto",
   "publicado": "22 de jul. de 2021",
+  "titulo": "Variáveis de Ambiente - Python Conceitos Rápidos",
   "visualizacoes": 4770
  },
  "-Si3j4t_zyc": {
@@ -42,6 +47,7 @@
   "curtidas": 29,
   "idioma": "en",
   "publicado": "30 de jun. de 2026",
+  "titulo": "Helm Charts Explained: Beginner to Advanced",
   "visualizacoes": 2562
  },
  "-pO-iwM2wBE": {
@@ -49,6 +55,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 129,
   "publicado": "29 de ago. de 2025",
+  "titulo": "Protocol vs Abstract Base Class (ABC) em Python + SOLID Principles (Aula 10)",
   "visualizacoes": 1279
  },
  "0-kT4rKE914": {
@@ -56,6 +63,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 81,
   "publicado": "8 de set. de 2025",
+  "titulo": "Protocol vs Abstract Base Class (ABC) - Entenda e Aprenda (Aula 12)",
   "visualizacoes": 912
  },
  "03fl7XOvkZ4": {
@@ -63,6 +71,7 @@
   "canal": "Nerd dos Dados",
   "curtidas": 463,
   "publicado": "12 de out. de 2022",
+  "titulo": "Como analisar HISTOGRAMA e BOXPLOT",
   "visualizacoes": 7240
  },
  "06VPjPEd2uo": {
@@ -70,6 +79,7 @@
   "canal": "Jornada de Dados",
   "curtidas": 171,
   "publicado": "14 de mai. de 2026",
+  "titulo": "Ambientes Virtuais com UV: - Aprenda a instalar e usar na prática! (Gerenciador de projetos Python)",
   "visualizacoes": 4490
  },
  "0BqucaRwHhA": {
@@ -78,6 +88,7 @@
   "curtidas": 59,
   "idioma": "en",
   "publicado": "19 de set. de 2025",
+  "titulo": "Better Docs with Diátaxis",
   "visualizacoes": 3198
  },
  "0PwFwqiNfAI": {
@@ -86,6 +97,7 @@
   "curtidas": 1460,
   "motivo": "recursão funciona do mesmo jeito, e ele é bem visto e bem aprovado",
   "publicado": "31 de mar. de 2020",
+  "titulo": "Funções recursivas em Python",
   "visualizacoes": 30111
  },
  "0VSKFOL1RcA": {
@@ -93,6 +105,7 @@
   "canal": "Vlog do Alexsandro",
   "curtidas": 102,
   "publicado": "11 de fev. de 2026",
+  "titulo": "Terraform: Infraestrutura como Código na Prática | DevOps & Cloud",
   "visualizacoes": 248
  },
  "0c-uDB_hiZA": {
@@ -100,6 +113,7 @@
   "canal": "Artigo Tech",
   "curtidas": 10,
   "publicado": "12 de set. de 2024",
+  "titulo": "Minicurso de SQL - Aula 04 (Constraints DEFAULT, CHECK e UNIQUE)",
   "visualizacoes": 138
  },
  "0gGBpJptOEM": {
@@ -108,6 +122,7 @@
   "curtidas": 60,
   "idioma": "en",
   "publicado": "24 de fev. de 2026",
+  "titulo": "Data Types and Schema Evolution | Apache Iceberg + Tableflow",
   "visualizacoes": 3480
  },
  "0hVXjqHwvI0": {
@@ -115,6 +130,7 @@
   "canal": "Felipe Rocha • Full Stack",
   "curtidas": 1338,
   "publicado": "18 de abr. de 2023",
+  "titulo": "Testes no React com Jest & Testing Library | Guia Completo",
   "visualizacoes": 22114
  },
  "0mupCznyGqE": {
@@ -123,6 +139,7 @@
   "curtidas": 1577,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "20 de jul. de 2020",
+  "titulo": "CSS GRID e FLEXBOX - Quando utilizar?",
   "visualizacoes": 18594
  },
  "0p4EpAsSAno": {
@@ -131,6 +148,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "20 de ago. de 2026",
+  "titulo": "SCD Type 2 Explained | Slowly Changing Dimensions in a Star Schema",
   "visualizacoes": 377
  },
  "0snxFF6atvU": {
@@ -139,6 +157,7 @@
   "curtidas": 167,
   "idioma": "en",
   "publicado": "7 de nov. de 2022",
+  "titulo": "smoke testing, load testing, stress testing, and soak testing with K6 - Complete tutorial",
   "visualizacoes": 11184
  },
  "17qYk1qwxyw": {
@@ -147,6 +166,7 @@
   "curtidas": 259,
   "idioma": "en",
   "publicado": "23 de out. de 2026",
+  "titulo": "Kubernetes Architecture: How It Keeps Your App Running",
   "visualizacoes": 14031
  },
  "1COGnFy0UMU": {
@@ -155,6 +175,7 @@
   "curtidas": 23,
   "idioma": "en",
   "publicado": "7 de mai. de 2026",
+  "titulo": "SQL Data Quality Checks Every Data Engineer Must Know",
   "visualizacoes": 781
  },
  "1DucHTwp5QA": {
@@ -163,6 +184,7 @@
   "curtidas": 15,
   "idioma": "en",
   "publicado": "28 de mai. de 2025",
+  "titulo": "Text-to-SQL FREE App! Build an Open-Source Streamlit Tool with AI (Full Tutorial) 2025",
   "visualizacoes": 308
  },
  "1J1keOqWeCQ": {
@@ -171,6 +193,7 @@
   "curtidas": 264,
   "idioma": "en",
   "publicado": "16 de jan. de 2026",
+  "titulo": "Master Unity Catalog in Databricks",
   "visualizacoes": 16395
  },
  "1JswR_4XUdU": {
@@ -179,6 +202,7 @@
   "curtidas": 90,
   "idioma": "en",
   "publicado": "23 de abr. de 2026",
+  "titulo": "Slowly Changing Dimensions (SCD)  | Types 0, 1, 2, 3, 4 Explained with Real Examples",
   "visualizacoes": 6448
  },
  "1NXryMoU7Ho": {
@@ -188,6 +212,7 @@
   "idioma": "en",
   "motivo": "o assunto não mudou, e é o que mais se aproxima do exemplo desta aula",
   "publicado": "27 de ago. de 2020",
+  "titulo": "Robust Anomaly Detection + Seasonal-Trend Decomposition : Time Series Talk",
   "visualizacoes": 46478
  },
  "1O5GyaGcpos": {
@@ -195,6 +220,7 @@
   "canal": "DevZito",
   "curtidas": 2989,
   "publicado": "5 de fev. de 2024",
+  "titulo": "FETCH API na Prática: Consumindo API com JavaScript",
   "visualizacoes": 40235
  },
  "1TNAUW7_bC0": {
@@ -202,6 +228,7 @@
   "canal": "Build & Run",
   "curtidas": 1066,
   "publicado": "4 de jun. de 2024",
+  "titulo": "PIPELINE COMPLETA com Terraform, Github Actions e AWS",
   "visualizacoes": 16869
  },
  "1Yh5S-S6wsI": {
@@ -211,6 +238,7 @@
   "idioma": "en",
   "motivo": "explica o conceito sem ferramenta, é curto e muito visto",
   "publicado": "11 de nov. de 2021",
+  "titulo": "What is DAG?",
   "visualizacoes": 170243
  },
  "1hMt-X2VYBk": {
@@ -218,6 +246,7 @@
   "canal": "Tudo Mais Constante",
   "curtidas": 33,
   "publicado": "25 de jan. de 2024",
+  "titulo": "Python e IQR: A Jornada Completa na Detecção de Outliers!",
   "visualizacoes": 746
  },
  "1jkD92rmhD4": {
@@ -226,6 +255,7 @@
   "curtidas": 390,
   "idioma": "en",
   "publicado": "27 de jan. de 2025",
+  "titulo": "CSS Variables (Custom Properties) Tutorial: Build Light & Dark Mode Theme",
   "visualizacoes": 11602
  },
  "2A3ylIjy6qg": {
@@ -233,6 +263,7 @@
   "canal": "Clovin DEV",
   "curtidas": 3,
   "publicado": "22 de out. de 2026",
+  "titulo": "Vitest do Zero: Testes Unitários e Mocks na Prática (Guia Completo)",
   "visualizacoes": 141
  },
  "2JFFzTw0a-U": {
@@ -241,6 +272,7 @@
   "curtidas": 80,
   "idioma": "en",
   "publicado": "10 de jan. de 2023",
+  "titulo": "Lets code Airflow Kubernetes Pod Operator | Deep dive | Part 2",
   "visualizacoes": 5739
  },
  "2mQ4kc9J9uQ": {
@@ -249,6 +281,7 @@
   "curtidas": 84,
   "idioma": "en",
   "publicado": "30 de set. de 2026",
+  "titulo": "What is a Parquet file anyway? Why is Parquet good? | Nic Crane | Data Science Lab",
   "visualizacoes": 14982
  },
  "2nWzsBYRBEk": {
@@ -257,6 +290,7 @@
   "curtidas": 32,
   "idioma": "en",
   "publicado": "7 de mar. de 2024",
+  "titulo": "Step Functions Error Handling Mechanisms | FooBar",
   "visualizacoes": 1474
  },
  "31llNGKWDdo": {
@@ -265,6 +299,7 @@
   "curtidas": 267694,
   "motivo": "é uma segunda opção, a aula de Python mais aprovada desta lista. Os comandos mostrados valem até hoje",
   "publicado": "3 de abr. de 2017",
+  "titulo": "Curso Python #04 - Primeiros comandos em Python3",
   "visualizacoes": 5418159
  },
  "37rcHVcQ6t0": {
@@ -273,6 +308,7 @@
   "curtidas": 55,
   "idioma": "en",
   "publicado": "2 de mar. de 2025",
+  "titulo": "How to Easily Internationalize Your Software - Vite + React + TypeScript + i18next + locize",
   "visualizacoes": 6338
  },
  "3A5Pdkt4K-k": {
@@ -280,6 +316,7 @@
   "canal": "Erick Wendel",
   "curtidas": 285,
   "publicado": "16 de jun. de 2025",
+  "titulo": "Esse foi o teste automatizado mais difícil que já fiz (Playwright + E2E + Node.js)",
   "visualizacoes": 4595
  },
  "3HTB25pLSp0": {
@@ -288,6 +325,7 @@
   "curtidas": 65,
   "idioma": "en",
   "publicado": "8 de set. de 2022",
+  "titulo": "Apache Iceberg 101 Course: How to Maintain Iceberg Tables (#11)",
   "visualizacoes": 9648
  },
  "3Iphf0UB9MQ": {
@@ -295,6 +333,7 @@
   "canal": "Acertando as Contas",
   "curtidas": 62,
   "publicado": "7 de abr. de 2026",
+  "titulo": "Estatística - Separatrizes: Quartil, Decil e Percentil",
   "visualizacoes": 1497
  },
  "3WXiCT6jurk": {
@@ -304,6 +343,7 @@
   "idioma": "en",
   "motivo": "o WITH RECURSIVE é o mesmo, e os mais novos que achei tinham poucas visualizações",
   "publicado": "19 de ago. de 2021",
+  "titulo": "How to Model & Query Hierarchical Data in PostgreSQL (CTEs & Recursion Explained)",
   "visualizacoes": 23897
  },
  "3m3UaEvQkhQ": {
@@ -311,6 +351,7 @@
   "canal": "Matheus Battisti - Hora de Codar",
   "curtidas": 2371,
   "publicado": "28 de jul. de 2022",
+  "titulo": "APRENDA USESTATE - SIMPLIFICANDO OS HOOKS DO REACT",
   "visualizacoes": 29774
  },
  "3oTiUZXAitQ": {
@@ -319,6 +360,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "21 de abr. de 2024",
+  "titulo": "Boost React Lists with TanStack Virtual #React",
   "visualizacoes": 137
  },
  "3perqExFIRQ": {
@@ -327,6 +369,7 @@
   "curtidas": 47,
   "idioma": "en",
   "publicado": "11 de jun. de 2025",
+  "titulo": "Intro to Apache DataFusion: Technology, Community, and Not Quite Enough Time",
   "visualizacoes": 1443
  },
  "4E7iUPW20mw": {
@@ -335,6 +378,7 @@
   "curtidas": 16,
   "idioma": "en",
   "publicado": "23 de mar. de 2025",
+  "titulo": "Small Files Problem in Apache Spark",
   "visualizacoes": 667
  },
  "4K0HBWUIEKI": {
@@ -343,6 +387,7 @@
   "curtidas": 60,
   "idioma": "en",
   "publicado": "15 de mar. de 2023",
+  "titulo": "Apache Iceberg's Best Secret: A Guide to Metadata Tables",
   "visualizacoes": 3718
  },
  "4TqyFTXbzIc": {
@@ -350,6 +395,7 @@
   "canal": "Rescue Point",
   "curtidas": 75,
   "publicado": "19 de mar. de 2025",
+  "titulo": "dbt Core Hands-on #1: criando o projeto, models e estrutura",
   "visualizacoes": 920
  },
  "4VIOuatXN6Y": {
@@ -357,6 +403,7 @@
   "canal": "Coffops",
   "curtidas": 81,
   "publicado": "1 de mai. de 2023",
+  "titulo": "As Regiões e Zonas de Disponibilidade da AWS explicadas de forma simples e prática! | Coffops",
   "visualizacoes": 1024
  },
  "4WFMWDV8Haw": {
@@ -364,6 +411,7 @@
   "canal": "Dev. Odair Michael",
   "curtidas": 25,
   "publicado": "29 de jul. de 2024",
+  "titulo": "O que é NodeJs, para que serve e como instalar - Tutorial atualizado 2024 - Aula 02",
   "visualizacoes": 284
  },
  "4WMnMGduG_E": {
@@ -372,6 +420,7 @@
   "curtidas": 3,
   "idioma": "en",
   "publicado": "31 de jul. de 2023",
+  "titulo": "Let’s exploit pickle, and `skops` to the rescue! - Adrin Jalali",
   "visualizacoes": 97
  },
  "4eCj3GOhpW4": {
@@ -380,6 +429,7 @@
   "curtidas": 4,
   "idioma": "en",
   "publicado": "25 de ago. de 2026",
+  "titulo": "How Vector Databases Work: Embeddings, HNSW & Semantic Search",
   "visualizacoes": 233
  },
  "4w1xlFRfayM": {
@@ -388,6 +438,7 @@
   "curtidas": 65,
   "idioma": "en",
   "publicado": "22 de jun. de 2026",
+  "titulo": "How Transformers Work - Attention Explained Step by Step | Chapter 06",
   "visualizacoes": 3689
  },
  "5AjYSJrCnS0": {
@@ -395,6 +446,7 @@
   "canal": "André Secco",
   "curtidas": 84,
   "publicado": "27 de nov. de 2023",
+  "titulo": "O que são ADRs (Architecture Decision Records)?",
   "visualizacoes": 2027
  },
  "5GZBn1dIsQA": {
@@ -402,6 +454,7 @@
   "canal": "BIX Tecnologia",
   "curtidas": 85,
   "publicado": "12 de ago. de 2025",
+  "titulo": "Tutorial: Como garantir Data Quality com dbt (data build tool) | Semana de Dados 2025",
   "visualizacoes": 743
  },
  "5JlqDF1yoGw": {
@@ -409,6 +462,7 @@
   "canal": "José Paulo de Oliveira Petry",
   "curtidas": 0,
   "publicado": "21 de out. de 2026",
+  "titulo": "O básico sobre como LLMs funcionam - Explicado em 2 minutos",
   "visualizacoes": 38
  },
  "5V-y911AO5c": {
@@ -417,6 +471,7 @@
   "curtidas": 38,
   "idioma": "en",
   "publicado": "23 de jul. de 2025",
+  "titulo": "Level Up Your TypeScript: Discriminated Unions Explained",
   "visualizacoes": 1060
  },
  "5ZA1lTxTH3c": {
@@ -425,6 +480,7 @@
   "curtidas": 1144,
   "idioma": "en",
   "publicado": "10 de jan. de 2026",
+  "titulo": "Securing AI Agents: How to Prevent Hidden Prompt Injection Attacks",
   "visualizacoes": 41960
  },
  "5eo87qHNPDU": {
@@ -432,6 +488,7 @@
   "canal": "Manual do Código",
   "curtidas": 2270,
   "publicado": "26 de out. de 2022",
+  "titulo": "O conceito MAIS IMPORTANTE da linguagem RUST | C vs Python vs Rust",
   "visualizacoes": 27435
  },
  "5gILJVRVdIs": {
@@ -439,6 +496,7 @@
   "canal": "Tiago Linhares",
   "curtidas": 27,
   "publicado": "25 de fev. de 2023",
+  "titulo": "Identificar e Remover Duplicados com SQL",
   "visualizacoes": 1514
  },
  "5x1uodxEIaM": {
@@ -447,6 +505,7 @@
   "curtidas": 4157,
   "idioma": "en",
   "publicado": "17 de set. de 2024",
+  "titulo": "SQL CTE (Common Table Expression) Visually Explained | Full Guide WITH Clause | #SQL Course 28",
   "visualizacoes": 196492
  },
  "6FS0I4CUbK4": {
@@ -455,6 +514,7 @@
   "curtidas": 1055,
   "motivo": "o git revert não mudou, e não achei um mais novo em português só sobre ele",
   "publicado": "6 de fev. de 2020",
+  "titulo": "Curso de Git - Como reverter commits com git revert - 10",
   "visualizacoes": 25879
  },
  "6G0bLDIcO7Y": {
@@ -463,6 +523,7 @@
   "curtidas": 3330,
   "idioma": "en",
   "publicado": "30 de ago. de 2024",
+  "titulo": "AWS Certified Data Engineer - Associate (DEA-C01) [Full Course In 285min]",
   "visualizacoes": 153109
  },
  "6GRaRY4OKa8": {
@@ -471,6 +532,7 @@
   "curtidas": 26,
   "idioma": "en",
   "publicado": "5 de fev. de 2026",
+  "titulo": "RBAC vs ABAC Explained with Real-World Examples | IAM Security Concepts for AWS #aws #security #iam",
   "visualizacoes": 1331
  },
  "6Lvfh6cJJcY": {
@@ -478,6 +540,7 @@
   "canal": "Tech Robertson",
   "curtidas": 12,
   "publicado": "17 de abr. de 2023",
+  "titulo": "AWS IAM - Access Advisor - Como refinar a política de acesso de um usuário",
   "visualizacoes": 96
  },
  "6M-jFECiHog": {
@@ -485,6 +548,7 @@
   "canal": "Hashtag Programação",
   "curtidas": 3985,
   "publicado": "30 de out. de 2023",
+  "titulo": "Curso SQL para Iniciantes",
   "visualizacoes": 109338
  },
  "6QXiVtdwPjE": {
@@ -493,6 +557,7 @@
   "curtidas": 2,
   "idioma": "en",
   "publicado": "6 de nov. de 2026",
+  "titulo": "HTML to PDF in Python with WeasyPrint and Jinja2 (2026)",
   "visualizacoes": 180
  },
  "6VaX68aAztg": {
@@ -501,6 +566,7 @@
   "curtidas": 279,
   "motivo": "a modelagem dimensional é a mesma, e os outros que achei em português eram presos a uma ferramenta",
   "publicado": "21 de dez. de 2020",
+  "titulo": "Introdução à Modelagem Dimensional de Dados",
   "visualizacoes": 5753
  },
  "6WTl_AFDDcE": {
@@ -508,6 +574,7 @@
   "canal": "Leandro Hirt",
   "curtidas": 885,
   "publicado": "12 de fev. de 2026",
+  "titulo": "Como Instalar e Configurar Python no VSCode (Guia 2026)",
   "visualizacoes": 26372
  },
  "6_zxiCqCOPM": {
@@ -516,6 +583,7 @@
   "curtidas": 7,
   "idioma": "en",
   "publicado": "28 de ago. de 2026",
+  "titulo": "Kubernetes Liveness vs Readiness vs Startup Probes Explained 2026",
   "visualizacoes": 639
  },
  "6dDvfGrxFns": {
@@ -524,6 +592,7 @@
   "curtidas": 329,
   "idioma": "en",
   "publicado": "20 de jun. de 2024",
+  "titulo": "Understanding Reciprocal Rank Fusion in Hybrid Search [Advanced RAG]",
   "visualizacoes": 12082
  },
  "6deCUoDuMQc": {
@@ -532,6 +601,7 @@
   "curtidas": 1105,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "8 de jun. de 2017",
+  "titulo": "localStorage para salvar preferências com JavaScript",
   "visualizacoes": 21778
  },
  "6p1HKaHrk0Y": {
@@ -539,6 +609,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 767,
   "publicado": "12 de fev. de 2024",
+  "titulo": "Entendendo o arquivo pyproject.toml | Live de Python #257",
   "visualizacoes": 7936
  },
  "6rdD4itgDVk": {
@@ -546,6 +617,7 @@
   "canal": "Arthur Takeda",
   "curtidas": 1504,
   "publicado": "13 de fev. de 2026",
+  "titulo": "Você Não Deveria usar useEffect",
   "visualizacoes": 11328
  },
  "7-ELnjgbS-o": {
@@ -555,6 +627,7 @@
   "idioma": "en",
   "motivo": "é uma conversa sobre o papel, que não envelheceu",
   "publicado": "9 de dez. de 2021",
+  "titulo": "Understanding the role of a Staff engineer",
   "visualizacoes": 59384
  },
  "77zSXuFs4GA": {
@@ -563,6 +636,7 @@
   "curtidas": 152,
   "idioma": "en",
   "publicado": "21 de out. de 2025",
+  "titulo": "AWS Step Functions 101: Understanding Workflows and States",
   "visualizacoes": 14091
  },
  "7Bs4-rqbCQc": {
@@ -571,6 +645,7 @@
   "curtidas": 6547,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "24 de jun. de 2019",
+  "titulo": "Por Que Seu JavaScript Executa Fora de Ordem (Callbacks, Promises e Async/Await)",
   "visualizacoes": 105596
  },
  "7EOFv_0t438": {
@@ -579,6 +654,7 @@
   "curtidas": 80,
   "motivo": "um dos poucos encontros longos em português sobre posse e empréstimo, e a regra não mudou",
   "publicado": "20 de set. de 2020",
+  "titulo": "Rust Brasil - Clube do Livro #04 - Ownership e Borrowing",
   "visualizacoes": 983
  },
  "7dw7D6j8TzI": {
@@ -586,6 +662,7 @@
   "canal": "Paulo Cordeiro | Governança de Dados e IA",
   "curtidas": 48,
   "publicado": "5 de jun. de 2025",
+  "titulo": "Qualidade dos dados, suas dimensões e aplicações na governança de dados",
   "visualizacoes": 1572
  },
  "7id535KPHK8": {
@@ -593,6 +670,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 977,
   "publicado": "4 de ago. de 2025",
+  "titulo": "Type Hints no Python: Aprenda do Jeito CERTO (Aula 1)",
   "visualizacoes": 9858
  },
  "7xXlvWMogPw": {
@@ -601,6 +679,7 @@
   "curtidas": 111,
   "idioma": "en",
   "publicado": "23 de jun. de 2022",
+  "titulo": "5mins of Postgres E23: Fuzzy text search & case-insensitive ICU collations in Postgres",
   "visualizacoes": 5294
  },
  "828S-DMQog8": {
@@ -609,6 +688,7 @@
   "curtidas": 3584,
   "idioma": "en",
   "publicado": "19 de mai. de 2025",
+  "titulo": "Python Tutorial: Ruff - A Fast Linter & Formatter to Replace Multiple Tools and Improve Code Quality",
   "visualizacoes": 115705
  },
  "87SbZs-phmA": {
@@ -617,6 +697,7 @@
   "curtidas": 177,
   "idioma": "en",
   "publicado": "24 de ago. de 2022",
+  "titulo": "Tauri Development - Open Dialog and Reading File Contents",
   "visualizacoes": 9133
  },
  "8FXSOrk3Bhs": {
@@ -625,6 +706,7 @@
   "curtidas": 253,
   "idioma": "en",
   "publicado": "19 de out. de 2026",
+  "titulo": "Batch Processing vs Stream Processing explained with examples",
   "visualizacoes": 13413
  },
  "8RZIkeNS2-A": {
@@ -632,6 +714,7 @@
   "canal": "Ben-Hur Ott",
   "curtidas": 71,
   "publicado": "18 de fev. de 2024",
+  "titulo": "Same-Site Lax resolve ataques de Cross-Site Request Forgery?",
   "visualizacoes": 720
  },
  "8XO_6R9o5jo": {
@@ -639,6 +722,7 @@
   "canal": "Matheus Castiglioni",
   "curtidas": 83,
   "publicado": "29 de abr. de 2023",
+  "titulo": "Documentando decisões técnicas com ADRs (Architecture Decision Record)",
   "visualizacoes": 1799
  },
  "8c5cOWhpKc8": {
@@ -648,6 +732,7 @@
   "idioma": "en",
   "motivo": "mostra o registro, o Docker e a FastAPI juntos; a interface do MLflow mudou, a ideia não",
   "publicado": "8 de dez. de 2021",
+  "titulo": "Mlflow - Zero downtime model deployment with mlflow model registry, docker and fastAPI",
   "visualizacoes": 3810
  },
  "8tQEtBmdQPY": {
@@ -656,6 +741,7 @@
   "curtidas": 12,
   "idioma": "en",
   "publicado": "8 de dez. de 2026",
+  "titulo": "ADBC: A Faster Foundation for Database Connectivity | Ian Cook & Bryce Mecum | posit::conf(2026)",
   "visualizacoes": 530
  },
  "8zeE7dnTZEo": {
@@ -664,6 +750,7 @@
   "curtidas": 20,
   "idioma": "en",
   "publicado": "30 de dez. de 2025",
+  "titulo": "Spark Job Stuck on 1 Task? Fix Data Skew (Spark UI + AQE + Salting)",
   "visualizacoes": 1535
  },
  "9GHxnttXxrA": {
@@ -672,6 +759,7 @@
   "curtidas": 1639,
   "idioma": "en",
   "publicado": "12 de jan. de 2026",
+  "titulo": "Python FastAPI Tutorial (Part 4): Pydantic Schemas - Request and Response Validation",
   "visualizacoes": 48899
  },
  "9Uul9V9oSTM": {
@@ -679,6 +767,7 @@
   "canal": "Fabricio Veronez",
   "curtidas": 160,
   "publicado": "7 de nov. de 2023",
+  "titulo": "Domine Jobs e CronJobs no Kubernetes: Automatize tarefas de forma profissional",
   "visualizacoes": 1864
  },
  "9VVYMXaZ0d4": {
@@ -687,6 +776,7 @@
   "curtidas": 94,
   "idioma": "en",
   "publicado": "29 de mai. de 2025",
+  "titulo": "Build Python CLI Apps With Typer: Arguments, Options, and Commands",
   "visualizacoes": 3200
  },
  "9YvgXpESeuk": {
@@ -694,6 +784,7 @@
   "canal": "Erudio",
   "curtidas": 12,
   "publicado": "7 de jun. de 2025",
+  "titulo": "Aprenda Orquestração de Contêineres com Docker Compose 2025: Minicurso Gratuito Completo",
   "visualizacoes": 171
  },
  "9cAKQWodpvM": {
@@ -701,6 +792,7 @@
   "canal": "Stack Mobile",
   "curtidas": 10947,
   "publicado": "19 de fev. de 2026",
+  "titulo": "Curso Completo de SQL com PostgreSQL - Do Zero ao Avançado",
   "visualizacoes": 188161
  },
  "9eszFtfpcBU": {
@@ -709,6 +801,7 @@
   "curtidas": 16,
   "idioma": "en",
   "publicado": "8 de jan. de 2026",
+  "titulo": "Run AWS Glue 5.0 Locally with Docker, Jupyter & Spark",
   "visualizacoes": 1038
  },
  "9j_pB70XEsg": {
@@ -717,6 +810,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "3 de set. de 2026",
+  "titulo": "Amazon Redshift Sort Keys & Zone Maps Explained | DEA-C01 Ep. 18",
   "visualizacoes": 686
  },
  "9o5LAbPNc28": {
@@ -726,6 +820,7 @@
   "idioma": "en",
   "motivo": "os grupos de consumo funcionam do mesmo jeito, e é da Conduktor",
   "publicado": "1 de mai. de 2021",
+  "titulo": "How do Kafka Consumer Groups and Consumer Offsets work in Apache Kafka?",
   "visualizacoes": 13759
  },
  "AXS8jkL1_hk": {
@@ -734,6 +829,7 @@
   "curtidas": 22,
   "idioma": "en",
   "publicado": "28 de abr. de 2024",
+  "titulo": "Create a Custom Airflow Operator in 8 minutes",
   "visualizacoes": 1763
  },
  "Ad6934NXn4A": {
@@ -741,6 +837,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 191,
   "publicado": "13 de jun. de 2025",
+  "titulo": "Python e argparse: Do Zero a uma CLI Profissional (Projeto Real na Prática)",
   "visualizacoes": 2832
  },
  "AgWn61Xt9Ms": {
@@ -749,6 +846,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "26 de nov. de 2026",
+  "titulo": "Caddy Deep Dive: Reverse Proxy, Automatic HTTPS, File Server and the JSON API (Full Tutorial 2026)",
   "visualizacoes": 394
  },
  "ApUwqCsTkHQ": {
@@ -756,6 +854,7 @@
   "canal": "William Faria | Dev",
   "curtidas": 36,
   "publicado": "24 de set. de 2025",
+  "titulo": "Zustand na prática | Do Prop Drilling ao Estado Global no React + Vite + TypeScript",
   "visualizacoes": 491
  },
  "B6wQDGRSQ08": {
@@ -764,6 +863,7 @@
   "curtidas": 367,
   "motivo": "foi o único que achei em português dedicado a caminhos, e os comandos não mudaram",
   "publicado": "9 de jun. de 2019",
+  "titulo": "Terminal para Iniciantes 4 - ls, cd, caminho absoluto e caminho relativo",
   "visualizacoes": 4668
  },
  "B9cHhfspDDE": {
@@ -773,6 +873,7 @@
   "idioma": "en",
   "motivo": "traits e genéricos continuam iguais, e é um dos mais vistos",
   "publicado": "10 de dez. de 2017",
+  "titulo": "Intro to Rustlang (Traits and Generic Types)",
   "visualizacoes": 17978
  },
  "BImF-dZYass": {
@@ -780,6 +881,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 805,
   "publicado": "23 de mai. de 2022",
+  "titulo": "Datetime, manipulando datas e horários - Live de Python #203",
   "visualizacoes": 9087
  },
  "BKS-YGOXjbc": {
@@ -796,6 +898,7 @@
   "curtidas": 41,
   "idioma": "en",
   "publicado": "24 de nov. de 2022",
+  "titulo": "Build and Publish Docker Image to gHCR | Scan with Trivy, a Vulnerability Scanner in GitHub Actions",
   "visualizacoes": 2337
  },
  "BQsv_BkoBCU": {
@@ -803,6 +906,7 @@
   "canal": "Curso em Vídeo",
   "curtidas": 3375,
   "publicado": "29 de dez. de 2025",
+  "titulo": "POO para Iniciantes: Guia Definitivo - Classes, Objetos, Atributos, etc - Curso Python POO: Aula 03",
   "visualizacoes": 48260
  },
  "BTAGOHeZcDo": {
@@ -811,6 +915,7 @@
   "curtidas": 28,
   "idioma": "en",
   "publicado": "17 de mar. de 2025",
+  "titulo": "Understanding Watermark in Stream Processing In an Interactive Way",
   "visualizacoes": 3548
  },
  "BWdPz8uqhns": {
@@ -819,6 +924,7 @@
   "curtidas": 395,
   "idioma": "en",
   "publicado": "3 de abr. de 2025",
+  "titulo": "BigQuery Partitioning & Clustering | Performance Optimization + Live Demo!",
   "visualizacoes": 26101
  },
  "BbNIuUy_F0w": {
@@ -827,6 +933,7 @@
   "curtidas": 3088,
   "motivo": "a ideia não mudou, e é o mais visto que achei em português",
   "publicado": "3 de mai. de 2021",
+  "titulo": "Monorepo (Por Que Essa Estratégia Funciona em Grandes Empresas?) // Dicionário do Programador",
   "visualizacoes": 31465
  },
  "BgJNYT8voO4": {
@@ -835,6 +942,7 @@
   "curtidas": 92,
   "idioma": "en",
   "publicado": "2 de fev. de 2025",
+  "titulo": "How to get structured JSON outputs from local LLM's #llama3 #ollama #python #coding",
   "visualizacoes": 4252
  },
  "Bk5mGgSssFI": {
@@ -843,6 +951,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "19 de nov. de 2026",
+  "titulo": "ODCS: The Open Data Contract Standard, Explained in 2 Minutes | Entropy Explains #14",
   "visualizacoes": 396
  },
  "Bn2W0z31gtI": {
@@ -851,6 +960,7 @@
   "curtidas": 27,
   "idioma": "en",
   "publicado": "10 de dez. de 2026",
+  "titulo": "DuckDB Basics: Query Any File on Your Laptop With SQL",
   "visualizacoes": 1553
  },
  "BtICIgcnaF0": {
@@ -859,6 +969,7 @@
   "curtidas": 126,
   "idioma": "en",
   "publicado": "14 de abr. de 2022",
+  "titulo": "Creating SBOMs with Trivy",
   "visualizacoes": 5875
  },
  "BuBky8KCJcA": {
@@ -867,6 +978,7 @@
   "curtidas": 193,
   "motivo": "as técnicas de refatoração são as mesmas, e ele mostra o passo a passo desta aula",
   "publicado": "21 de out. de 2021",
+  "titulo": "206 - Clean Code: Refatorando e Esqueletizando Funções e Métodos | theWiseDev Clean",
   "visualizacoes": 1588
  },
  "BvhYm0BOLvA": {
@@ -875,6 +987,7 @@
   "curtidas": 3274,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "10 de abr. de 2020",
+  "titulo": "Dark Mode raiz com CSS e JavaScript | Code/Drops #24",
   "visualizacoes": 39093
  },
  "ByZ-xFwk6rA": {
@@ -882,6 +995,7 @@
   "canal": "Full Cycle",
   "curtidas": 341,
   "publicado": "28 de mai. de 2025",
+  "titulo": "CORS - O Herói Esquecido que Pode Salvar sua API",
   "visualizacoes": 4955
  },
  "C2WNp2eRF70": {
@@ -889,6 +1003,7 @@
   "canal": "Iury Rosal (Apoena Stack)",
   "curtidas": 220,
   "publicado": "18 de mar. de 2024",
+  "titulo": "DuckDB: Introdução (Guia Definitivo e Completo)",
   "visualizacoes": 4156
  },
  "C6BNAfaeqXY": {
@@ -897,6 +1012,7 @@
   "curtidas": 1825,
   "idioma": "en",
   "publicado": "26 de dez. de 2023",
+  "titulo": "dbt(Data Build Tool) crash course for beginners: Zero to Hero",
   "visualizacoes": 137287
  },
  "CLN-y_4ZySw": {
@@ -904,6 +1020,7 @@
   "canal": "Máquinas Inteligentes",
   "curtidas": 141,
   "publicado": "20 de mar. de 2022",
+  "titulo": "Detecção e Remoção de Outliers com Python: Casos Univariado e Multivariado",
   "visualizacoes": 3643
  },
  "CWxaXyXZ-1A": {
@@ -912,6 +1029,7 @@
   "curtidas": 282,
   "motivo": "o assunto não mudou, e os mais novos que achei tinham menos público",
   "publicado": "14 de set. de 2021",
+  "titulo": "Validação Cruzada (Cross Validation) | Machine Learning: Fundamentos",
   "visualizacoes": 4864
  },
  "CeOtqlh0UuQ": {
@@ -920,6 +1038,7 @@
   "curtidas": 127,
   "idioma": "en",
   "publicado": "11 de abr. de 2023",
+  "titulo": "Using Lark to Parse Text - Robin Reynolds-Haertle (PyCascades 2023)",
   "visualizacoes": 6883
  },
  "ChNHxA7ZsnM": {
@@ -927,6 +1046,7 @@
   "canal": "Rapha Moura - Simplify AWS",
   "curtidas": 373,
   "publicado": "19 de fev. de 2024",
+  "titulo": "O que é Step Functions e como integrar com AWS Lambda? | Te mostro na prática",
   "visualizacoes": 7494
  },
  "Cq0UFeEY6mM": {
@@ -934,6 +1054,7 @@
   "canal": "DevZito",
   "curtidas": 55,
   "publicado": "4 de dez. de 2024",
+  "titulo": "Aprenda EVENTOS no JAVASCRIPT em 6 Minutos",
   "visualizacoes": 1078
  },
  "CrL3iFqJIJw": {
@@ -942,6 +1063,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "9 de out. de 2026",
+  "titulo": "Verify HMAC Signatures to Authenticate Webhooks",
   "visualizacoes": 211
  },
  "CwaHM-KLKC8": {
@@ -950,6 +1072,7 @@
   "curtidas": 970,
   "motivo": "é curto, direto e bem visto, e o assert não mudou",
   "publicado": "7 de mar. de 2021",
+  "titulo": "Testes Unitários - Python Conceitos Rápidos",
   "visualizacoes": 24563
  },
  "D19P2l6WotA": {
@@ -959,6 +1082,7 @@
   "idioma": "en",
   "motivo": "a ideia não envelheceu, e quase não há aula recente sobre ela",
   "publicado": "16 de fev. de 2021",
+  "titulo": "Compilers: intermediate representations",
   "visualizacoes": 2812
  },
  "DDzkdElkQsQ": {
@@ -967,6 +1091,7 @@
   "curtidas": 8,
   "idioma": "en",
   "publicado": "20 de fev. de 2025",
+  "titulo": "Explained Apache Arrow (PyArrow) Theory & QuickStart Code",
   "visualizacoes": 798
  },
  "DQ7J1xrjvOo": {
@@ -974,6 +1099,7 @@
   "canal": "MundoDoDev",
   "curtidas": 2,
   "publicado": "24 de abr. de 2026",
+  "titulo": "Contraste no CSS — Ferramentas e Boas Práticas (WCAG na prática)",
   "visualizacoes": 34
  },
  "DQk8HOVlumI": {
@@ -982,6 +1108,7 @@
   "curtidas": 4545,
   "idioma": "en",
   "publicado": "5 de set. de 2023",
+  "titulo": "Complete Helm Chart Tutorial: From Beginner to Expert Guide",
   "visualizacoes": 273625
  },
  "DUYnl5CS0Po": {
@@ -989,6 +1116,7 @@
   "canal": "Programação Dinâmica",
   "curtidas": 6529,
   "publicado": "22 de fev. de 2022",
+  "titulo": "Consultas SQL na Prática usando SELECT, DISTINCT, WHERE e LIMIT | SQL Para Análise de Dados EP. 1",
   "visualizacoes": 100977
  },
  "DWZqBN9efGg": {
@@ -997,6 +1125,7 @@
   "curtidas": 392,
   "idioma": "en",
   "publicado": "28 de fev. de 2022",
+  "titulo": "Reservoir Sampling Algorithm",
   "visualizacoes": 17733
  },
  "DchunaXjxfA": {
@@ -1005,6 +1134,7 @@
   "curtidas": 7,
   "idioma": "en",
   "publicado": "5 de mai. de 2026",
+  "titulo": "SLA SLO SLI & Error Budget – Every Developer MUST Know This | System Design Explained",
   "visualizacoes": 1135
  },
  "DgAtLcghUo4": {
@@ -1012,6 +1142,7 @@
   "canal": "Aprender Dados | Bernardo Cambruzzi",
   "curtidas": 186,
   "publicado": "27 de jan. de 2025",
+  "titulo": "Evite esses 5 erros e passe na certificação Databricks Data Engineer Associate",
   "visualizacoes": 12636
  },
  "DwtbPhbDecQ": {
@@ -1020,6 +1151,7 @@
   "curtidas": 23,
   "idioma": "en",
   "publicado": "29 de nov. de 2023",
+  "titulo": "Matthew Rocklin - Spark, Dask, DuckDB, and Polars: Benchmarks | PyData NYC 2023",
   "visualizacoes": 1122
  },
  "ENewYUEMC7c": {
@@ -1027,6 +1159,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 714,
   "publicado": "8 de out. de 2022",
+  "titulo": "Box-sizing: width, height, padding, margin e border no CSS - Curso de HTML e CSS - Aula 23",
   "visualizacoes": 10043
  },
  "EV7Idm_mkxo": {
@@ -1034,6 +1167,7 @@
   "canal": "Brenno Sullivan",
   "curtidas": 2531,
   "publicado": "29 de jan. de 2023",
+  "titulo": "Aprenda Python - Curso COMPLETO para INICIANTES [2025] [Tutorial]",
   "visualizacoes": 53953
  },
  "EVLDg-RNjoc": {
@@ -1042,6 +1176,7 @@
   "curtidas": 83,
   "idioma": "en",
   "publicado": "2 de jun. de 2023",
+  "titulo": "Creating dummy data with DuckDB's user defined functions (UDFs)",
   "visualizacoes": 2261
  },
  "E_hox7iZjOE": {
@@ -1049,6 +1184,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 824,
   "publicado": "18 de abr. de 2022",
+  "titulo": "Manipulação de arquivos e pastas com pathlib - Live de Python #199",
   "visualizacoes": 10383
  },
  "EcmkfVaFypM": {
@@ -1057,6 +1193,7 @@
   "curtidas": 379,
   "motivo": "o assunto não mudou, e os mais novos que achei tinham menos público",
   "publicado": "16 de nov. de 2019",
+  "titulo": "PROMISES E ASYNC/AWAIT NO JAVASCRIPT- DANIEL BONIFACIO",
   "visualizacoes": 3969
  },
  "EgLE5HwRy_M": {
@@ -1065,6 +1202,7 @@
   "curtidas": 2786,
   "motivo": "o algoritmo é o mesmo há décadas, e o vídeo é muito aprovado",
   "publicado": "12 de dez. de 2019",
+  "titulo": "Como implementar BUSCA BINÁRIA? *Você deveria aprender isso!* | Algoritmos #10",
   "visualizacoes": 32763
  },
  "EvgdirLeYaQ": {
@@ -1080,6 +1218,7 @@
   "canal": "LABS",
   "curtidas": 15593,
   "publicado": "30 de jul. de 2026",
+  "titulo": "Agentes de IA em 18 minutos (O que 95% não entendem)",
   "visualizacoes": 546511
  },
  "F2HFRKKdyz4": {
@@ -1087,6 +1226,7 @@
   "canal": "Wallace Camargo",
   "curtidas": 120,
   "publicado": "12 de dez. de 2024",
+  "titulo": "O que é Data Quality? na teoria e na prática... Com ferramenta SODA",
   "visualizacoes": 1749
  },
  "F9DvpHK3Kec": {
@@ -1095,6 +1235,7 @@
   "curtidas": 184,
   "idioma": "en",
   "publicado": "29 de ago. de 2022",
+  "titulo": "MetPy Mondays #247 - Change Point Detection with Ruptures",
   "visualizacoes": 9083
  },
  "FJRUXEP0fFw": {
@@ -1103,6 +1244,7 @@
   "curtidas": 16,
   "idioma": "en",
   "publicado": "7 de mai. de 2025",
+  "titulo": "Stop Leaking Secrets! How to Use Gitleaks to Secure Your Git Repos (Step-by-Step Guide)",
   "visualizacoes": 1018
  },
  "FJi23G380b4": {
@@ -1110,6 +1252,7 @@
   "canal": "IA Expert Academy",
   "curtidas": 70,
   "publicado": "17 de fev. de 2022",
+  "titulo": "Amostragem estratificada na prática com Python",
   "visualizacoes": 2453
  },
  "FTne3iQjho0": {
@@ -1118,6 +1261,7 @@
   "curtidas": 67,
   "motivo": "o assunto não mudou, e não achei um mais novo em português",
   "publicado": "21 de abr. de 2021",
+  "titulo": "Correlação espúria - definição e exemplos",
   "visualizacoes": 1908
  },
  "FYzGUkm6Prs": {
@@ -1126,6 +1270,7 @@
   "curtidas": 804,
   "motivo": "o assunto não mudou, e foi o mais visto entre os que consegui conferir em português",
   "publicado": "29 de jan. de 2020",
+  "titulo": "Média, Mediana, Moda, Variância e Desvio-Padrão - ESTATÍSTICA",
   "visualizacoes": 16203
  },
  "FjQvONjoBfc": {
@@ -1133,6 +1278,7 @@
   "canal": "DADOS BR",
   "curtidas": 611,
   "publicado": "30 de ago. de 2022",
+  "titulo": "VOCÊ CONHECE DBT? VAMOS FALAR SOBRE \"DATA BUILD TOOL\" [ dados br ]",
   "visualizacoes": 12230
  },
  "G0B5efppZWk": {
@@ -1140,6 +1286,7 @@
   "canal": "Filipe Almeida",
   "curtidas": 73,
   "publicado": "22 de out. de 2025",
+  "titulo": "FreeTier da AWS sem cartão de crédito? É isso mesmo? $200 doletas em crédito!",
   "visualizacoes": 2604
  },
  "GSXHpTKSONA": {
@@ -1147,6 +1294,7 @@
   "canal": "Lan Code",
   "curtidas": 160,
   "publicado": "1 de out. de 2024",
+  "titulo": "CORES, BARRAS DE PROGRESSO E TABELAS - PERSONALIZANDO O TERMINAL DO PYTHON",
   "visualizacoes": 1775
  },
  "GZGPf1LrLdg": {
@@ -1154,6 +1302,7 @@
   "canal": "Bóson Treinamentos",
   "curtidas": 951,
   "publicado": "27 de mar. de 2024",
+  "titulo": "Introdução a bancos de dados SQLite com Python e módulo sqlite3",
   "visualizacoes": 15319
  },
  "GcU2vxYrA3g": {
@@ -1162,6 +1311,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "14 de jul. de 2026",
+  "titulo": "Idempotent Data Pipelines | Building Reliable & Fault-Tolerant Data Workflows | Uplatz",
   "visualizacoes": 437
  },
  "GdZYI1VQRBo": {
@@ -1169,6 +1319,7 @@
   "canal": "Maria Lazara",
   "curtidas": 213,
   "publicado": "5 de out. de 2025",
+  "titulo": "#7 Linux do Zero para DevOps: Permissões Linux - chmod Explicado na Prática",
   "visualizacoes": 1924
  },
  "GkMJJkWRgBQ": {
@@ -1176,6 +1327,7 @@
   "canal": "Fabricio Veronez",
   "curtidas": 706,
   "publicado": "24 de mar. de 2022",
+  "titulo": "Docker do zero ao compose: Parte 01",
   "visualizacoes": 10216
  },
  "GrhPqpTThD8": {
@@ -1184,6 +1336,7 @@
   "curtidas": 20,
   "idioma": "en",
   "publicado": "11 de out. de 2024",
+  "titulo": "GeoPython 2024: DuckDB Spatial Supercharged Geospatial SQL!",
   "visualizacoes": 715
  },
  "GvF8hlqaR-c": {
@@ -1191,6 +1344,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 604,
   "publicado": "25 de mar. de 2024",
+  "titulo": "Métricas de observabilidade com OpenTelemetry e Prometheus | Live de Python #263",
   "visualizacoes": 9062
  },
  "H8JjhiVGOlg": {
@@ -1199,6 +1353,7 @@
   "curtidas": 197,
   "idioma": "en",
   "publicado": "14 de jun. de 2022",
+  "titulo": "Airflow on Kubernetes: Running on and using k8s",
   "visualizacoes": 18431
  },
  "HAVs5GhwxtE": {
@@ -1207,6 +1362,7 @@
   "curtidas": 185,
   "idioma": "en",
   "publicado": "25 de out. de 2022",
+  "titulo": "How to Set up and Use NVDA to read a Website for Accessibility Testing",
   "visualizacoes": 17529
  },
  "HDyFjn_V0Hs": {
@@ -1215,6 +1371,7 @@
   "curtidas": 12,
   "idioma": "en",
   "publicado": "10 de jan. de 2024",
+  "titulo": "Leveraging Python Standard Library via WebAssembly",
   "visualizacoes": 378
  },
  "HPqnyOMCp8c": {
@@ -1223,6 +1380,7 @@
   "curtidas": 226,
   "motivo": "a conta é a mesma, e é na prática e em português",
   "publicado": "5 de abr. de 2021",
+  "titulo": "Regressão Logística - Classificação na prática em Python",
   "visualizacoes": 4379
  },
  "H_SjVyKNXHE": {
@@ -1231,6 +1389,7 @@
   "curtidas": 488,
   "idioma": "en",
   "publicado": "14 de mai. de 2023",
+  "titulo": "UX Research: Asking The Right User Interview Questions",
   "visualizacoes": 14858
  },
  "HkScZkxHIns": {
@@ -1239,6 +1398,7 @@
   "curtidas": 188,
   "idioma": "en",
   "publicado": "17 de fev. de 2026",
+  "titulo": "Databricks Lakeflow Declarative Pipelines Demo with SQL, Pyspark, DQ and E2E ETL",
   "visualizacoes": 14415
  },
  "HlVOQ5eMUf8": {
@@ -1246,6 +1406,7 @@
   "canal": "Marcus Vinícius Augusto",
   "curtidas": 191,
   "publicado": "22 de mar. de 2024",
+  "titulo": "AWS Glue ETL | Tutorial for Beginners | na prática - em português do Brasil",
   "visualizacoes": 4793
  },
  "HuAc85cLRx0": {
@@ -1253,6 +1414,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 826,
   "publicado": "11 de jun. de 2025",
+  "titulo": "Ambiente Python Moderno 2025: UV, Ruff, Pyright, pyproject.toml e VS Code",
   "visualizacoes": 14236
  },
  "I8cDieBWXQc": {
@@ -1260,6 +1422,7 @@
   "canal": "runCode",
   "curtidas": 39,
   "publicado": "31 de jul. de 2024",
+  "titulo": "Import e export em JavaScript",
   "visualizacoes": 405
  },
  "IHMOu_KEW-0": {
@@ -1267,6 +1430,7 @@
   "canal": "Manual do Dev",
   "curtidas": 2262,
   "publicado": "31 de jan. de 2023",
+  "titulo": "Escreva HTML como um profissional | HTML semântico na prática #html #html5",
   "visualizacoes": 26137
  },
  "IIhXKoomoNY": {
@@ -1275,6 +1439,7 @@
   "curtidas": 129,
   "idioma": "en",
   "publicado": "2 de jan. de 2026",
+  "titulo": "Polling vs Server-Sent Events (SSE) vs WebSockets | System Design with Microsoft SWE",
   "visualizacoes": 4663
  },
  "ILOkvleGrew": {
@@ -1282,6 +1447,7 @@
   "canal": "4MDG | Saneamento de Cadastro e MDM",
   "curtidas": 9,
   "publicado": "21 de set. de 2026",
+  "titulo": "O que é catálogo de dados? Do básico ao avançado (com DataHub, Collibra, Alation e Atlan)",
   "visualizacoes": 169
  },
  "IcCHLLEtiHM": {
@@ -1290,6 +1456,7 @@
   "curtidas": 52,
   "idioma": "en",
   "publicado": "28 de fev. de 2025",
+  "titulo": "3. How to Set Up ESLint 9 with Prettier in Node.js (Flat Config + VS Code Auto-Format)",
   "visualizacoes": 3792
  },
  "IdTHaCo8gKY": {
@@ -1298,6 +1465,7 @@
   "curtidas": 42,
   "idioma": "en",
   "publicado": "6 de dez. de 2024",
+  "titulo": "How to design and implement extensible software with plugins with Simon Willison",
   "visualizacoes": 1269
  },
  "IeyO3TnHcaw": {
@@ -1305,6 +1473,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 1991,
   "publicado": "19 de dez. de 2025",
+  "titulo": "Docker: seu guia definitivo do iniciante ao avançado!",
   "visualizacoes": 32393
  },
  "It_e4kASZ0U": {
@@ -1312,6 +1481,7 @@
   "canal": "Palestrante Monaco",
   "curtidas": 11,
   "publicado": "13 de jul. de 2026",
+  "titulo": "📝 Plano de Continuidade: RPO e RTO Explicados na Prática (ISO 22301)",
   "visualizacoes": 349
  },
  "Iv6pcRV2kZs": {
@@ -1319,6 +1489,7 @@
   "canal": "O Mestre dos Dados",
   "curtidas": 20,
   "publicado": "9 de mai. de 2025",
+  "titulo": "Upsert no PostgreSQL",
   "visualizacoes": 264
  },
  "J2mkbDb8b4k": {
@@ -1328,6 +1499,7 @@
   "idioma": "en",
   "motivo": "os primeiros passos do MapLibre são os mesmos",
   "publicado": "20 de set. de 2021",
+  "titulo": "MapLibre | Map with a marker using JavaScript #1",
   "visualizacoes": 38209
  },
  "J3V4x5QtFus": {
@@ -1336,6 +1508,7 @@
   "curtidas": 236,
   "idioma": "en",
   "publicado": "3 de out. de 2024",
+  "titulo": "Understanding STRIDE: An Easy Guide to Threat Modeling",
   "visualizacoes": 16934
  },
  "J8G-5SOQzLE": {
@@ -1343,6 +1516,7 @@
   "canal": "Data Engineer Help",
   "curtidas": 44,
   "publicado": "23 de set. de 2024",
+  "titulo": "Instalação do dbt Core Simplificada: Tudo o que Você Precisa Saber!",
   "visualizacoes": 1338
  },
  "JGl_hKBBZCs": {
@@ -1350,6 +1524,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 281,
   "publicado": "15 de set. de 2025",
+  "titulo": "Arquitetura de MicroKernel / Sistema de plugins com Pluggy | Live de Python #297",
   "visualizacoes": 2890
  },
  "JGvORkwzo4I": {
@@ -1358,6 +1533,7 @@
   "curtidas": 157,
   "idioma": "en",
   "publicado": "18 de mar. de 2022",
+  "titulo": "Anomaly detection with Isolation Forest Crash Course",
   "visualizacoes": 7606
  },
  "JO_0e9mPofY": {
@@ -1367,6 +1543,7 @@
   "idioma": "en",
   "motivo": "a notação não mudou, e é uma das explicações mais vistas do assunto",
   "publicado": "5 de jul. de 2019",
+  "titulo": "Extended Backus-Naur Form (EBNF)",
   "visualizacoes": 54076
  },
  "JQTaWPEE80w": {
@@ -1374,6 +1551,7 @@
   "canal": "Fabricio Veronez",
   "curtidas": 381,
   "publicado": "9 de nov. de 2023",
+  "titulo": "Aprenda de vez SLI, SLO e SLA",
   "visualizacoes": 4517
  },
  "JiAYv4UgyJ0": {
@@ -1381,6 +1559,7 @@
   "canal": "Dev Jonatas",
   "curtidas": 43,
   "publicado": "22 de nov. de 2024",
+  "titulo": "Mash te ensina um dos CONCEITOS mais IMPORTANTES de RUST",
   "visualizacoes": 385
  },
  "Ju2J9cYzKSA": {
@@ -1388,6 +1567,7 @@
   "canal": "Programador Aventureiro",
   "curtidas": 182,
   "publicado": "1 de out. de 2024",
+  "titulo": "Expressões Regulares tutorial completo para iniciantes - Regex no Python",
   "visualizacoes": 3376
  },
  "JuWuYfl6_18": {
@@ -1396,6 +1576,7 @@
   "curtidas": 208,
   "idioma": "en",
   "publicado": "27 de out. de 2023",
+  "titulo": "Mastering AWS Glue Unit Testing for PySpark Jobs with Pytest",
   "visualizacoes": 10286
  },
  "K11v9gVGwIY": {
@@ -1403,6 +1584,7 @@
   "canal": "Adriano Torres",
   "curtidas": 9,
   "publicado": "16 de out. de 2026",
+  "titulo": "Não Use a AWS Antes de Ver Este Vídeo: Como Criar um Budget e Evitar Susto na Fatura",
   "visualizacoes": 231
  },
  "K3ZP1gAY7lg": {
@@ -1410,6 +1592,7 @@
   "canal": "Shaulin",
   "curtidas": 2237,
   "publicado": "26 de mai. de 2024",
+  "titulo": "SQL INJECTION - O que é? Como prevenir?",
   "visualizacoes": 24260
  },
  "KG1S5UOc25g": {
@@ -1417,6 +1600,7 @@
   "canal": "iLucianoDev",
   "curtidas": 7,
   "publicado": "11 de set. de 2025",
+  "titulo": "CSV, JSON ou Parquet. A escolha que muda custo e performance",
   "visualizacoes": 254
  },
  "KGsXL1subjw": {
@@ -1424,6 +1608,7 @@
   "canal": "Seu Nicolau",
   "curtidas": 81,
   "publicado": "17 de set. de 2025",
+  "titulo": "Como Usar o Terminal: Comandos Básicos no Windows, Linux e Mac | Tutorial para Iniciantes",
   "visualizacoes": 1534
  },
  "KJv1bZ6-gSY": {
@@ -1431,6 +1616,7 @@
   "canal": "Jornada de Dados - Luciano Vasconcelos",
   "curtidas": 478,
   "publicado": "7 de out. de 2025",
+  "titulo": "O novo Databricks Free Edition chegou! Veja como usar na prática",
   "visualizacoes": 13636
  },
  "KKlLRN58Dhw": {
@@ -1439,6 +1625,7 @@
   "curtidas": 1288,
   "idioma": "en",
   "publicado": "11 de out. de 2026",
+  "titulo": "Stop Choosing JWT by Default! Sessions vs JWT vs OAuth Explained",
   "visualizacoes": 69049
  },
  "KNcFTirghdY": {
@@ -1446,6 +1633,7 @@
   "canal": "DevClub PRO",
   "curtidas": 124,
   "publicado": "15 de ago. de 2024",
+  "titulo": "Como Escrever Testes Unitários Com Vitest Em 2024",
   "visualizacoes": 2473
  },
  "Kd9_60NC2mY": {
@@ -1454,6 +1642,7 @@
   "curtidas": 271,
   "idioma": "en",
   "publicado": "13 de set. de 2023",
+  "titulo": "Amazon Redshift Serverless DEMO | Intro to AWS Redshift Serverless| How to setup Redshift Serverless",
   "visualizacoes": 31851
  },
  "KdQa4Rd6K1A": {
@@ -1461,6 +1650,7 @@
   "canal": "Alura",
   "curtidas": 291,
   "publicado": "13 de dez. de 2022",
+  "titulo": "useState: aprenda o React Hook neste TUTORIAL | #AluraMais",
   "visualizacoes": 6534
  },
  "KnIgbQUo2gg": {
@@ -1469,6 +1659,7 @@
   "curtidas": 8,
   "idioma": "en",
   "publicado": "25 de abr. de 2026",
+  "titulo": "How to Control Data Quality with Lakeflow Spark Declarative Pipelines",
   "visualizacoes": 361
  },
  "Krw-p4dPM3I": {
@@ -1476,6 +1667,7 @@
   "canal": "Coding Night",
   "curtidas": 24,
   "publicado": "6 de jan. de 2025",
+  "titulo": "Observabilidade e Monitoramento de Aplicações com OpenTelemetry + stack Grafana",
   "visualizacoes": 331
  },
  "L5X1NlUvfbc": {
@@ -1484,6 +1676,7 @@
   "curtidas": 153,
   "idioma": "en",
   "publicado": "19 de fev. de 2025",
+  "titulo": "How to Use dbt for Data Quality Testing and Validation! dbt Data Quality Testing for Beginners!",
   "visualizacoes": 8929
  },
  "LFJgINZOf6s": {
@@ -1491,6 +1684,7 @@
   "canal": "bernas_dev",
   "curtidas": 462,
   "publicado": "26 de dez. de 2025",
+  "titulo": "Idempotência: Seu backend está preparado para chamadas duplicadas? #api",
   "visualizacoes": 5175
  },
  "LRr-ja8_Wjs": {
@@ -1499,6 +1693,7 @@
   "curtidas": 36,
   "idioma": "en",
   "publicado": "5 de abr. de 2022",
+  "titulo": "OpenLineage and Airflow: A Deeper Dive",
   "visualizacoes": 2562
  },
  "LeAEMvHEx4o": {
@@ -1506,6 +1701,7 @@
   "canal": "Stack Mobile",
   "curtidas": 3251,
   "publicado": "21 de jul. de 2026",
+  "titulo": "Curso Completo de Git e GitHub - Do Zero ao Avançado",
   "visualizacoes": 62796
  },
  "LepslIb2me0": {
@@ -1514,6 +1710,7 @@
   "curtidas": 390,
   "idioma": "en",
   "publicado": "19 de out. de 2026",
+  "titulo": "Kubernetes Networking: NodePort, LoadBalancer, Ingress, or Gateway API?",
   "visualizacoes": 23008
  },
  "Lf1cF4khiUA": {
@@ -1521,6 +1718,7 @@
   "canal": "Hashtag Dev",
   "curtidas": 239,
   "publicado": "22 de set. de 2025",
+  "titulo": "API REST na Prática — O Que É e Como Funciona? (Explicado com Projeto!)",
   "visualizacoes": 3774
  },
  "LrhCK0bJs00": {
@@ -1529,6 +1727,7 @@
   "curtidas": 4,
   "idioma": "en",
   "publicado": "17 de nov. de 2026",
+  "titulo": "Kafka Topics, Partitions & Offsets Explained (Beginner)",
   "visualizacoes": 575
  },
  "Lw3bDBVjZMo": {
@@ -1536,6 +1735,7 @@
   "canal": "Locaweb",
   "curtidas": 134,
   "publicado": "7 de nov. de 2023",
+  "titulo": "DDD: o que é e como utilizar o Domain-Driven Design | Locaweb",
   "visualizacoes": 7300
  },
  "M3woUHTwQ9k": {
@@ -1543,6 +1743,7 @@
   "canal": "analogic",
   "curtidas": 8,
   "publicado": "23 de dez. de 2026",
+  "titulo": "O que é MCP? Crie seu primeiro servidor em Python para Agentes de IA",
   "visualizacoes": 1356
  },
  "M81pfi64eeM": {
@@ -1551,6 +1752,7 @@
   "curtidas": 3122,
   "idioma": "en",
   "publicado": "27 de out. de 2025",
+  "titulo": "Python Pydantic Tutorial: Complete Data Validation Course (Used by FastAPI)",
   "visualizacoes": 111203
  },
  "MA7ONTjNTeM": {
@@ -1559,6 +1761,7 @@
   "curtidas": 164,
   "motivo": "um dos poucos em português feitos passo a passo; hoje o comando é \"docker compose\", sem o hífen",
   "publicado": "23 de mar. de 2020",
+  "titulo": "Docker-Compose na prática",
   "visualizacoes": 2076
  },
  "MBpyouQtY_M": {
@@ -1567,6 +1770,7 @@
   "curtidas": 85,
   "idioma": "en",
   "publicado": "6 de set. de 2022",
+  "titulo": "GitHub Actions - Reusable workflows - Matrix Strategies",
   "visualizacoes": 5597
  },
  "MDADbtNLLnI": {
@@ -1575,6 +1779,7 @@
   "curtidas": 620,
   "motivo": "o grep continua igual, e este é bem aprovado: 620 curtidas em 8 mil visualizações",
   "publicado": "18 de jun. de 2020",
+  "titulo": "Aprendendo de verdade a usar o GREP no Linux",
   "visualizacoes": 8696
  },
  "MGGGgrtlu4o": {
@@ -1583,6 +1788,7 @@
   "curtidas": 697,
   "motivo": "conjuntos funcionam do mesmo jeito, e não achei um mais novo em português tão completo",
   "publicado": "26 de jun. de 2019",
+  "titulo": "Sets em Python (Conjuntos) - Aula 22",
   "visualizacoes": 12435
  },
  "MGhHHuD07Io": {
@@ -1590,6 +1796,7 @@
   "canal": "DATA DT",
   "curtidas": 65,
   "publicado": "14 de out. de 2024",
+  "titulo": "Entendendo os Tipos de Joins no SQL: Inner Join, Left Join, Right Join e Full Outer Join",
   "visualizacoes": 8072
  },
  "MOkm__T2jUg": {
@@ -1598,6 +1805,7 @@
   "curtidas": 356,
   "idioma": "en",
   "publicado": "19 de out. de 2022",
+  "titulo": "Hyperloglog  Explained | Counting things at scale.",
   "visualizacoes": 21135
  },
  "MVEAOfHmocA": {
@@ -1605,6 +1813,7 @@
   "canal": "CodandoTV",
   "curtidas": 38,
   "publicado": "29 de jul. de 2025",
+  "titulo": "Crie sua Documentação com MkDocs (Passo a Passo)",
   "visualizacoes": 1155
  },
  "MbI4eMQ0ycg": {
@@ -1613,6 +1822,7 @@
   "curtidas": 41,
   "idioma": "en",
   "publicado": "17 de jul. de 2022",
+  "titulo": "Speed Up Python With Rust",
   "visualizacoes": 1493
  },
  "McB108-FExg": {
@@ -1621,6 +1831,7 @@
   "curtidas": 25,
   "idioma": "en",
   "publicado": "22 de jul. de 2026",
+  "titulo": "WebAssembly 3.0: It's Not Just for Browsers Anymore",
   "visualizacoes": 1634
  },
  "MjQCvJmc31A": {
@@ -1629,6 +1840,7 @@
   "curtidas": 2104,
   "motivo": "é uma segunda opção, longa e a mais vista em português sobre pytest nesta lista",
   "publicado": "7 de jun. de 2021",
+  "titulo": "Pytest: Uma introdução - Live de Python #167",
   "visualizacoes": 34372
  },
  "Mpa30aWK5YE": {
@@ -1636,6 +1848,7 @@
   "canal": "Priscilla de Araujo",
   "curtidas": 116,
   "publicado": "16 de fev. de 2022",
+  "titulo": "Smoke Test: Aprenda a Realizar Testes Iniciais para Garantir a Estabilidade do Sistema!",
   "visualizacoes": 1463
  },
  "N2URwj2fbZg": {
@@ -1643,6 +1856,7 @@
   "canal": "BIX Tecnologia",
   "curtidas": 97,
   "publicado": "13 de ago. de 2025",
+  "titulo": "Tutorial: Do zero ao App com Streamlit | Semana de Dados 2025",
   "visualizacoes": 917
  },
  "N2zi2B0Fftw": {
@@ -1651,6 +1865,7 @@
   "curtidas": 38,
   "idioma": "en",
   "publicado": "26 de out. de 2026",
+  "titulo": "Build a Production-Ready Databricks Lakeflow Job | End-to-End Workflow",
   "visualizacoes": 3291
  },
  "NByH-cau97A": {
@@ -1659,6 +1874,7 @@
   "curtidas": 26,
   "idioma": "en",
   "publicado": "13 de dez. de 2025",
+  "titulo": "Retry Strategies: Exponential Backoff & Jitter Explained",
   "visualizacoes": 2403
  },
  "NLz027OCkIU": {
@@ -1666,6 +1882,7 @@
   "canal": "Prof. Gustavo Leitão",
   "curtidas": 151,
   "publicado": "22 de out. de 2024",
+  "titulo": "Aprenda como Criar e Configurar Helm Charts Personalizados no Kubernetes",
   "visualizacoes": 2228
  },
  "NVKujPxwSBA": {
@@ -1674,6 +1891,7 @@
   "curtidas": 268,
   "idioma": "en",
   "publicado": "30 de mar. de 2023",
+  "titulo": "Apache Arrow DataFusion Architecture Part 1",
   "visualizacoes": 11201
  },
  "Nf3PXc3GVaI": {
@@ -1681,6 +1899,7 @@
   "canal": "Ronan Vico",
   "curtidas": 259,
   "publicado": "8 de ago. de 2023",
+  "titulo": "COMO LIDAR COM NULL E COMO USAR ISNULL , NULLIF E COALESCE ENTENDA DE VEZ NO SQL",
   "visualizacoes": 4834
  },
  "NpfwjtYfNTM": {
@@ -1688,6 +1907,7 @@
   "canal": "Landerson Gomes",
   "curtidas": 32,
   "publicado": "14 de set. de 2026",
+  "titulo": "O que é TDD? Entenda a Teoria do Desenvolvimento Guiado por Testes (Minicurso)",
   "visualizacoes": 471
  },
  "NvBVE1zmVIE": {
@@ -1695,6 +1915,7 @@
   "canal": "Lucas Souza Dev",
   "curtidas": 311,
   "publicado": "14 de jul. de 2025",
+  "titulo": "Curso base de React 2025: #06 - Por que componentes são a coisa mais incrível já invetada?",
   "visualizacoes": 3172
  },
  "NylaWi4qkYM": {
@@ -1702,6 +1923,7 @@
   "canal": "Igor Keven tech",
   "curtidas": 13,
   "publicado": "3 de dez. de 2024",
+  "titulo": "Python no html com o jinja2",
   "visualizacoes": 587
  },
  "O-NQUP4kqGU": {
@@ -1709,6 +1931,7 @@
   "canal": "Companhia de Estágios",
   "curtidas": 543,
   "publicado": "13 de set. de 2023",
+  "titulo": "Metodologia STAR - O que é e Como usar para Conquistar uma Vaga | Companhia de Estágios",
   "visualizacoes": 14716
  },
  "O7jXn04UTGA": {
@@ -1716,6 +1939,7 @@
   "canal": "Doug Lazarini",
   "curtidas": 848,
   "publicado": "14 de jun. de 2024",
+  "titulo": "Wireframe no Figma - SIMPLES e Muito Útil para UX Design",
   "visualizacoes": 16326
  },
  "OIRdStmrfX4": {
@@ -1724,6 +1948,7 @@
   "curtidas": 219,
   "idioma": "en",
   "publicado": "20 de mai. de 2025",
+  "titulo": "Amazon S3 Tables – Fully managed Apache Iceberg tables optimized for analytics workloads",
   "visualizacoes": 10500
  },
  "ONSCQWLD9d0": {
@@ -1732,6 +1957,7 @@
   "curtidas": 2329,
   "idioma": "en",
   "publicado": "5 de ago. de 2026",
+  "titulo": "Every engineer should know this.. (Expand-Contract Pattern)",
   "visualizacoes": 53019
  },
  "OOxL-r1L334": {
@@ -1740,6 +1966,7 @@
   "curtidas": 197,
   "idioma": "en",
   "publicado": "14 de jun. de 2022",
+  "titulo": "How to create beautiful documentation? | Material for mkdocs | Crash Course  | #c17hawke",
   "visualizacoes": 12014
  },
  "OQMbePzJSHs": {
@@ -1747,6 +1974,7 @@
   "canal": "leguarino",
   "curtidas": 65,
   "publicado": "28 de fev. de 2024",
+  "titulo": "Lógica de Programação - Aula 02 - Como um programa é executado pelo computador?",
   "visualizacoes": 1134
  },
  "OXEcZGfGtFY": {
@@ -1754,6 +1982,7 @@
   "canal": "A Beleza dos Dados",
   "curtidas": 40,
   "publicado": "26 de jul. de 2025",
+  "titulo": "Como Criar Sua Primeira Tabela Delta no Databricks [Passo a Passo Completo] - Aula 12",
   "visualizacoes": 843
  },
  "OZBOJjgKaBA": {
@@ -1762,6 +1991,7 @@
   "curtidas": 99,
   "idioma": "en",
   "publicado": "12 de dez. de 2026",
+  "titulo": "Tauri 2 Full Course: React + Rust Desktop App, Part 1",
   "visualizacoes": 6265
  },
  "Ofg2WlrSLfs": {
@@ -1770,6 +2000,7 @@
   "curtidas": 289,
   "motivo": "o redirecionamento do terminal continua igual, e não achei um mais novo em português só sobre isso",
   "publicado": "29 de mar. de 2020",
+  "titulo": "Curso de terminal linux - Aula 7: Redirecionamento de entrada e saída",
   "visualizacoes": 3964
  },
  "Og8dQstQcf0": {
@@ -1777,6 +2008,7 @@
   "canal": "Hello Codes",
   "curtidas": 1736,
   "publicado": "21 de nov. de 2025",
+  "titulo": "Lógica da Programação - Curso Completo - 2026",
   "visualizacoes": 36703
  },
  "OowvuMlveds": {
@@ -1785,6 +2017,7 @@
   "curtidas": 19,
   "idioma": "en",
   "publicado": "22 de set. de 2025",
+  "titulo": "DNS rebinding attacks explained",
   "visualizacoes": 281
  },
  "OrL0DEChwpQ": {
@@ -1794,6 +2027,7 @@
   "idioma": "en",
   "motivo": "curto, muito visto, e o Option não mudou",
   "publicado": "9 de mai. de 2021",
+  "titulo": "11. Option",
   "visualizacoes": 11061
  },
  "OtyNfSxpgoI": {
@@ -1802,6 +2036,7 @@
   "curtidas": 696,
   "motivo": "o git stash pop não mudou, e o vídeo é curto e bem aprovado",
   "publicado": "22 de mar. de 2021",
+  "titulo": "Tutorial Git: Como Utilizar o Git Stash e Git Stash Pop",
   "visualizacoes": 9434
  },
  "OvDsVD6nshw": {
@@ -1810,6 +2045,7 @@
   "curtidas": 14,
   "idioma": "en",
   "publicado": "18 de set. de 2026",
+  "titulo": "The Safest Way to Authenticate AWS CLI in 2026 (No Access Keys Needed)",
   "visualizacoes": 1209
  },
  "OyKYVnNeFSE": {
@@ -1817,6 +2053,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 541,
   "publicado": "4 de jul. de 2025",
+  "titulo": "Logging no Python - Curso do básico ao avançado - Aula 1",
   "visualizacoes": 7896
  },
  "P7EUFtjeAmI": {
@@ -1826,6 +2063,7 @@
   "idioma": "en",
   "motivo": "o jeito de ler um plano não mudou, e os mais novos que achei tinham poucas visualizações",
   "publicado": "17 de mar. de 2021",
+  "titulo": "Postgres Explain Explained - How Databases Prepare Optimal Query Plans to Execute SQL",
   "visualizacoes": 35166
  },
  "PGAOqAWuwC0": {
@@ -1833,6 +2071,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 1337,
   "publicado": "13 de abr. de 2022",
+  "titulo": "Como criar logs em Python? - Live de Python #198 [Logging, Loguru, Sentry]",
   "visualizacoes": 16571
  },
  "PM4k_Y3O0Ig": {
@@ -1841,6 +2080,7 @@
   "curtidas": 8,
   "idioma": "en",
   "publicado": "9 de abr. de 2023",
+  "titulo": "pytest fixtures",
   "visualizacoes": 565
  },
  "PR1L9sszeZE": {
@@ -1849,6 +2089,7 @@
   "curtidas": 17,
   "idioma": "en",
   "publicado": "31 de mai. de 2023",
+  "titulo": "Python - Memray",
   "visualizacoes": 2049
  },
  "PX4dEky1pxA": {
@@ -1857,6 +2098,7 @@
   "curtidas": 169,
   "idioma": "en",
   "publicado": "8 de jul. de 2025",
+  "titulo": "49: Build your first real project (Grep) in Rust",
   "visualizacoes": 3683
  },
  "PYTu3PWVR60": {
@@ -1865,6 +2107,7 @@
   "curtidas": 30,
   "idioma": "en",
   "publicado": "14 de jun. de 2022",
+  "titulo": "All About Deferrables",
   "visualizacoes": 1981
  },
  "PeMieu730J4": {
@@ -1873,6 +2116,7 @@
   "curtidas": 15,
   "idioma": "en",
   "publicado": "16 de mai. de 2025",
+  "titulo": "Understanding Open Table Formats: Iceberg, Delta Lake, & Apache Hudi Explained",
   "visualizacoes": 861
  },
  "PfT8_2sKReo": {
@@ -1881,6 +2125,7 @@
   "curtidas": 0,
   "motivo": "uma das poucas aulas em português que montam grafos com a NetworkX, e a biblioteca mudou pouco",
   "publicado": "7 de jan. de 2021",
+  "titulo": "Manipulação de grafos em Python com NetworkX",
   "visualizacoes": 8231
  },
  "PiSTpHNM0T0": {
@@ -1889,6 +2134,7 @@
   "curtidas": 32,
   "idioma": "en",
   "publicado": "29 de jul. de 2022",
+  "titulo": "Generating SBOM's using Syft",
   "visualizacoes": 1980
  },
  "Pigx0gReuT4": {
@@ -1897,6 +2143,7 @@
   "curtidas": 1201,
   "idioma": "en",
   "publicado": "8 de fev. de 2026",
+  "titulo": "AWS Glue Full Course For Beginners (2026 Step-By-Step Guide)",
   "visualizacoes": 85271
  },
  "PkQIREapb9o": {
@@ -1905,6 +2152,7 @@
   "curtidas": 991,
   "idioma": "en",
   "publicado": "28 de jan. de 2026",
+  "titulo": "Pydantic Crash Course - Build Reliable Python & AI Applications",
   "visualizacoes": 41756
  },
  "Plut2QsbzuU": {
@@ -1913,6 +2161,7 @@
   "curtidas": 13,
   "idioma": "en",
   "publicado": "3 de ago. de 2022",
+  "titulo": "Real-World Data Governance: Glossaries, Dictionaries, and Catalogs Result in Data Governance",
   "visualizacoes": 887
  },
  "Q98SSd1rCCQ": {
@@ -1920,6 +2169,7 @@
   "canal": "Alexandre Polselli | Data Universe",
   "curtidas": 335,
   "publicado": "30 de jan. de 2025",
+  "titulo": "Tutorial Pipeline de ETL com AWS Glue + Amazon S3 + Athena",
   "visualizacoes": 8400
  },
  "QEY4BsW1GoA": {
@@ -1927,6 +2177,7 @@
   "canal": "Leonardo Zamariola",
   "curtidas": 229,
   "publicado": "2 de set. de 2025",
+  "titulo": "Transações de Banco de Dados: O Guia Definitivo para Entender o Conceito ACID",
   "visualizacoes": 3242
  },
  "QI6g8-EMg-w": {
@@ -1934,14 +2185,16 @@
   "canal": "Data Engineer Help",
   "curtidas": 360,
   "publicado": "12 de abr. de 2025",
+  "titulo": "DATA LAKE com PYTHON: Como Criar um Data Lake do ZERO com DuckDB e Parquet",
   "visualizacoes": 6366
  },
  "QXwefd3z8IU": {
   "ano": 2024,
-  "canal": "M\\u0026M Tech",
+  "canal": "M&M Tech",
   "curtidas": 36,
   "idioma": "en",
   "publicado": "1 de abr. de 2024",
+  "titulo": "Python Multithreading vs Multiprocessing vs Asyncio Explained in 10 Minutes | Learn Python",
   "visualizacoes": 1371
  },
  "QZ2nyxzZXPY": {
@@ -1949,6 +2202,7 @@
   "canal": "Diolinux",
   "curtidas": 26012,
   "publicado": "27 de dez. de 2022",
+  "titulo": "30 Comandos do Terminal Linux BÁSICOS que você PRECISA SABER para ser um HACKER",
   "visualizacoes": 465412
  },
  "Q_qwwIId1bk": {
@@ -1956,6 +2210,7 @@
   "canal": "Fischer Tech",
   "curtidas": 3,
   "publicado": "27 de abr. de 2025",
+  "titulo": "Algoritmos em Python 10 ordenação topológica - topological sort",
   "visualizacoes": 36
  },
  "Qa0ZgJJjJVI": {
@@ -1964,6 +2219,7 @@
   "curtidas": 79,
   "idioma": "en",
   "publicado": "29 de jun. de 2025",
+  "titulo": "How to contribute to Open Source? Full example on the Kestra GitHub Repo",
   "visualizacoes": 1657
  },
  "QhF_YxmIo3I": {
@@ -1972,6 +2228,7 @@
   "curtidas": 17,
   "idioma": "en",
   "publicado": "7 de dez. de 2024",
+  "titulo": "dbt Artifacts Explained: Everything You Need to Know!",
   "visualizacoes": 1163
  },
  "QmW6_lLaxwU": {
@@ -1980,6 +2237,7 @@
   "curtidas": 406,
   "idioma": "en",
   "publicado": "13 de ago. de 2024",
+  "titulo": "OpenAPI + Zod: Generate The Ultimate TypeScript API Clients Automatically",
   "visualizacoes": 19105
  },
  "Qmj5UQRkL4s": {
@@ -1988,6 +2246,7 @@
   "curtidas": 98,
   "idioma": "en",
   "publicado": "3 de nov. de 2022",
+  "titulo": "Traceback (most recent call last): Python's tracebacks explained",
   "visualizacoes": 16105
  },
  "QsAMgPCuR8s": {
@@ -1996,6 +2255,7 @@
   "curtidas": 3,
   "idioma": "en",
   "publicado": "5 de out. de 2026",
+  "titulo": "Why AI Analytics Needs a Semantic Layer",
   "visualizacoes": 296
  },
  "QuwB_u2gOWg": {
@@ -2004,6 +2264,7 @@
   "curtidas": 22,
   "idioma": "en",
   "publicado": "29 de jul. de 2025",
+  "titulo": "Data Observability: Build confidence in the data life cycle",
   "visualizacoes": 2360
  },
  "R1CYnjGJY-E": {
@@ -2012,6 +2273,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "27 de mai. de 2026",
+  "titulo": "System Design Math That Separates Junior vs Senior Engineers | Back of the Envelop Estimates",
   "visualizacoes": 121
  },
  "R4BIXbfKBtk": {
@@ -2020,6 +2282,7 @@
   "curtidas": 162,
   "idioma": "en",
   "publicado": "18 de ago. de 2022",
+  "titulo": "What Is Apache Arrow? Explained by Matt Topol | Dremio",
   "visualizacoes": 12637
  },
  "RLuh7oHbAjE": {
@@ -2028,6 +2291,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "10 de fev. de 2022",
+  "titulo": "PySpark UDFs - performance considerations by Andrzej Lewcun",
   "visualizacoes": 310
  },
  "RO-G9zb8SHw": {
@@ -2035,6 +2299,7 @@
   "canal": "Fellyph Cintra",
   "curtidas": 100,
   "publicado": "9 de nov. de 2022",
+  "titulo": "Como criar projetos com Vite",
   "visualizacoes": 2843
  },
  "RSOgBXMMrNw": {
@@ -2043,6 +2308,7 @@
   "curtidas": 232,
   "motivo": "o assunto não mudou, e os mais novos que achei tinham poucas visualizações",
   "publicado": "20 de mar. de 2020",
+  "titulo": "Aula 2 - Parte I - Tendência, Sazonalidade e Decomposição",
   "visualizacoes": 8635
  },
  "RXWTvI7kBeU": {
@@ -2050,6 +2316,7 @@
   "canal": "Tagumando",
   "curtidas": 71,
   "publicado": "7 de out. de 2024",
+  "titulo": "HASHLIB: Algoritmos de HASH em PYTHON | Aula sobre Criptografia e Hashing GRÁTIS",
   "visualizacoes": 890
  },
  "ReL1M9m2wqc": {
@@ -2058,6 +2325,7 @@
   "curtidas": 2101,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "25 de ago. de 2020",
+  "titulo": "Debugger JavaScript no Google Chrome DevTools - Aprenda a Debugar",
   "visualizacoes": 31817
  },
  "Rii1VTn3seQ": {
@@ -2066,6 +2334,7 @@
   "curtidas": 162,
   "idioma": "en",
   "publicado": "19 de jul. de 2022",
+  "titulo": "DataFusion and Arrow: Supercharge Your Data Analytical Tool with a Rusty Query Engine",
   "visualizacoes": 7708
  },
  "RnsboRspLZ0": {
@@ -2074,6 +2343,7 @@
   "curtidas": 25,
   "idioma": "en",
   "publicado": "1 de set. de 2026",
+  "titulo": "Complete Polars Tutorial for Data Analytics & Data Science | Complete Beginner Guide",
   "visualizacoes": 1393
  },
  "RoY6Jy_Hl7Y": {
@@ -2081,6 +2351,7 @@
   "canal": "Prof. Gustavo Leitão",
   "curtidas": 48,
   "publicado": "18 de nov. de 2024",
+  "titulo": "Entendendo Persistência no Kubernetes com PVs e PVCs",
   "visualizacoes": 552
  },
  "RpUaZSOtbwY": {
@@ -2088,6 +2359,7 @@
   "canal": "otensor",
   "curtidas": 86,
   "publicado": "1 de out. de 2022",
+  "titulo": "Python - Argumentos via linha de comando para scripts (Parte 1)",
   "visualizacoes": 2709
  },
  "S-jfHOIkltI": {
@@ -2095,6 +2367,7 @@
   "canal": "PalancaCode",
   "curtidas": 18,
   "publicado": "5 de mar. de 2025",
+  "titulo": "Gerenciamento de Modelos com MLflow Models: Do Treinamento ao Deploy!",
   "visualizacoes": 337
  },
  "S9EFegGpQ8E": {
@@ -2102,6 +2375,7 @@
   "canal": "Techt4lks",
   "curtidas": 45,
   "publicado": "18 de jun. de 2026",
+  "titulo": "B-tree, Hash, GIN, GiST: O Guia Completo de Índices no PostgreSQL",
   "visualizacoes": 922
  },
  "SBV5QxoNUkw": {
@@ -2109,6 +2383,7 @@
   "canal": "I love Python",
   "curtidas": 12,
   "publicado": "12 de nov. de 2022",
+  "titulo": "422 - Utilizando Enum em Python",
   "visualizacoes": 400
  },
  "SDPtfY6fWmQ": {
@@ -2117,6 +2392,7 @@
   "curtidas": 48,
   "idioma": "en",
   "publicado": "14 de fev. de 2024",
+  "titulo": "What is SQLGlot ? Quick Start Guide | SQL parser, transpiler, optimizer In Python",
   "visualizacoes": 5469
  },
  "SQ3smAu4KWQ": {
@@ -2125,6 +2401,7 @@
   "curtidas": 90,
   "idioma": "en",
   "publicado": "24 de mai. de 2024",
+  "titulo": "What is Apache Iceberg? | Starburst DevCenter",
   "visualizacoes": 8627
  },
  "StmNhkChgRs": {
@@ -2133,6 +2410,7 @@
   "curtidas": 61,
   "idioma": "en",
   "publicado": "2 de out. de 2024",
+  "titulo": "Databricks - Data Quality - PyDeequ - Introduction",
   "visualizacoes": 3263
  },
  "Sux7iQ4e-jU": {
@@ -2141,6 +2419,7 @@
   "curtidas": 124,
   "idioma": "en",
   "publicado": "28 de set. de 2025",
+  "titulo": "k6 Scenarios & Metrics You Must Know",
   "visualizacoes": 6638
  },
  "SvmFqZ4cD-I": {
@@ -2148,6 +2427,7 @@
   "canal": "Daniel Romero",
   "curtidas": 1120,
   "publicado": "31 de mar. de 2022",
+  "titulo": "Tour prático de Machine Learning com Scikit-Learn",
   "visualizacoes": 19069
  },
  "T17BTNKBeJY": {
@@ -2155,6 +2435,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 2018,
   "publicado": "5 de set. de 2022",
+  "titulo": "Manipulando caminhos, pastas e arquivos no Python com pathlib",
   "visualizacoes": 26299
  },
  "T5JvLbv1IaA": {
@@ -2163,6 +2444,7 @@
   "curtidas": 21,
   "motivo": "os conceitos de metadados não mudaram, e não achei um mais novo em português só sobre eles",
   "publicado": "11 de ago. de 2020",
+  "titulo": "Governança de Dados - Gestão de Metadados",
   "visualizacoes": 379
  },
  "TDOfz3BoKww": {
@@ -2171,6 +2453,7 @@
   "curtidas": 8,
   "idioma": "en",
   "publicado": "6 de jan. de 2025",
+  "titulo": "Airflow Sensors | FileSensor | How to use Sensors, Poke, Reschedule and more",
   "visualizacoes": 825
  },
  "TMfMkgLkeBQ": {
@@ -2178,6 +2461,7 @@
   "canal": "Hashtag Programação",
   "curtidas": 3160,
   "publicado": "29 de dez. de 2025",
+  "titulo": "Tudo de Pandas para Python (DIDÁTICA SUPREMA)",
   "visualizacoes": 70667
  },
  "TOFZQ5wm1UI": {
@@ -2186,6 +2470,7 @@
   "curtidas": 4889,
   "motivo": "as formas normais não mudam, e a aula é bem vista e bem aprovada",
   "publicado": "22 de jun. de 2020",
+  "titulo": "Normalização de Dados em Bancos de Dados (1FN, 2FN, 3FN)",
   "visualizacoes": 100109
  },
  "TQeKvw2FBqU": {
@@ -2194,6 +2479,7 @@
   "curtidas": 51,
   "idioma": "en",
   "publicado": "14 de jan. de 2024",
+  "titulo": "Secure Your Code: Auto-Fix Vulnerabilities with Dependabot (GitHub Tutorial)",
   "visualizacoes": 3502
  },
  "TZN8aYmbLdA": {
@@ -2201,6 +2487,7 @@
   "canal": "Emilio Heinzmann",
   "curtidas": 201,
   "publicado": "26 de out. de 2025",
+  "titulo": "Como começar a contribuir para projetos open source",
   "visualizacoes": 2609
  },
  "TajZVh4heaM": {
@@ -2209,6 +2496,7 @@
   "curtidas": 124,
   "idioma": "en",
   "publicado": "30 de jan. de 2024",
+  "titulo": "Alembic and SQLAlchemy Tutorial: Python Database Migrations",
   "visualizacoes": 9095
  },
  "TsmhRZElPvM": {
@@ -2217,6 +2505,7 @@
   "curtidas": 13007,
   "idioma": "en",
   "publicado": "8 de abr. de 2025",
+  "titulo": "Apache Iceberg: What It Is and Why Everyone’s Talking About It.",
   "visualizacoes": 690852
  },
  "U1ZYTLvTGyo": {
@@ -2225,6 +2514,7 @@
   "curtidas": 430,
   "motivo": "os comandos do kubectl são os mesmos",
   "publicado": "16 de jun. de 2020",
+  "titulo": "KUBERNETES: Conheça os COMANDOS MAIS IMPORTANTES |  kubernetes tutorial | minikube | kubectl",
   "visualizacoes": 7183
  },
  "UCOJWSnKCT0": {
@@ -2233,6 +2523,7 @@
   "curtidas": 1812,
   "motivo": "abrir e gravar arquivos não mudou, e ele é o mais visto que achei em português",
   "publicado": "11 de ago. de 2019",
+  "titulo": "Como criar, ler e escrever arquivos com Python - Aula 33",
   "visualizacoes": 49002
  },
  "UGmenkjGXqM": {
@@ -2241,6 +2532,7 @@
   "curtidas": 74,
   "idioma": "en",
   "publicado": "18 de jul. de 2024",
+  "titulo": "LLM Eval For Text2SQL",
   "visualizacoes": 5714
  },
  "UO4MtRh3abw": {
@@ -2249,6 +2541,7 @@
   "curtidas": 870,
   "motivo": "Big O é matemática, não envelhece, e o vídeo usa Python",
   "publicado": "13 de abr. de 2020",
+  "titulo": "Estrutura de Dados e Algoritmos em Python #02 - Notação Big O",
   "visualizacoes": 19825
  },
  "UeLk1MI6FAg": {
@@ -2256,6 +2549,7 @@
   "canal": "Openin Big Data",
   "curtidas": 73,
   "publicado": "5 de fev. de 2025",
+  "titulo": "🔹 Apache Iceberg: O Segredo dos Data Lakehouses Modernos! 🏔️❄️",
   "visualizacoes": 1814
  },
  "Uy1298rw0wg": {
@@ -2263,6 +2557,7 @@
   "canal": "Aprender Dados | Bernardo Cambruzzi",
   "curtidas": 29,
   "publicado": "12 de jul. de 2026",
+  "titulo": "Como criar sua conta no Databricks Free (sem cartão de crédito) | 2026",
   "visualizacoes": 1772
  },
  "Uym2DHnUEno": {
@@ -2271,6 +2566,7 @@
   "curtidas": 556,
   "idioma": "en",
   "publicado": "14 de jul. de 2023",
+  "titulo": "TUTORIAL: SQLAlchemy 2.0",
   "visualizacoes": 32735
  },
  "Uz8CfV4SkdY": {
@@ -2279,6 +2575,7 @@
   "curtidas": 126,
   "idioma": "en",
   "publicado": "15 de jul. de 2026",
+  "titulo": "How Your AI Agent Gets Hijacked: Prompt Injection Explained",
   "visualizacoes": 3333
  },
  "V0c0qAP7sWk": {
@@ -2287,6 +2584,7 @@
   "curtidas": 241,
   "idioma": "en",
   "publicado": "18 de jul. de 2022",
+  "titulo": "Kafka Delivery Semantics | At-Least-Once, At-Most-Once & Exactly-Once",
   "visualizacoes": 12419
  },
  "VAeRhmpcWEQ": {
@@ -2295,6 +2593,7 @@
   "curtidas": 4743,
   "idioma": "en",
   "publicado": "23 de mar. de 2023",
+  "titulo": "Learn Vite – Frontend Build Tool Course",
   "visualizacoes": 263333
  },
  "VCEJtRAb0JA": {
@@ -2302,6 +2601,7 @@
   "canal": "Ana Takahashi",
   "curtidas": 114,
   "publicado": "3 de nov. de 2022",
+  "titulo": "Escalabilidade com Design Tokens",
   "visualizacoes": 2239
  },
  "VFC0E6Oyj7A": {
@@ -2310,6 +2610,7 @@
   "curtidas": 19,
   "idioma": "en",
   "publicado": "1 de out. de 2023",
+  "titulo": "Airflow Executors: Past, present and future",
   "visualizacoes": 1636
  },
  "VIW-7V_6Jwc": {
@@ -2317,6 +2618,7 @@
   "canal": "vbluuiza e Jornada de Dados",
   "curtidas": 872,
   "publicado": "13 de fev. de 2026",
+  "titulo": "As Perguntas Que Mais ELIMINAM Candidatos Em Vagas de Engenharia de Dados em 2026",
   "visualizacoes": 10221
  },
  "VRPsBvN4hyY": {
@@ -2324,6 +2626,7 @@
   "canal": "Programação Dinâmica",
   "curtidas": 2097,
   "publicado": "7 de abr. de 2022",
+  "titulo": "Como usar GROUP BY, HAVING e CASE em consultas SQL na prática | SQL para Análise de Dados EP.4",
   "visualizacoes": 30730
  },
  "Vlw1R0HSHr0": {
@@ -2332,6 +2635,7 @@
   "curtidas": 142,
   "idioma": "en",
   "publicado": "8 de set. de 2022",
+  "titulo": "Apache Iceberg Tutorial: Copy-on-Write vs Merge-on-Read | Dremio",
   "visualizacoes": 18674
  },
  "Vn-8Iio-GaU": {
@@ -2339,6 +2643,7 @@
   "canal": "LINUXtips",
   "curtidas": 730,
   "publicado": "26 de out. de 2023",
+  "titulo": "ASSINANDO Imagens de CONTAINER com COSIGN: Um Guia Passo a Passo!",
   "visualizacoes": 6239
  },
  "Vw6gLypRKmY": {
@@ -2347,6 +2652,7 @@
   "curtidas": 109575,
   "motivo": "é uma segunda opção, com milhões de visualizações. Os operadores continuam os mesmos",
   "publicado": "7 de jun. de 2017",
+  "titulo": "Curso Python #07 - Operadores Aritméticos",
   "visualizacoes": 2803769
  },
  "W9vUfpe0OPM": {
@@ -2355,6 +2661,7 @@
   "curtidas": 18,
   "idioma": "en",
   "publicado": "19 de jul. de 2025",
+  "titulo": "Everyone Says Python Threads Are Useless — They’re Wrong",
   "visualizacoes": 732
  },
  "WAiscGs8Yr4": {
@@ -2363,6 +2670,7 @@
   "curtidas": 195,
   "idioma": "en",
   "publicado": "8 de nov. de 2025",
+  "titulo": "RAG Chunking: Strategies for Splitting and Structuring Documents",
   "visualizacoes": 11527
  },
  "WGcgiegv0W0": {
@@ -2371,6 +2679,7 @@
   "curtidas": 328,
   "idioma": "en",
   "publicado": "18 de fev. de 2025",
+  "titulo": "Keycloak + Docker Compose: Setup & Authentication Tutorial",
   "visualizacoes": 18684
  },
  "WIRy1Ws47ic": {
@@ -2379,6 +2688,7 @@
   "curtidas": 272,
   "idioma": "en",
   "publicado": "26 de abr. de 2022",
+  "titulo": "Queues in PostgreSQL | Citus Con: An Event for Postgres 2022",
   "visualizacoes": 11863
  },
  "WPYI2CcRX7c": {
@@ -2387,6 +2697,7 @@
   "curtidas": 3608,
   "motivo": "props continuam iguais, e é o mais visto que achei em português. O resto usa um jeito antigo de escrever componentes",
   "publicado": "7 de fev. de 2018",
+  "titulo": "#02 - Tutorial de React.JS Iniciante - Components, Props, State",
   "visualizacoes": 59226
  },
  "WXufalEBaII": {
@@ -2395,6 +2706,7 @@
   "curtidas": 244,
   "motivo": "foi o mais completo que achei em português sobre datas no PostgreSQL, e essas funções não mudaram",
   "publicado": "28 de jan. de 2021",
+  "titulo": "PL-PgSQL (Aula 11) - Manipulação de Datas e Timestamps em PostgreSQL - Dia, Mês, Ano, Hora e Minuto",
   "visualizacoes": 6901
  },
  "W_HppbRhl3g": {
@@ -2402,6 +2714,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 1286,
   "publicado": "24 de set. de 2022",
+  "titulo": "Entenda o Box Model - Curso de HTML e CSS - Aula 9",
   "visualizacoes": 18641
  },
  "Wc6rFK19jKc": {
@@ -2410,6 +2723,7 @@
   "curtidas": 3674,
   "motivo": "estatística básica não muda, e é a aula em português mais vista",
   "publicado": "20 de mar. de 2021",
+  "titulo": "Tudo sobre amostragem aleatória simples ✅ INTRODUÇÃO À ESTATÍSTICA #04",
   "visualizacoes": 94739
  },
  "Wjv2XMFTeXo": {
@@ -2426,6 +2740,7 @@
   "curtidas": 1800,
   "idioma": "en",
   "publicado": "3 de fev. de 2025",
+  "titulo": "Amazon Athena Explained: Querying S3 Data | Step by Step AWS Tutorial for Beginners",
   "visualizacoes": 57962
  },
  "WtW-7uUeJ8Q": {
@@ -2434,6 +2749,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "4 de fev. de 2026",
+  "titulo": "Polars Tutorial 7: LazyFrames & Lazy Evaluation",
   "visualizacoes": 214
  },
  "WvPlUwj2n5k": {
@@ -2441,6 +2757,7 @@
   "canal": "Dev. Odair Michael",
   "curtidas": 219,
   "publicado": "19 de jun. de 2025",
+  "titulo": "TypeScript Tutorial 2025: Aprenda do ZERO passo a passo",
   "visualizacoes": 2768
  },
  "WzQbGuVNr7c": {
@@ -2449,6 +2766,7 @@
   "curtidas": 243,
   "motivo": "as três probes não mudaram, e é o mais completo em português",
   "publicado": "20 de fev. de 2021",
+  "titulo": "Kubernetes - Deixando o Pod mais robusto com Liveness, Readiness e Startup Probes.",
   "visualizacoes": 3453
  },
  "X6Nerb-3_R0": {
@@ -2456,6 +2774,7 @@
   "canal": "Renato Coelho",
   "curtidas": 150,
   "publicado": "2 de mar. de 2025",
+  "titulo": "Evite Problemas! Configure Health Checks no Docker de Forma Simples",
   "visualizacoes": 1602
  },
  "XGtNomRje6o": {
@@ -2463,6 +2782,7 @@
   "canal": "Leandro Hirt",
   "curtidas": 342,
   "publicado": "19 de abr. de 2026",
+  "titulo": "Aprenda Python do Zero Absoluto em 2 Horas (Curso Completo)",
   "visualizacoes": 7255
  },
  "XH034YGs5Pc": {
@@ -2470,6 +2790,7 @@
   "canal": "Emilio Heinzmann",
   "curtidas": 146,
   "publicado": "1 de fev. de 2026",
+  "titulo": "Server Sent Events: comunicação em tempo real entre cliente e servidor",
   "visualizacoes": 1466
  },
  "XIdQ6gO3Anc": {
@@ -2478,6 +2799,7 @@
   "curtidas": 15002,
   "idioma": "en",
   "publicado": "18 de set. de 2023",
+  "titulo": "Pydantic Tutorial • Solving Python's Biggest Problem",
   "visualizacoes": 537699
  },
  "XLiidDU6c_Y": {
@@ -2486,6 +2808,7 @@
   "curtidas": 22,
   "idioma": "en",
   "publicado": "30 de mai. de 2024",
+  "titulo": "Population Stability Index for Monitoring Machine Learning Models",
   "visualizacoes": 2630
  },
  "XQSLcJwlDSI": {
@@ -2494,6 +2817,7 @@
   "curtidas": 135,
   "motivo": "os artigos 12 e 13 da lei são os mesmos, e é o mais claro que achei em português",
   "publicado": "26 de ago. de 2021",
+  "titulo": "Anonimização e Pseudonimização na LGPD. Quando e porque usar. Artigos 12 e 13 LGPD - Vídeo 16",
   "visualizacoes": 1955
  },
  "XXT8GOdnLmY": {
@@ -2501,6 +2825,7 @@
   "canal": "Programação Dinâmica",
   "curtidas": 1795,
   "publicado": "4 de ago. de 2022",
+  "titulo": "O que são subconsultas SQL? Extração de dados com SQL | Subquerys SQL | SQL para Análise de Dados",
   "visualizacoes": 21414
  },
  "Xayg7f2utgk": {
@@ -2509,6 +2834,7 @@
   "curtidas": 2157,
   "motivo": "os doze fatores são os mesmos, e é o mais visto em português",
   "publicado": "7 de dez. de 2020",
+  "titulo": "12 Factor App (Boas práticas para criar uma aplicação SaaS) // Dicionário do Programador",
   "visualizacoes": 29776
  },
  "XeUnuxWgRXQ": {
@@ -2517,6 +2843,7 @@
   "curtidas": 4,
   "idioma": "en",
   "publicado": "17 de ago. de 2026",
+  "titulo": "Kubernetes Requests vs Limits Explained | Stop Production Crashes in 2026",
   "visualizacoes": 242
  },
  "Xje9qY_wKoY": {
@@ -2524,6 +2851,7 @@
   "canal": "Estação da TI",
   "curtidas": 23,
   "publicado": "30 de jun. de 2022",
+  "titulo": "Terraform - Usando o Remote Backend",
   "visualizacoes": 194
  },
  "Xl92re55rYE": {
@@ -2532,6 +2860,7 @@
   "curtidas": 25,
   "idioma": "en",
   "publicado": "9 de set. de 2026",
+  "titulo": "Small File Problem in Data Lakehouse: Apache Iceberg Compaction",
   "visualizacoes": 1072
  },
  "Y6D2XaFV3Cc": {
@@ -2540,6 +2869,7 @@
   "curtidas": 683,
   "idioma": "en",
   "publicado": "25 de out. de 2024",
+  "titulo": "Setup a Python Code Quality CI Pipeline with UV & Ruff",
   "visualizacoes": 14939
  },
  "Y9qp2jr52ZQ": {
@@ -2548,6 +2878,7 @@
   "curtidas": 348,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "2 de abr. de 2020",
+  "titulo": "3 Ferramentas para testar CONTRASTE DE COR na sua interface",
   "visualizacoes": 6605
  },
  "YODPgBadj80": {
@@ -2557,6 +2888,7 @@
   "idioma": "en",
   "motivo": "de quem criou o freeCodeCamp, e escrever bem não envelhece",
   "publicado": "6 de nov. de 2017",
+  "titulo": "How to write technical blog posts - talk by Quincy Larson",
   "visualizacoes": 125500
  },
  "YQAe1Z_R5RE": {
@@ -2564,6 +2896,7 @@
   "canal": "Programador Aventureiro",
   "curtidas": 82,
   "publicado": "11 de out. de 2023",
+  "titulo": "Geradores em Python: Como usar Yield para economizar memória e processamento",
   "visualizacoes": 1142
  },
  "YXpa-2gDJI0": {
@@ -2573,6 +2906,7 @@
   "idioma": "en",
   "motivo": "o comando principal do PyInstaller é o mesmo até hoje",
   "publicado": "19 de dez. de 2020",
+  "titulo": "Convert Python Script to Executable using Pyinstaller w/Anaconda (2020) - Pyinstaller for Beginners",
   "visualizacoes": 17125
  },
  "YZRHqRznO-o": {
@@ -2581,6 +2915,7 @@
   "curtidas": 1349,
   "idioma": "en",
   "publicado": "21 de jan. de 2022",
+  "titulo": "Stream your PostgreSQL changes into Kafka with Debezium",
   "visualizacoes": 85428
  },
  "YaToH3s_-nQ": {
@@ -2589,6 +2924,7 @@
   "curtidas": 264,
   "idioma": "en",
   "publicado": "27 de mar. de 2024",
+  "titulo": "How to Contribute to Open Source for Beginners",
   "visualizacoes": 7300
  },
  "Ye9b_ujTF5Y": {
@@ -2597,6 +2933,7 @@
   "curtidas": 106,
   "idioma": "en",
   "publicado": "24 de jun. de 2025",
+  "titulo": "Postgres Is All You Need for Full Text Search (Seriously)",
   "visualizacoes": 3157
  },
  "Z0nZ9JJvveM": {
@@ -2604,6 +2941,7 @@
   "canal": "Ronaldo Lima Jr.",
   "curtidas": 488,
   "publicado": "13 de set. de 2025",
+  "titulo": "Valor de p explicado de forma simples | Estatística inferencial",
   "visualizacoes": 7638
  },
  "Z2PRb2MD3CI": {
@@ -2612,6 +2950,7 @@
   "curtidas": 74,
   "idioma": "en",
   "publicado": "10 de mai. de 2024",
+  "titulo": "Data Engineering with DuckDb Tutorial | PySpark | SQL | Postgres | Python | ETL Data processing",
   "visualizacoes": 2424
  },
  "ZLtLaOGbhzE": {
@@ -2619,6 +2958,7 @@
   "canal": "Luciano Digiampietri",
   "curtidas": 34,
   "publicado": "21 de fev. de 2024",
+  "titulo": "Grafos - Ordenação Topológica - Algoritmos e Estruturas de Dados II",
   "visualizacoes": 1049
  },
  "ZRkScC57GNo": {
@@ -2626,6 +2966,7 @@
   "canal": "Paulo Cordeiro",
   "curtidas": 8,
   "publicado": "16 de jun. de 2025",
+  "titulo": "Profiling, Catálogo e Linhagem: As 3 Ferramentas que Todo Profissional Precisa saber",
   "visualizacoes": 211
  },
  "ZciuOvxEHnQ": {
@@ -2633,6 +2974,7 @@
   "canal": "Vitor Hugo Dev - DigitalBrickLayer",
   "curtidas": 0,
   "publicado": "13 de out. de 2024",
+  "titulo": "Melhor Estrutura de Pastas para Projetos de Programação !!",
   "visualizacoes": 1020
  },
  "_2ENYAWwqyk": {
@@ -2641,6 +2983,7 @@
   "curtidas": 438,
   "idioma": "en",
   "publicado": "16 de fev. de 2026",
+  "titulo": "Python Rust Extensions: Massively Speed Up Your Code",
   "visualizacoes": 9324
  },
  "_87z5b4szW4": {
@@ -2648,6 +2991,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 1044,
   "publicado": "25 de jun. de 2024",
+  "titulo": "Curso de FastAPI - Banco de Dados com SQLAlchemy e Gerenciando Migrações com Alembic | Aula 04",
   "visualizacoes": 14339
  },
  "_OCzdHtRn28": {
@@ -2656,6 +3000,7 @@
   "curtidas": 213,
   "motivo": "módulos funcionam do mesmo jeito, e é em português",
   "publicado": "10 de out. de 2021",
+  "titulo": "Terraform - Utilizando Módulos Remotos (Registry e Git)",
   "visualizacoes": 2956
  },
  "_TOUyblXlDo": {
@@ -2664,6 +3009,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "2 de set. de 2026",
+  "titulo": "How Kubernetes Horizontal Pod Autoscaler Really Works in 2026",
   "visualizacoes": 627
  },
  "_WGybrbxQ7M": {
@@ -2671,6 +3017,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 52,
   "publicado": "jul. de 2025",
+  "titulo": "JSON e dictConfig: Configuração Profissional do Python Logging - Aula 10",
   "visualizacoes": 583
  },
  "__bLbdFIJD0": {
@@ -2687,6 +3034,7 @@
   "curtidas": 144,
   "idioma": "en",
   "publicado": "22 de set. de 2023",
+  "titulo": "How to query S3 Data From Redshift | AWS Glue Data Catalog",
   "visualizacoes": 10991
  },
  "_fqPjZm1ApI": {
@@ -2695,6 +3043,7 @@
   "curtidas": 27,
   "idioma": "en",
   "publicado": "20 de mai. de 2025",
+  "titulo": "Role-Based Access Control (RBAC) Explained for Beginners | Database Permissions",
   "visualizacoes": 2932
  },
  "_iCVWEeF90I": {
@@ -2703,6 +3052,7 @@
   "curtidas": 10,
   "idioma": "en",
   "publicado": "3 de fev. de 2025",
+  "titulo": "WWDC22: What’s new in notarization for Mac apps | Apple",
   "visualizacoes": 540
  },
  "aA31cVca_hI": {
@@ -2710,6 +3060,7 @@
   "canal": "freeCodeCamp em Português",
   "curtidas": 3921,
   "publicado": "28 de ago. de 2024",
+  "titulo": "Fundamentos de Programação com JavaScript Curso Completo (+8 horas de vídeo)",
   "visualizacoes": 76972
  },
  "aAvL2BTHf60": {
@@ -2718,6 +3069,7 @@
   "curtidas": 904,
   "idioma": "en",
   "publicado": "25 de out. de 2022",
+  "titulo": "Abstract Syntax Tree & Binary Operations  - Programming Language From Scratch",
   "visualizacoes": 42801
  },
  "aDS0tfCfUt0": {
@@ -2725,6 +3077,7 @@
   "canal": "Lan Code",
   "curtidas": 186,
   "publicado": "3 de set. de 2024",
+  "titulo": "DECORADORES! - Modifique Suas Funções Dinamicamente com Python",
   "visualizacoes": 2048
  },
  "aYNTBWJsOTc": {
@@ -2733,6 +3086,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "18 de set. de 2026",
+  "titulo": "Grafana + Prometheus + OpenTelemetry com Docker: observabilidade e monitoramento na prática",
   "visualizacoes": 288
  },
  "alUhB3ht2P4": {
@@ -2741,6 +3095,7 @@
   "curtidas": 32,
   "idioma": "en",
   "publicado": "15 de ago. de 2023",
+  "titulo": "Kolmogorov–Smirnov (KS) Testing",
   "visualizacoes": 1616
  },
  "aw62vDCbUp0": {
@@ -2749,6 +3104,7 @@
   "curtidas": 10,
   "idioma": "en",
   "publicado": "28 de jun. de 2025",
+  "titulo": "Split Your Data BEFORE You Scale!",
   "visualizacoes": 297
  },
  "b1gpbGB058M": {
@@ -2757,6 +3113,7 @@
   "curtidas": 179,
   "idioma": "en",
   "publicado": "27 de dez. de 2022",
+  "titulo": "Deep dive into Airflow Kubernetes Pod Operator vs Executor",
   "visualizacoes": 12337
  },
  "bC_aA3Tshgs": {
@@ -2764,6 +3121,7 @@
   "canal": "Café com Bug",
   "curtidas": 451,
   "publicado": "9 de mar. de 2023",
+  "titulo": "Aprenda a consumir APIs com Python e Streamlit usando a biblioteca Requests",
   "visualizacoes": 7245
  },
  "bDflB17YUNc": {
@@ -2772,6 +3130,7 @@
   "curtidas": 181,
   "idioma": "en",
   "publicado": "19 de out. de 2022",
+  "titulo": "MLflow Crash Course - Model Registry and Model Deployment",
   "visualizacoes": 11990
  },
  "bEVgC7Dcams": {
@@ -2780,6 +3139,7 @@
   "curtidas": 527,
   "idioma": "en",
   "publicado": "22 de jun. de 2024",
+  "titulo": "AWS Glue ETL Job | How to create Glue ETL Job using PySpark | Transform S3 Data using Glue PySpark",
   "visualizacoes": 40119
  },
  "bYfMD0m49_I": {
@@ -2787,6 +3147,7 @@
   "canal": "O Pythonista",
   "curtidas": 30,
   "publicado": "15 de abr. de 2023",
+  "titulo": "Melhorando seus testes com pytest mark parametrize: Como escrever menos código e testar mais casos.",
   "visualizacoes": 187
  },
  "be2OeAE4uI4": {
@@ -2795,6 +3156,7 @@
   "curtidas": 28,
   "idioma": "en",
   "publicado": "19 de ago. de 2025",
+  "titulo": "Why Alert Fatigue is a Major Challenge in Observability (2025 Survey Insights) | Grafana Labs",
   "visualizacoes": 948
  },
  "bsdLF0Z0Bxc": {
@@ -2803,6 +3165,7 @@
   "curtidas": 140,
   "idioma": "en",
   "publicado": "14 de set. de 2026",
+  "titulo": "Stop Manual Deployments: Databricks Asset Bundles Explained",
   "visualizacoes": 10316
  },
  "bwjBqrO4sZs": {
@@ -2811,6 +3174,7 @@
   "curtidas": 7,
   "motivo": "explica em português o que é o certificado, e isso não mudou",
   "publicado": "4 de ago. de 2021",
+  "titulo": "Certificados de Assinatura de Código",
   "visualizacoes": 615
  },
  "c4bCbxPQ23c": {
@@ -2818,6 +3182,7 @@
   "canal": "Desvendando o Código",
   "curtidas": 126,
   "publicado": "18 de fev. de 2026",
+  "titulo": "FastAPI do ZERO: Criando uma API REST com CRUD Completo (Python para Iniciantes)",
   "visualizacoes": 3394
  },
  "c8LBjmFPjM4": {
@@ -2826,6 +3191,7 @@
   "curtidas": 354,
   "idioma": "en",
   "publicado": "22 de out. de 2022",
+  "titulo": "ConfigMaps and Secrets in Kubernetes",
   "visualizacoes": 20236
  },
  "c9AnqCeyxbI": {
@@ -2834,6 +3200,7 @@
   "curtidas": 3991,
   "idioma": "en",
   "publicado": "30 de ago. de 2026",
+  "titulo": "Building AI Agents in Pure Python - Beginner Course",
   "visualizacoes": 298175
  },
  "cHraQ2I0Xgk": {
@@ -2841,6 +3208,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 644,
   "publicado": "30 de mai. de 2022",
+  "titulo": "Profiling, identificando problemas de performance - Live de Python #204",
   "visualizacoes": 7430
  },
  "cOdqm5qTtU8": {
@@ -2849,6 +3217,7 @@
   "curtidas": 27,
   "idioma": "en",
   "publicado": "12 de set. de 2025",
+  "titulo": "🤯 PySpark's Secret: What is Lazy Evaluation? (A Must-Know for Data Engineers)",
   "visualizacoes": 917
  },
  "c_hrvOaZRNo": {
@@ -2857,6 +3226,7 @@
   "curtidas": 895,
   "motivo": "a parte de acessibilidade continua valendo, e é o mais visto que achei em português",
   "publicado": "24 de set. de 2021",
+  "titulo": "Design Systems e Componentes Acessíveis com Stitches e Radix",
   "visualizacoes": 15893
  },
  "crVoFkJq-ik": {
@@ -2864,6 +3234,7 @@
   "canal": "Bits Conceituais",
   "curtidas": 18,
   "publicado": "3 de dez. de 2025",
+  "titulo": "Entenda como os sinais POSIX funcionam no Linux (SIGKILL, SIGINT, SIGTERM)",
   "visualizacoes": 196
  },
  "d6UnOXCo9mg": {
@@ -2872,6 +3243,7 @@
   "curtidas": 20,
   "idioma": "en",
   "publicado": "1 de out. de 2023",
+  "titulo": "(Apache Airflow) Deferrable Operators",
   "visualizacoes": 1616
  },
  "dJyZmwLpxnE": {
@@ -2879,6 +3251,7 @@
   "canal": "Curso em Vídeo",
   "curtidas": 3463,
   "publicado": "12 de jan. de 2026",
+  "titulo": "Python Orientado a Objetos: Criando Classes e Objetos na Prática - Curso Python POO: Aula 04",
   "visualizacoes": 54853
  },
  "dMJKXUFxD0Y": {
@@ -2887,6 +3260,7 @@
   "curtidas": 105,
   "idioma": "en",
   "publicado": "13 de out. de 2022",
+  "titulo": "Tauri With External Binary (Sidecar)",
   "visualizacoes": 7078
  },
  "dMg-VDKmGvc": {
@@ -2894,6 +3268,7 @@
   "canal": "Adriano Torres",
   "curtidas": 15,
   "publicado": "4 de jun. de 2025",
+  "titulo": "Hands On - Acionar a função Lambda do SQS e armazenar a mensagem no bucket S3",
   "visualizacoes": 955
  },
  "dSZ8-Ounnvs": {
@@ -2903,6 +3278,7 @@
   "idioma": "en",
   "motivo": "a arquitetura do Spark continua a mesma, e ele é curto",
   "publicado": "7 de nov. de 2021",
+  "titulo": "01 - Spark Architecture Basics in 6 mins",
   "visualizacoes": 736
  },
  "dX6p-EwnkP4": {
@@ -2911,6 +3287,7 @@
   "curtidas": 633,
   "idioma": "en",
   "publicado": "20 de jun. de 2025",
+  "titulo": "Write your first DAG in Airflow 3 for beginners",
   "visualizacoes": 23357
  },
  "deprLB_y6Ho": {
@@ -2918,6 +3295,7 @@
   "canal": "Código Fonte TV",
   "curtidas": 5745,
   "publicado": "12 de ago. de 2025",
+  "titulo": "MCP - Model Context Protocol (O USB das IAs) // Dicionário do Programador",
   "visualizacoes": 84810
  },
  "dryNwWvSd4M": {
@@ -2926,6 +3304,7 @@
   "curtidas": 2723,
   "idioma": "en",
   "publicado": "29 de mar. de 2024",
+  "titulo": "Protocols vs ABCs in Python - When to Use Which One?",
   "visualizacoes": 95600
  },
  "duKjae7uOe4": {
@@ -2934,6 +3313,7 @@
   "curtidas": 3,
   "idioma": "en",
   "publicado": "12 de set. de 2026",
+  "titulo": "RESTful Pagination: Cursor vs Offset",
   "visualizacoes": 127
  },
  "e0xJbH3sEz4": {
@@ -2941,6 +3321,7 @@
   "canal": "aulasdev",
   "curtidas": 4,
   "publicado": "26 de out. de 2026",
+  "titulo": "0,1 + 0,2 = 0,30000000004? Por que o Python erra a conta",
   "visualizacoes": 285
  },
  "eDHQ2d1wqD4": {
@@ -2949,6 +3330,7 @@
   "curtidas": 114,
   "idioma": "en",
   "publicado": "14 de mar. de 2023",
+  "titulo": "How to easily test your Airflow DAGs with the new dag.test() function",
   "visualizacoes": 10344
  },
  "eIkNcP8KMfM": {
@@ -2956,6 +3338,7 @@
   "canal": "datalib - Banco, Ciência e Engenharia de Dados, IA",
   "curtidas": 5,
   "publicado": "21 de nov. de 2024",
+  "titulo": "OPERADORES DE CONJUNTO EM SQL - COMO USAR O UNION, INTERSECT E MINUS (NOT IN)",
   "visualizacoes": 199
  },
  "eXVlK2PzE1k": {
@@ -2964,6 +3347,7 @@
   "curtidas": 336,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "29 de jun. de 2020",
+  "titulo": "TypeScript Generic Types - Introdução aos tipos genéricos",
   "visualizacoes": 5687
  },
  "ecExVNbR5N8": {
@@ -2978,6 +3362,7 @@
   "canal": "Microsoft Reactor",
   "curtidas": 31,
   "publicado": "20 de mai. de 2025",
+  "titulo": "GitHub Actions: Primeiros Passos",
   "visualizacoes": 533
  },
  "ef-78uxqFig": {
@@ -2985,6 +3370,7 @@
   "canal": "Stephanie Cardoso",
   "curtidas": 609,
   "publicado": "5 de out. de 2023",
+  "titulo": "Como fazer uma boa documentação (README.md) nos seus projetos do GitHub",
   "visualizacoes": 8496
  },
  "eghZ5Q0GPhs": {
@@ -2993,6 +3379,7 @@
   "curtidas": 20,
   "idioma": "en",
   "publicado": "25 de jul. de 2025",
+  "titulo": "Jinja2 Templates for Beginners",
   "visualizacoes": 2227
  },
  "ejK8IO6adZI": {
@@ -3000,6 +3387,7 @@
   "canal": "SatellaSoft",
   "curtidas": 33,
   "publicado": "25 de out. de 2023",
+  "titulo": "Cobertura de testes no Python com Pytest-cov",
   "visualizacoes": 629
  },
  "etcMPxvMI_U": {
@@ -3008,6 +3396,7 @@
   "curtidas": 1161,
   "idioma": "en",
   "publicado": "7 de abr. de 2026",
+  "titulo": "AWS Data Engineer Associate Exam: The Hardest AWS Associate Cert Nobody Talks About",
   "visualizacoes": 18139
  },
  "etjJ_4Eqrk8": {
@@ -3016,6 +3405,7 @@
   "curtidas": 12426,
   "motivo": "explica escopo, docstring e valor padrão juntos, e nada disso mudou",
   "publicado": "22 de nov. de 2018",
+  "titulo": "Curso Python #21 - Funções (Parte 2)",
   "visualizacoes": 338551
  },
  "eu1yqDB9P5I": {
@@ -3024,6 +3414,7 @@
   "curtidas": 59,
   "idioma": "en",
   "publicado": "10 de dez. de 2025",
+  "titulo": "The Parquet file format explained",
   "visualizacoes": 8896
  },
  "f-BYvQPqOvE": {
@@ -3031,6 +3422,7 @@
   "canal": "Augusto Galego",
   "curtidas": 1679,
   "publicado": "13 de mai. de 2024",
+  "titulo": "Introdução ao AWS Lambda",
   "visualizacoes": 18755
  },
  "f0-PSQNJ-so": {
@@ -3038,6 +3430,7 @@
   "canal": "Hericky Alencar",
   "curtidas": 228,
   "publicado": "17 de set. de 2025",
+  "titulo": "As 10 Heurísticas de Nielsen para iniciantes em UX UI DESIGN",
   "visualizacoes": 3333
  },
  "f2HG8_0eE80": {
@@ -3046,6 +3439,7 @@
   "curtidas": 30,
   "idioma": "en",
   "publicado": "16 de set. de 2025",
+  "titulo": "AWS SQS Dead Letter Queues Explained | MaxReceiveCount & Problem Messages",
   "visualizacoes": 2468
  },
  "f69hh3KgFEk": {
@@ -3054,6 +3448,7 @@
   "curtidas": 732,
   "idioma": "en",
   "publicado": "14 de mar. de 2025",
+  "titulo": "Counting BILLIONS with Just Kilobytes? Meet HyperLogLog! 💡",
   "visualizacoes": 23544
  },
  "fKk_GFjNfJc": {
@@ -3061,6 +3456,7 @@
   "canal": "Programação Web",
   "curtidas": 612,
   "publicado": "13 de set. de 2023",
+  "titulo": "Design Responsivo: CSS Media Queries Explicado!",
   "visualizacoes": 10985
  },
  "fTZKQ8xpb50": {
@@ -3069,6 +3465,7 @@
   "curtidas": 311,
   "motivo": "a sintaxe não mudou, e a aprovação é alta: 311 curtidas em 2 mil visualizações",
   "publicado": "15 de jun. de 2021",
+  "titulo": "ENTENDA Compreensão de lista no Python - List comprehension",
   "visualizacoes": 2527
  },
  "fTcx4jY2iu0": {
@@ -3077,6 +3474,7 @@
   "curtidas": 116,
   "idioma": "en",
   "publicado": "28 de ago. de 2026",
+  "titulo": "Medallion Architecture Explained (Bronze, Silver, Gold)",
   "visualizacoes": 6170
  },
  "fY3Y_xPKWNA": {
@@ -3086,6 +3484,7 @@
   "idioma": "en",
   "motivo": "os entry points funcionam igual hoje, e não achei um mais novo tão direto",
   "publicado": "28 de out. de 2020",
+  "titulo": "a python plugin system via entrypoints (intermediate) anthony explains #128",
   "visualizacoes": 13302
  },
  "fYEQ1hH87Io": {
@@ -3093,6 +3492,7 @@
   "canal": "Hashtag Programação",
   "curtidas": 2192,
   "publicado": "28 de mar. de 2024",
+  "titulo": "Curso Básico de Python - Aula 6 - Dicionários e Estruturas de Dados",
   "visualizacoes": 40538
  },
  "fdOmTXI-Evo": {
@@ -3101,6 +3501,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "29 de jan. de 2026",
+  "titulo": "When to use AWS Athena vs. Redshift (and when to use both!)",
   "visualizacoes": 288
  },
  "fh9WXPu0hw8": {
@@ -3110,6 +3511,7 @@
   "idioma": "en",
   "motivo": "é da pessoa que ajudou a criar o WASI, e continua a explicação mais clara",
   "publicado": "6 de set. de 2019",
+  "titulo": "Bringing WebAssembly outside the web with WASI by Lin Clark",
   "visualizacoes": 85326
  },
  "gEIfV3ZSt-8": {
@@ -3118,6 +3520,7 @@
   "curtidas": 945,
   "idioma": "en",
   "publicado": "26 de abr. de 2026",
+  "titulo": "OAuth 2.0 + PKCE Explained: Authentication, Tokens & Security | API Authentication",
   "visualizacoes": 28630
  },
  "gHrc6FLBh20": {
@@ -3126,6 +3529,7 @@
   "curtidas": 744,
   "motivo": "iteradores não mudaram, e ele liga este tópico ao próximo",
   "publicado": "3 de jul. de 2019",
+  "titulo": "Geradores, Iteradores e Iteráveis em Python - Aula 25",
   "visualizacoes": 10763
  },
  "gLxQXlWgZVI": {
@@ -3133,6 +3537,7 @@
   "canal": "Felipe Rocha • Full Stack Club",
   "curtidas": 566,
   "publicado": "12 de abr. de 2023",
+  "titulo": "Otimização de Performance no React | Guia Completo",
   "visualizacoes": 5756
  },
  "gQisQHPhjwU": {
@@ -3142,6 +3547,7 @@
   "idioma": "en",
   "motivo": "a modelagem de Kimball é a mesma, e a explicação é das mais vistas",
   "publicado": "15 de jun. de 2021",
+  "titulo": "Dimensional Data Model Tutorial - A Kimball Style Data Model",
   "visualizacoes": 37175
  },
  "gR3Tsu2NTnw": {
@@ -3149,6 +3555,7 @@
   "canal": "Bits Conceituais",
   "curtidas": 119,
   "publicado": "6 de dez. de 2025",
+  "titulo": "Idempotência explicada: o conceito que todo dev precisa dominar",
   "visualizacoes": 2078
  },
  "gadMAObZ_1Y": {
@@ -3156,6 +3563,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 815,
   "publicado": "7 de nov. de 2022",
+  "titulo": "Rich: fazendo prints incríveis  | Live de Python #224",
   "visualizacoes": 10952
  },
  "gbZ_mfP0uto": {
@@ -3163,6 +3571,7 @@
   "canal": "Academia Hopper",
   "curtidas": 121,
   "publicado": "24 de mar. de 2022",
+  "titulo": "VS Code e Python - Como debuggar",
   "visualizacoes": 1584
  },
  "gt_Il1VSz5E": {
@@ -3171,6 +3580,7 @@
   "curtidas": 54,
   "idioma": "en",
   "publicado": "4 de fev. de 2025",
+  "titulo": "How to get started with Python 3.13's free-threading |\"no-GIL\" version",
   "visualizacoes": 1990
  },
  "gwCbgYUIOS0": {
@@ -3178,6 +3588,7 @@
   "canal": "Rapha Moura - Simplify AWS",
   "curtidas": 64,
   "publicado": "15 de abr. de 2025",
+  "titulo": "Como ligar e desligar instâncias na AWS usando o Eventbridge Scheduler",
   "visualizacoes": 918
  },
  "hWj4y3Ok9Tg": {
@@ -3186,6 +3597,7 @@
   "curtidas": 98,
   "idioma": "en",
   "publicado": "4 de fev. de 2025",
+  "titulo": "Kubernetes RBAC Tutorial - Secure APIs with Service Accounts",
   "visualizacoes": 3760
  },
  "hX0QMS5a3XI": {
@@ -3193,6 +3605,7 @@
   "canal": "leandronsp",
   "curtidas": 72,
   "publicado": "12 de nov. de 2023",
+  "titulo": "Entendendo tipos genéricos, traits e lifetimes em Rust",
   "visualizacoes": 846
  },
  "hffLfipa5fw": {
@@ -3201,6 +3614,7 @@
   "curtidas": 110,
   "idioma": "en",
   "publicado": "17 de fev. de 2023",
+  "titulo": "Projection and Predicate pushdown in Apache Parquet",
   "visualizacoes": 4189
  },
  "hhZ5DWcbyUs": {
@@ -3209,6 +3623,7 @@
   "curtidas": 15,
   "idioma": "en",
   "publicado": "21 de fev. de 2024",
+  "titulo": "What's the Right Data Quality Tool for You? Top Data Quality Tools Reviewed and Explained!",
   "visualizacoes": 1092
  },
  "huxF43B5_U4": {
@@ -3216,6 +3631,7 @@
   "canal": "Leandro Hirt",
   "curtidas": 61,
   "publicado": "21 de fev. de 2026",
+  "titulo": "Como Ler e Criar Arquivos CSV com Python (Passo a Passo)",
   "visualizacoes": 1533
  },
  "i38--1pNDUw": {
@@ -3224,6 +3640,7 @@
   "curtidas": 76,
   "idioma": "en",
   "publicado": "24 de mar. de 2024",
+  "titulo": "dbt(Data Build Tool) macros crash course: Zero to Hero | Jinja role in dbt | Third-party macros",
   "visualizacoes": 4838
  },
  "i5WMim1zc8o": {
@@ -3232,6 +3649,7 @@
   "curtidas": 6,
   "idioma": "en",
   "publicado": "6 de jan. de 2024",
+  "titulo": "LRU Eviction Explained | Caching Fundamentals",
   "visualizacoes": 430
  },
  "i6KP_HGGOuM": {
@@ -3239,6 +3657,7 @@
   "canal": "Bits Conceituais",
   "curtidas": 24,
   "publicado": "6 de jan. de 2026",
+  "titulo": "YAML explicado: simples de ler, fácil de quebrar",
   "visualizacoes": 276
  },
  "i6Vkl8VPjhM": {
@@ -3246,6 +3665,7 @@
   "canal": "Leandro Hirt",
   "curtidas": 17,
   "publicado": "12 de jul. de 2026",
+  "titulo": "API REST explicada: recursos, verbos HTTP e JSON na prática",
   "visualizacoes": 199
  },
  "i82yiSj6wIA": {
@@ -3253,6 +3673,7 @@
   "canal": "Área Tech Angola",
   "curtidas": 23,
   "publicado": "6 de jun. de 2025",
+  "titulo": "Domine Testes Unitários em Python com PyTest | Guia Prático e Completo",
   "visualizacoes": 518
  },
  "i8cLHU0pNcM": {
@@ -3260,6 +3681,7 @@
   "canal": "Dias de Dev",
   "curtidas": 217,
   "publicado": "27 de out. de 2022",
+  "titulo": "Versionamento semântico - Semantic Versioning (SEMVER) | Dias de Dev",
   "visualizacoes": 2070
  },
  "i9RX03zFDHU": {
@@ -3268,6 +3690,7 @@
   "curtidas": 1859,
   "idioma": "en",
   "publicado": "12 de dez. de 2023",
+  "titulo": "Alembic Introduction - Migrations and Auto-Generating Revisions from SQLAlchemy Models",
   "visualizacoes": 78180
  },
  "iGvj1gjbwl0": {
@@ -3276,6 +3699,7 @@
   "curtidas": 1148,
   "idioma": "en",
   "publicado": "28 de nov. de 2022",
+  "titulo": "Apache Iceberg on AWS with S3 and Athena [FULL COURSE IN 30MIN]",
   "visualizacoes": 58052
  },
  "iUPNT2VSEzk": {
@@ -3283,6 +3707,7 @@
   "canal": "PPT Não Compila",
   "curtidas": 183,
   "publicado": "26 de out. de 2022",
+  "titulo": "DATA MESH - DADOS COMO PRODUTO",
   "visualizacoes": 4824
  },
  "iXDkQPcYnso": {
@@ -3290,6 +3715,7 @@
   "canal": "Mago Acadêmico",
   "curtidas": 182,
   "publicado": "8 de set. de 2025",
+  "titulo": "Tutorial de Testes E2E com Playwright",
   "visualizacoes": 4961
  },
  "iaYe0lWrhn8": {
@@ -3298,6 +3724,7 @@
   "curtidas": 58,
   "idioma": "en",
   "publicado": "21 de mai. de 2022",
+  "titulo": "Outlier Detection in Python - LOCAL OUTLIERS FACTOR (LOF)",
   "visualizacoes": 5243
  },
  "idHCT9cRGwY": {
@@ -3305,6 +3732,7 @@
   "canal": "Engenharia Agêntica",
   "curtidas": 36,
   "publicado": "26 de mai. de 2022",
+  "titulo": "O que são Tópicos e Partições",
   "visualizacoes": 986
  },
  "j-wceypIdw8": {
@@ -3312,6 +3740,7 @@
   "canal": "Alura",
   "curtidas": 84,
   "publicado": "3 de out. de 2025",
+  "titulo": "KUBERNETES descomplicado: entenda NODES, PODS e como organizar seus eventos",
   "visualizacoes": 726
  },
  "j0HDm1l4UoA": {
@@ -3320,6 +3749,7 @@
   "curtidas": 4,
   "idioma": "en",
   "publicado": "10 de jan. de 2024",
+  "titulo": "A Brief Introduction to OpenLineage | November 29, 2023",
   "visualizacoes": 1499
  },
  "j3nAKSF_jbU": {
@@ -3327,6 +3757,7 @@
   "canal": "TecEdu4All",
   "curtidas": 44,
   "publicado": "31 de mar. de 2023",
+  "titulo": "Criando Testes com o Vitest em aplicações React",
   "visualizacoes": 1322
  },
  "jHEyb_XsxcA": {
@@ -3335,6 +3766,7 @@
   "curtidas": 3,
   "idioma": "en",
   "publicado": "15 de jul. de 2026",
+  "titulo": "Broadcast join vs Sort-merge join vs Shuffle hash join | Data Engineer Interview Question",
   "visualizacoes": 456
  },
  "jSFkCqMCuLE": {
@@ -3342,6 +3774,7 @@
   "canal": "Fernando Leonid",
   "curtidas": 151,
   "publicado": "21 de jul. de 2025",
+  "titulo": "Como fazer Fork no GitHub (Tutorial Completo para iniciantes)",
   "visualizacoes": 2332
  },
  "jTfU7DAysdE": {
@@ -3349,6 +3782,7 @@
   "canal": "chmod luciano",
   "curtidas": 5,
   "publicado": "8 de nov. de 2026",
+  "titulo": "GitHub Actions com AWS OIDC e Terraform | S3 e EC2 Graviton sem Access Keys",
   "visualizacoes": 100
  },
  "jX4Ai-ZWkj4": {
@@ -3356,6 +3790,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 45,
   "publicado": "13 de jul. de 2025",
+  "titulo": "Como criar um Formatter JSON do zero para Python Logging - Aula 11",
   "visualizacoes": 517
  },
  "jcRI7ccarvw": {
@@ -3364,6 +3799,7 @@
   "curtidas": 60,
   "idioma": "en",
   "publicado": "21 de ago. de 2026",
+  "titulo": "What Is Apache Arrow? The Tech Behind DuckDB, Polars & Spark",
   "visualizacoes": 1816
  },
  "jklzyaN514w": {
@@ -3372,6 +3808,7 @@
   "curtidas": 120,
   "idioma": "en",
   "publicado": "7 de dez. de 2024",
+  "titulo": "Structured Outputs with Ollama from Local AI Models - Hands-on Tutorial",
   "visualizacoes": 3300
  },
  "jq4AxdaCID0": {
@@ -3379,6 +3816,7 @@
   "canal": "Eder TV",
   "curtidas": 41,
   "publicado": "27 de nov. de 2024",
+  "titulo": "Como fazer um bom CODE REVIEW",
   "visualizacoes": 595
  },
  "juPjfZ5B5Y8": {
@@ -3386,6 +3824,7 @@
   "canal": "Ygor Amaral",
   "curtidas": 105,
   "publicado": "22 de nov. de 2023",
+  "titulo": "Tabela Hash em Python: Introdução e Inserção de Elementos - Parte 1",
   "visualizacoes": 1979
  },
  "jzPV_s-qN-E": {
@@ -3394,6 +3833,7 @@
   "curtidas": 9,
   "idioma": "en",
   "publicado": "15 de out. de 2026",
+  "titulo": "Embeddings & Vector Databases Explained (Finally!)",
   "visualizacoes": 275
  },
  "k0mkDXWfLb4": {
@@ -3409,6 +3849,7 @@
   "canal": "Sujeito programador",
   "curtidas": 2097,
   "publicado": "21 de mar. de 2023",
+  "titulo": "CRIANDO FORMULÁRIO COMPLETO (HTML, CSS e JS) + VALIDAÇÕES 🚀",
   "visualizacoes": 52508
  },
  "kEd2HowSW-U": {
@@ -3417,6 +3858,7 @@
   "curtidas": 14,
   "idioma": "en",
   "publicado": "20 de mai. de 2024",
+  "titulo": "Apache Iceberg data modifications, snapshots, and time travel | Starburst Academy",
   "visualizacoes": 2326
  },
  "kJENhpGdBOs": {
@@ -3425,6 +3867,7 @@
   "curtidas": 31,
   "idioma": "en",
   "publicado": "13 de jul. de 2026",
+  "titulo": "Learn Rust: Installing Rust and Your First Program",
   "visualizacoes": 1609
  },
  "kO4qdjkWxqw": {
@@ -3432,6 +3875,7 @@
   "canal": "Madu",
   "curtidas": 120,
   "publicado": "6 de jun. de 2025",
+  "titulo": "Modelo Relacional de Banco de Dados - MER E DER",
   "visualizacoes": 3411
  },
  "kSrZI4LaqfA": {
@@ -3440,6 +3884,7 @@
   "curtidas": 4,
   "idioma": "en",
   "publicado": "29 de out. de 2025",
+  "titulo": "Building Reliable Data Pipelines with Apache Iceberg’s Write–Audit–Publish Pattern",
   "visualizacoes": 333
  },
  "kkYpqKZ4dUU": {
@@ -3447,6 +3892,7 @@
   "canal": "Statplace",
   "curtidas": 33,
   "publicado": "18 de mai. de 2023",
+  "titulo": "Entendendo as Funções GROUP BY, HAVING e DISTINCT do SQL",
   "visualizacoes": 1311
  },
  "klxZke9qbvg": {
@@ -3455,6 +3901,7 @@
   "curtidas": 417,
   "idioma": "en",
   "publicado": "21 de jun. de 2024",
+  "titulo": "Kubernetes Architecture Explained: Exploring etcd, Schedulers, Managers, and Node Components",
   "visualizacoes": 19536
  },
  "l12CvaG2gDE": {
@@ -3463,6 +3910,7 @@
   "curtidas": 42,
   "idioma": "en",
   "publicado": "12 de mar. de 2023",
+  "titulo": "Ruptures for Outlier Detection and Time Series Segmentation | Change Point Detection",
   "visualizacoes": 3055
  },
  "lE2NPXb1DqU": {
@@ -3471,6 +3919,7 @@
   "curtidas": 18,
   "idioma": "en",
   "publicado": "21 de nov. de 2025",
+  "titulo": "Data Drift Detection in MLOps with MLflow & W&B",
   "visualizacoes": 988
  },
  "lGRPOiO_4_A": {
@@ -3478,6 +3927,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 365,
   "publicado": "3 de nov. de 2025",
+  "titulo": "O bloco with e os gerenciadores de contexto | Live de Python #302",
   "visualizacoes": 3763
  },
  "lingSkYcGfU": {
@@ -3486,6 +3936,7 @@
   "curtidas": 111,
   "idioma": "en",
   "publicado": "25 de jan. de 2023",
+  "titulo": "OWASP TOP 10 API Vulnerabilities  Explained | Part One | TryHackMe",
   "visualizacoes": 6141
  },
  "lnvYlg4HOX4": {
@@ -3494,6 +3945,7 @@
   "curtidas": 796,
   "idioma": "en",
   "publicado": "16 de nov. de 2022",
+  "titulo": "Use STRIDE To Do A Quick Threat Modeling On A Simple Web Application (Step by Step Guide)",
   "visualizacoes": 41844
  },
  "m-IGibAiJo8": {
@@ -3501,6 +3953,7 @@
   "canal": "Pixel Grid UI",
   "curtidas": 270,
   "publicado": "25 de abr. de 2026",
+  "titulo": "Tailwind CSS v4 Tutorial — What It Is & Why It Changed Everything",
   "visualizacoes": 7010
  },
  "m1_48lmAX-Y": {
@@ -3508,6 +3961,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 553,
   "publicado": "1 de mai. de 2023",
+  "titulo": "Criando aplicações de linha de comando (CLIs) com Typer | Live de Python #233",
   "visualizacoes": 7295
  },
  "mHjrqMDjx4Q": {
@@ -3516,6 +3970,7 @@
   "curtidas": 68,
   "motivo": "a ideia não envelheceu, e quase não há aula em português",
   "publicado": "21 de ago. de 2021",
+  "titulo": "Smoke Tests: Aumentando as chances dos principais fluxos da aplicação realmente estarem funcionando",
   "visualizacoes": 1096
  },
  "mKcPWYefA8Q": {
@@ -3525,6 +3980,7 @@
   "idioma": "en",
   "motivo": "o assunto não mudou, e é o único que achei só sobre este método",
   "publicado": "18 de ago. de 2020",
+  "titulo": "Modified Z-score Method for outlier detection and removal in Python",
   "visualizacoes": 683
  },
  "mLjrUc5oMGw": {
@@ -3532,6 +3988,7 @@
   "canal": "Senhor Programador",
   "curtidas": 87,
   "publicado": "27 de fev. de 2023",
+  "titulo": "Fetch API - TUDO O QUE VOCÊ PRECISA SABER em 13 MINUTOS",
   "visualizacoes": 1576
  },
  "mdPwxTipjuA": {
@@ -3540,6 +3997,7 @@
   "curtidas": 116,
   "idioma": "en",
   "publicado": "18 de abr. de 2023",
+  "titulo": "Why you should have One Big Table",
   "visualizacoes": 4544
  },
  "my0XrCckork": {
@@ -3547,6 +4005,7 @@
   "canal": "Diogo Löff",
   "curtidas": 94,
   "publicado": "29 de nov. de 2025",
+  "titulo": "Dockerfile Descomplicado - Curso Completo (Construindo suas próprias imagens Docker)",
   "visualizacoes": 1018
  },
  "myaxLGD8KBI": {
@@ -3555,6 +4014,7 @@
   "curtidas": 82,
   "motivo": "o assunto não mudou, e é o único que achei só sobre os erros do fetch",
   "publicado": "13 de abr. de 2018",
+  "titulo": "Como tratar erros de requisições feitas com “fetch()”?",
   "visualizacoes": 2839
  },
  "n2YAglub1Mo": {
@@ -3562,6 +4022,7 @@
   "canal": "Cloud Basics Academy",
   "curtidas": 0,
   "publicado": "6 de out. de 2025",
+  "titulo": "Classes de armazenamento do S3",
   "visualizacoes": 7
  },
  "n31cF3iFCUs": {
@@ -3569,6 +4030,7 @@
   "canal": "AWS Developers LATAM",
   "curtidas": 90,
   "publicado": "2 de jul. de 2026",
+  "titulo": "AWS Lambda explicado: O que é e como funciona",
   "visualizacoes": 1085
  },
  "n3Aj575jnpI": {
@@ -3576,6 +4038,7 @@
   "canal": "Gus Quem Fala",
   "curtidas": 406,
   "publicado": "14 de fev. de 2025",
+  "titulo": "Como Utilizar React Query nos Seus Projetos Next.js com useQuery/useMutation/Optimistic Update",
   "visualizacoes": 4858
  },
  "n3e0HVcNml0": {
@@ -3583,6 +4046,7 @@
   "canal": "ManageEngine Brasil",
   "curtidas": 140,
   "publicado": "13 de out. de 2025",
+  "titulo": "LGPD: resumo da lei em 4 minutos | ME Explica",
   "visualizacoes": 5099
  },
  "nAZW6ynuYyE": {
@@ -3590,6 +4054,7 @@
   "canal": "Leandro R. Figueiredo | UICODE",
   "curtidas": 1355,
   "publicado": "10 de jul. de 2023",
+  "titulo": "FlexBox CSS! Guia atualizado para dominar de uma vez por todas.",
   "visualizacoes": 13667
  },
  "nAcFjYXnJVE": {
@@ -3598,6 +4063,7 @@
   "curtidas": 11,
   "idioma": "en",
   "publicado": "5 de jan. de 2026",
+  "titulo": "Monorepo vs Multirepo Explained - Which Git Strategy is Best? 📦 vs 📚",
   "visualizacoes": 883
  },
  "nI9AqYd3yyU": {
@@ -3605,6 +4071,7 @@
   "canal": "Paulo Cordeiro",
   "curtidas": 116,
   "publicado": "27 de mai. de 2025",
+  "titulo": "Como funciona a governança de dados?",
   "visualizacoes": 2115
  },
  "nMSPOFUfD0E": {
@@ -3613,6 +4080,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "13 de ago. de 2026",
+  "titulo": "Publish a Python Package to PyPI with uv — Build, Verify & Ship (2026 Tutorial)",
   "visualizacoes": 69
  },
  "oAkLSJNr5zY": {
@@ -3621,6 +4089,7 @@
   "curtidas": 6871,
   "idioma": "en",
   "publicado": "20 de ago. de 2025",
+  "titulo": "Python Tutorial: AsyncIO - Complete Guide to Asynchronous Programming with Animations",
   "visualizacoes": 226724
  },
  "oITM2W6h-gg": {
@@ -3629,6 +4098,7 @@
   "curtidas": 79,
   "motivo": "foi o único que achei em português dedicado ao unittest.mock. Os exemplos com Django são opcionais",
   "publicado": "25 de jan. de 2017",
+  "titulo": "Mock — Utilizando unittest.mock (com pitadas de Django)",
   "visualizacoes": 1782
  },
  "oIwRnMT6A6o": {
@@ -3636,6 +4106,7 @@
   "canal": "Lan Code",
   "curtidas": 175,
   "publicado": "18 de jun. de 2024",
+  "titulo": "DATETIME! - MANIPULANDO DATAS COM PYTHON (Guia Completo) - 2024",
   "visualizacoes": 2111
  },
  "oOUyhGNib2Q": {
@@ -3644,6 +4115,7 @@
   "curtidas": 77444,
   "motivo": "o módulo random continua igual, e a aula é muito aprovada",
   "publicado": "24 de jul. de 2017",
+  "titulo": "Curso Python #08 - Utilizando Módulos",
   "visualizacoes": 2109201
  },
  "oW5MOjv6kBo": {
@@ -3653,6 +4125,7 @@
   "idioma": "en",
   "motivo": "a matriz de sistemas funciona do mesmo jeito; use as versões das ações que estão no texto",
   "publicado": "9 de nov. de 2020",
+  "titulo": "GitHub Action Workflows on Mac, Windows and Linux",
   "visualizacoes": 3154
  },
  "oXiCPiWBRbw": {
@@ -3661,6 +4134,7 @@
   "curtidas": 7,
   "idioma": "en",
   "publicado": "31 de jan. de 2024",
+  "titulo": "Cache Invalidation Strategies Explained | Caching Fundamentals",
   "visualizacoes": 906
  },
  "ob2VqpXeUu4": {
@@ -3669,6 +4143,7 @@
   "curtidas": 108,
   "idioma": "en",
   "publicado": "14 de abr. de 2026",
+  "titulo": "The Data Engineering Job No One Wants To Do - Backfilling",
   "visualizacoes": 4115
  },
  "oh0TXpk-uJg": {
@@ -3677,6 +4152,7 @@
   "curtidas": 61,
   "idioma": "en",
   "publicado": "8 de ago. de 2022",
+  "titulo": "Yishai Zinkin - From PyPerf to py-spy - Everything You Need to Know About Python Profilers",
   "visualizacoes": 4418
  },
  "ojzuilNld1s": {
@@ -3684,6 +4160,7 @@
   "canal": "Matheus Battisti - Hora de Codar",
   "curtidas": 2403,
   "publicado": "2 de ago. de 2022",
+  "titulo": "APRENDA USEEFFECT - SIMPLIFICANDO OS HOOKS DO REACT",
   "visualizacoes": 32923
  },
  "onoPSeN7V5I": {
@@ -3691,6 +4168,7 @@
   "canal": "Igor Faustino | Dev",
   "curtidas": 268,
   "publicado": "23 de set. de 2024",
+  "titulo": "A MELHOR forma de usar o ESLINT + PRETTIER em 2024",
   "visualizacoes": 6964
  },
  "ooctxsWs19w": {
@@ -3699,6 +4177,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "18 de out. de 2026",
+  "titulo": "Building Effective Agents Explained: Workflows vs Agents (Anthropic)",
   "visualizacoes": 143
  },
  "owTU_iVhVXg": {
@@ -3707,6 +4186,7 @@
   "curtidas": 56,
   "idioma": "en",
   "publicado": "29 de jul. de 2023",
+  "titulo": "Why I switched from npm to pnpm",
   "visualizacoes": 3557
  },
  "p11p1IzfGFE": {
@@ -3715,6 +4195,7 @@
   "curtidas": 15,
   "idioma": "en",
   "publicado": "15 de jan. de 2025",
+  "titulo": "What is Data Lineage? | Data Engineering in Five Minutes",
   "visualizacoes": 1669
  },
  "p63c8m0pPb4": {
@@ -3723,6 +4204,7 @@
   "curtidas": 5,
   "idioma": "en",
   "publicado": "8 de nov. de 2024",
+  "titulo": "What is a data contract?",
   "visualizacoes": 2014
  },
  "p8s2fzqA07s": {
@@ -3731,6 +4213,7 @@
   "curtidas": 502,
   "idioma": "en",
   "publicado": "31 de jan. de 2024",
+  "titulo": "py-spy saved our python 3.11 rollout (intermediate) anthony explains #568",
   "visualizacoes": 11972
  },
  "p9WpBHEXTms": {
@@ -3738,6 +4221,7 @@
   "canal": "Stack Mobile",
   "curtidas": 581,
   "publicado": "15 de abr. de 2025",
+  "titulo": "Curso de Node.js - O início da jornada #1",
   "visualizacoes": 11587
  },
  "p9u5nEdFdME": {
@@ -3746,6 +4230,7 @@
   "curtidas": 10,
   "idioma": "en",
   "publicado": "11 de jun. de 2026",
+  "titulo": "dbt Materialization Explained | Views, Tables, Incremental & Ephemeral",
   "visualizacoes": 513
  },
  "pCY6khpKqM4": {
@@ -3754,6 +4239,7 @@
   "curtidas": 48,
   "idioma": "en",
   "publicado": "17 de abr. de 2024",
+  "titulo": "Docker Compose Control Container Order with depends_on",
   "visualizacoes": 1866
  },
  "pF3rqQzS3Jo": {
@@ -3761,6 +4247,7 @@
   "canal": "Dev Junior Alves",
   "curtidas": 330,
   "publicado": "25 de jan. de 2023",
+  "titulo": "TUDO o que VOCÊ PRECISA SABER sobre o useCallback e useMemo - Memoization na pratica!",
   "visualizacoes": 4027
  },
  "pOmdL9LzDJg": {
@@ -3769,6 +4256,7 @@
   "curtidas": 565,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "24 de set. de 2020",
+  "titulo": "Acessibilidade em páginas web",
   "visualizacoes": 11503
  },
  "pOs27Vea10Y": {
@@ -3777,6 +4265,7 @@
   "curtidas": 20,
   "idioma": "en",
   "publicado": "4 de mai. de 2026",
+  "titulo": "Apache Spark Shuffle, when it happens and why it is on of the most expensive operations in Spark",
   "visualizacoes": 1085
  },
  "pR1r-1KGtNU": {
@@ -3785,6 +4274,7 @@
   "curtidas": 44,
   "idioma": "en",
   "publicado": "9 de jan. de 2024",
+  "titulo": "Build an Undo-Redo Hook in React with Keyboard Shortcut Support: Step-by-Step Tutorial",
   "visualizacoes": 3136
  },
  "pVVPWNGESk0": {
@@ -3793,6 +4283,7 @@
   "curtidas": 359,
   "idioma": "en",
   "publicado": "8 de dez. de 2026",
+  "titulo": "System Design for Data Engineers in 45 Mins (5 Steps + 3 Cases)",
   "visualizacoes": 14979
  },
  "pf46F-dvdMM": {
@@ -3801,6 +4292,7 @@
   "curtidas": 10,
   "idioma": "en",
   "publicado": "24 de mar. de 2026",
+  "titulo": "How to Push Docker Images to GitHub Container Registry (GHCR) | Step-by-Step",
   "visualizacoes": 1771
  },
  "pmjtD6_-Quo": {
@@ -3808,6 +4300,7 @@
   "canal": "Code For All",
   "curtidas": 19,
   "publicado": "2 de jan. de 2024",
+  "titulo": "AWS na Pratica: Como Configurar Alertas de Custo na AWS e Economizar $$$",
   "visualizacoes": 549
  },
  "pr9CMCHuEjg": {
@@ -3815,6 +4308,7 @@
   "canal": "Codeboost",
   "curtidas": 335,
   "publicado": "29 de ago. de 2023",
+  "titulo": "Construindo componentes com shadcn/UI",
   "visualizacoes": 8511
  },
  "pyZmtVB7ofY": {
@@ -3823,6 +4317,7 @@
   "curtidas": 1163,
   "idioma": "en",
   "publicado": "25 de dez. de 2022",
+  "titulo": "Your Lists Are Being Copied WRONG In Python (Shallow Copy VS. Deep Copy)",
   "visualizacoes": 29319
  },
  "q5EoKCntCbw": {
@@ -3830,6 +4325,7 @@
   "canal": "Isla Lab",
   "curtidas": 13,
   "publicado": "16 de jan. de 2026",
+  "titulo": "O que é Design Docs e como criar um (Guia Completo).",
   "visualizacoes": 219
  },
  "q5teAs_158o": {
@@ -3838,6 +4334,7 @@
   "curtidas": 508,
   "motivo": "o assunto é um padrão antigo e estável, e a explicação é simples",
   "publicado": "21 de mai. de 2020",
+  "titulo": "O que é Codificação de Caracteres? ASCII, ISO-8859 LATIN, UNICODE UTF-8 - Explicação simples",
   "visualizacoes": 12027
  },
  "q6bhh2DbyC8": {
@@ -3846,6 +4343,7 @@
   "curtidas": 53,
   "idioma": "en",
   "publicado": "8 de ago. de 2025",
+  "titulo": "Best practices for using dbt and Airflow",
   "visualizacoes": 3004
  },
  "qBOiUvGCM-8": {
@@ -3854,6 +4352,7 @@
   "curtidas": 16,
   "idioma": "en",
   "publicado": "30 de jul. de 2025",
+  "titulo": "How do I create and use partitioned tables in Amazon Athena?",
   "visualizacoes": 851
  },
  "qLQ6NHZIQH8": {
@@ -3861,6 +4360,7 @@
   "canal": "UpperStack",
   "curtidas": 39,
   "publicado": "19 de fev. de 2026",
+  "titulo": "Como Entender os Custos da AWS em 2026 — O que Ninguém te Conta",
   "visualizacoes": 668
  },
  "qU2lANG4hYQ": {
@@ -3868,6 +4368,7 @@
   "canal": "Statplace",
   "curtidas": 3870,
   "publicado": "12 de jul. de 2022",
+  "titulo": "Boxplot: Como interpretar?",
   "visualizacoes": 70464
  },
  "q_P-2h5L1cE": {
@@ -3875,6 +4376,7 @@
   "canal": "Eduardo Mendes",
   "curtidas": 239,
   "publicado": "24 de fev. de 2025",
+  "titulo": "Randomização de dados em testes unitários com Faker e Factory-boy | Live de Python #281",
   "visualizacoes": 2102
  },
  "qiGLGU-VY0s": {
@@ -3882,6 +4384,7 @@
   "canal": "Wallace Camargo",
   "curtidas": 31,
   "publicado": "16 de set. de 2023",
+  "titulo": "Como criar uma DAG no [AIRFLOW]?",
   "visualizacoes": 1469
  },
  "qpIz7NoqQvI": {
@@ -3889,6 +4392,7 @@
   "canal": "Linux Solutions",
   "curtidas": 5,
   "publicado": "13 de mar. de 2025",
+  "titulo": "Conheça a solução de segurança: HashiCorp Vault – Gerenciamento de Senhas",
   "visualizacoes": 305
  },
  "qvnQ58oc4xU": {
@@ -3896,6 +4400,7 @@
   "canal": "DATA DT",
   "curtidas": 51,
   "publicado": "10 de set. de 2025",
+  "titulo": "Iniciando no Amazon Redshift",
   "visualizacoes": 1127
  },
  "qxknmtMU3mM": {
@@ -3903,6 +4408,7 @@
   "canal": "Codificando",
   "curtidas": 404,
   "publicado": "21 de fev. de 2022",
+  "titulo": "PROGRAMAÇÃO IMPERATIVA VS DECLARATIVA",
   "visualizacoes": 3583
  },
  "r2EhJWPpZ-w": {
@@ -3910,6 +4416,7 @@
   "canal": "Fiocruz",
   "curtidas": 0,
   "publicado": "6 de out. de 2025",
+  "titulo": "Acessibilidade & Inclusão: Acessibilidade digital",
   "visualizacoes": 482
  },
  "rHWH5JvMryo": {
@@ -3918,6 +4425,7 @@
   "curtidas": 21,
   "idioma": "en",
   "publicado": "9 de mar. de 2025",
+  "titulo": "Memory profiling in Python in one line of code",
   "visualizacoes": 1310
  },
  "rKsevEpvCck": {
@@ -3925,6 +4433,7 @@
   "canal": "WebTech Network",
   "curtidas": 8,
   "publicado": "7 de out. de 2025",
+  "titulo": "React Router DOM: criando rotas e navegando entre páginas",
   "visualizacoes": 177
  },
  "rNcs4YgSaR4": {
@@ -3933,6 +4442,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "6 de ago. de 2025",
+  "titulo": "Spark Cache vs Persist Explained | Performance Optimization in Spark | Data Engineering",
   "visualizacoes": 183
  },
  "rfR3dUumo0U": {
@@ -3940,6 +4450,7 @@
   "canal": "Prof. Marcel Rios",
   "curtidas": 311,
   "publicado": "10 de jan. de 2024",
+  "titulo": "Chave Primária, Estrangeira e Cardinalidade",
   "visualizacoes": 4429
  },
  "rk_WSjrmHp8": {
@@ -3948,6 +4459,7 @@
   "curtidas": 469,
   "idioma": "en",
   "publicado": "8 de out. de 2024",
+  "titulo": "Master React Flow in 1 Video - React Flow Advanced Course",
   "visualizacoes": 17258
  },
  "roXhkcs0Cug": {
@@ -3956,6 +4468,7 @@
   "curtidas": 50,
   "idioma": "en",
   "publicado": "27 de mar. de 2024",
+  "titulo": "Spatial data management with DuckDB ft. @MattForrest",
   "visualizacoes": 2028
  },
  "rs_60m2Q2F4": {
@@ -3964,6 +4477,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "28 de out. de 2024",
+  "titulo": "Timing is Everything: Understand Event-Time Processing in Flink SQL (S. Xie, Decodable) Current 24",
   "visualizacoes": 130
  },
  "rzIP5Ud8FGw": {
@@ -3972,6 +4486,7 @@
   "curtidas": 269,
   "idioma": "en",
   "publicado": "21 de out. de 2022",
+  "titulo": "Using DuckDB to analyze the data quality of Apache Parquet files",
   "visualizacoes": 12087
  },
  "rzS-3bUpxTg": {
@@ -3980,6 +4495,7 @@
   "curtidas": 67,
   "idioma": "en",
   "publicado": "5 de nov. de 2023",
+  "titulo": "Manifest destiny: Orchestrating dbt using Airflow",
   "visualizacoes": 3702
  },
  "rzwvWvdFUi8": {
@@ -3987,6 +4503,7 @@
   "canal": "Hashtag Programação",
   "curtidas": 1143,
   "publicado": "19 de nov. de 2025",
+  "titulo": "O FIM DO PANDAS? Conheça o Polars, a Biblioteca 10x Mais Rápida",
   "visualizacoes": 14391
  },
  "s3r8_Aug4y8": {
@@ -3995,6 +4512,7 @@
   "curtidas": 10738,
   "motivo": "a importação de módulos não mudou, e a aula é muito aprovada",
   "publicado": "24 de abr. de 2019",
+  "titulo": "Curso Python #22 - Módulos e Pacotes",
   "visualizacoes": 253290
  },
  "sRnsR-T0Lxc": {
@@ -4003,6 +4521,7 @@
   "curtidas": 466,
   "idioma": "en",
   "publicado": "4 de abr. de 2023",
+  "titulo": "Python APScheduler Tutorial:  Advanced Scheduling in Python",
   "visualizacoes": 25745
  },
  "sbIT5UXTEg8": {
@@ -4011,6 +4530,7 @@
   "curtidas": 11524,
   "motivo": "o conceito de chave não mudou, e a aula tem 11 mil curtidas",
   "publicado": "31 de ago. de 2017",
+  "titulo": "Modelagem de Dados - Chave Primária, Estrangeira e outras",
   "visualizacoes": 207735
  },
  "siecwkQHM70": {
@@ -4019,6 +4539,7 @@
   "curtidas": 74,
   "idioma": "en",
   "publicado": "14 de mar. de 2023",
+  "titulo": "Data Catalogs Explained in 90 Seconds: Generations 1→3 & Modern Evolution",
   "visualizacoes": 17782
  },
  "smbrrBTAMVg": {
@@ -4027,6 +4548,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "11 de abr. de 2023",
+  "titulo": "Run Fast! Catch Performance Regressions in Python | Everett Pompeii | Conf42 Python 2023",
   "visualizacoes": 107
  },
  "sowW5RgMjqA": {
@@ -4035,6 +4557,7 @@
   "curtidas": 1036,
   "motivo": "o conceito de rebase não mudou, e a explicação da Alura vai direto a ele",
   "publicado": "30 de nov. de 2020",
+  "titulo": "Git e Github para Sobrevivência # 03: Como o rebase funciona?",
   "visualizacoes": 17278
  },
  "t4RuIyaLWlA": {
@@ -4043,6 +4566,7 @@
   "curtidas": 1,
   "idioma": "en",
   "publicado": "1 de set. de 2026",
+  "titulo": "Spark Adaptive Query Execution Explained: Broadcast Join vs Sort Merge Join (Hands-On Demo)",
   "visualizacoes": 195
  },
  "tSfEB-HTnDQ": {
@@ -4051,6 +4575,7 @@
   "curtidas": 56,
   "idioma": "en",
   "publicado": "23 de dez. de 2024",
+  "titulo": "Error Handling via Dead Letter Queue in Apache Kafka",
   "visualizacoes": 4477
  },
  "toEVcosbedw": {
@@ -4059,6 +4584,7 @@
   "curtidas": 123,
   "idioma": "en",
   "publicado": "16 de abr. de 2024",
+  "titulo": "Keycloak Tutorial: Creating Realms and Clients",
   "visualizacoes": 14934
  },
  "uAtYtulC5yE": {
@@ -4067,6 +4593,7 @@
   "curtidas": 3,
   "idioma": "en",
   "publicado": "8 de abr. de 2025",
+  "titulo": "DBT Snapshot Strategies Explained",
   "visualizacoes": 546
  },
  "uFoU3H7yURg": {
@@ -4075,6 +4602,7 @@
   "curtidas": 371,
   "idioma": "en",
   "publicado": "1 de out. de 2024",
+  "titulo": "17 Volumes - Managed & External in Databricks | Volumes in Databricks Unity Catalog |Files in Volume",
   "visualizacoes": 37622
  },
  "uOpIxoAPuqY": {
@@ -4082,6 +4610,7 @@
   "canal": "Mago Acadêmico",
   "curtidas": 66,
   "publicado": "24 de mar. de 2025",
+  "titulo": "Testando Componentes React com Testing Library",
   "visualizacoes": 788
  },
  "uZcm6rsB8dc": {
@@ -4089,6 +4618,7 @@
   "canal": "Adriano Torres",
   "curtidas": 6,
   "publicado": "12 de jun. de 2025",
+  "titulo": "Hands On - Consultando dados no S3 com Amazon Athena",
   "visualizacoes": 936
  },
  "uacvXkKk3JA": {
@@ -4097,6 +4627,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "11 de out. de 2026",
+  "titulo": "Hybrid Search vs Vector Search for RAG: I Measured It in Python",
   "visualizacoes": 554
  },
  "uxR7xyHMR0A": {
@@ -4105,6 +4636,7 @@
   "curtidas": 340,
   "motivo": "as funções de janela são as mesmas, e não achei um mais novo em português dedicado a elas",
   "publicado": "22 de set. de 2020",
+  "titulo": "SQL - ROW_NUMBER e Window Functions (Funções de Janela) - Curso Introdução ao SQL Pt.8",
   "visualizacoes": 6569
  },
  "vD-vvH3ZvGo": {
@@ -4113,6 +4645,7 @@
   "curtidas": 46,
   "idioma": "en",
   "publicado": "11 de dez. de 2024",
+  "titulo": "35. AWS Glue DPUs Explained | Worker Types, Glue Cost Calculation Demo",
   "visualizacoes": 1369
  },
  "vKXEI6hogfA": {
@@ -4120,6 +4653,7 @@
   "canal": "Ciência de Dados Prática",
   "curtidas": 120,
   "publicado": "24 de mai. de 2022",
+  "titulo": "Instalação e Configuração do Jupyter Notebook no VSCode Windows",
   "visualizacoes": 6160
  },
  "vNpD7ctJlvA": {
@@ -4128,6 +4662,7 @@
   "curtidas": 443,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "30 de set. de 2018",
+  "titulo": "[Machine Learning] Descomplicando a Matriz de Confusão",
   "visualizacoes": 11223
  },
  "vOYpLg5uB2g": {
@@ -4136,6 +4671,7 @@
   "curtidas": 54,
   "idioma": "en",
   "publicado": "16 de abr. de 2026",
+  "titulo": "Lambda vs Kappa vs Data Streaming Platform — Which One Wins? | Modern Data Engineering Pipelines",
   "visualizacoes": 1671
  },
  "vV2y7qhRFFs": {
@@ -4144,6 +4680,7 @@
   "curtidas": 66,
   "idioma": "en",
   "publicado": "30 de jun. de 2025",
+  "titulo": "Marquez Project Explained! How to Use the Marquez Project to Visualize Your Data Lineage!",
   "visualizacoes": 4105
  },
  "vk2hvacAdFk": {
@@ -4152,6 +4689,7 @@
   "curtidas": 543,
   "motivo": "o assunto não mudou, e é o mais visto que achei em português",
   "publicado": "29 de set. de 2021",
+  "titulo": "TESTE DE USABILIDADE: TUDO QUE VOCÊ PRECISA SABER",
   "visualizacoes": 15905
  },
  "vuBvf7ZRKTA": {
@@ -4160,6 +4698,7 @@
   "curtidas": 1365,
   "idioma": "en",
   "publicado": "12 de dez. de 2025",
+  "titulo": "How to evaluate agents in practice",
   "visualizacoes": 67380
  },
  "vvAnhZ4Mo34": {
@@ -4167,6 +4706,7 @@
   "canal": "Vale Cursos",
   "curtidas": 11,
   "publicado": "5 de mar. de 2024",
+  "titulo": "COMO RESOLVER E EVITAR CONFLITOS DE MERGE(GIT E GITHUB)-AULA#4",
   "visualizacoes": 328
  },
  "w9r55wd2CAk": {
@@ -4175,6 +4715,7 @@
   "curtidas": 787,
   "idioma": "en",
   "publicado": "28 de abr. de 2025",
+  "titulo": "Simple As Possible TanStack Query Tutorial (React Query)",
   "visualizacoes": 22832
  },
  "wJUGSLp4-EU": {
@@ -4183,6 +4724,7 @@
   "curtidas": 30,
   "motivo": "da UnB, em português; o leitor de tela mudou pouco desde então",
   "publicado": "7 de set. de 2021",
+  "titulo": "ACESSIBILIDADE • NVDA - SOFTWARE DE TELA (2021)",
   "visualizacoes": 2057
  },
  "wKH0-zs2g_U": {
@@ -4191,6 +4733,7 @@
   "curtidas": 236,
   "idioma": "en",
   "publicado": "7 de nov. de 2023",
+  "titulo": "Spark, Dask, DuckDB, Polars: TPC-H Benchmarks at Scale",
   "visualizacoes": 10213
  },
  "wKVdAOyzWHQ": {
@@ -4199,6 +4742,7 @@
   "curtidas": 31,
   "idioma": "en",
   "publicado": "14 de out. de 2026",
+  "titulo": "Auto Loader, Clearly Explained: How Databricks Finds New Files",
   "visualizacoes": 3358
  },
  "wVBPDWmVIF4": {
@@ -4206,6 +4750,7 @@
   "canal": "Charly Braga",
   "curtidas": 3,
   "publicado": "27 de dez. de 2024",
+  "titulo": "Composição em POO com Python - Minicurso",
   "visualizacoes": 81
  },
  "wZT-nuBMW7o": {
@@ -4213,6 +4758,7 @@
   "canal": "Curso em Vídeo",
   "curtidas": 1319,
   "publicado": "5 de abr. de 2026",
+  "titulo": "Herança em Python explicada como nunca fizeram - Curso Python POO: Aula 7",
   "visualizacoes": 21097
  },
  "waHXK7V9fdc": {
@@ -4221,6 +4767,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "25 de jun. de 2026",
+  "titulo": "Why Senior Engineers Get Stuck (And How to Break Out)",
   "visualizacoes": 20
  },
  "wmeyRrCohq8": {
@@ -4229,6 +4776,7 @@
   "curtidas": 4,
   "idioma": "en",
   "publicado": "3 de nov. de 2025",
+  "titulo": "Amazon Redshift Materialized Views Explained",
   "visualizacoes": 293
  },
  "wqRUruWC-zk": {
@@ -4236,6 +4784,7 @@
   "canal": "Rainha do pip install",
   "curtidas": 30,
   "publicado": "20 de abr. de 2026",
+  "titulo": "Como Criar Conta na AWS Grátis em 2026 (Passo a Passo Completo)",
   "visualizacoes": 1228
  },
  "wv3j-xOSmNo": {
@@ -4243,6 +4792,7 @@
   "canal": "Raniery Programador",
   "curtidas": 0,
   "publicado": "14 de out. de 2026",
+  "titulo": "HTTP Status Codes explicados: 2xx, 3xx, 4xx e 5xx na prática",
   "visualizacoes": 96
  },
  "wx1dNwa4Vi4": {
@@ -4251,6 +4801,7 @@
   "curtidas": 37,
   "idioma": "en",
   "publicado": "19 de jul. de 2023",
+  "titulo": "Tauri Development - Custom Window Menu",
   "visualizacoes": 2783
  },
  "x57vAQdBohQ": {
@@ -4259,6 +4810,7 @@
   "curtidas": 76,
   "idioma": "en",
   "publicado": "12 de jun. de 2025",
+  "titulo": "Deploy Machine Learning Models with FastAPI & Docker | Full Tutorial",
   "visualizacoes": 3717
  },
  "xAOBQtSVI_k": {
@@ -4267,6 +4819,7 @@
   "curtidas": 8816,
   "motivo": "branches funcionam do mesmo jeito, e ele é um dos mais curtidos em português sobre o assunto",
   "publicado": "29 de abr. de 2020",
+  "titulo": "Git Branches de forma fácil e com exemplo - Curso de Git e GitHub",
   "visualizacoes": 141336
  },
  "xM-bZSDGjzA": {
@@ -4274,6 +4827,7 @@
   "canal": "SD Inovações",
   "curtidas": 211,
   "publicado": "16 de set. de 2024",
+  "titulo": "Como Fazer um Pull-Request no GitHub (E Como Aceitar)",
   "visualizacoes": 7513
  },
  "xN0Y4FnxCG0": {
@@ -4282,6 +4836,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "23 de mar. de 2024",
+  "titulo": "Boost React Tables with TanStack Virtual #React",
   "visualizacoes": 113
  },
  "xVAU6JLkKj8": {
@@ -4290,6 +4845,7 @@
   "curtidas": 14,
   "idioma": "en",
   "publicado": "28 de dez. de 2025",
+  "titulo": "Tauri Tutorial: Create a Desktop App in 5 Minutes (React + Tailwind)",
   "visualizacoes": 3492
  },
  "xXUhepb5Ccc": {
@@ -4298,6 +4854,7 @@
   "curtidas": 725,
   "motivo": "os três conceitos são os mesmos, e é uma das explicações mais claras em português",
   "publicado": "13 de dez. de 2020",
+  "titulo": "Primeiros passos com Kubernetes na prática! Pods, Deployments e Services.",
   "visualizacoes": 12291
  },
  "xaZ87iSvMAI": {
@@ -4306,6 +4863,7 @@
   "curtidas": 876,
   "idioma": "en",
   "publicado": "2 de abr. de 2025",
+  "titulo": "Gateway API Explained: The Future of Kubernetes Networking",
   "visualizacoes": 62745
  },
  "xhg1dJHLqSM": {
@@ -4314,6 +4872,7 @@
   "curtidas": 418,
   "idioma": "en",
   "publicado": "28 de nov. de 2024",
+  "titulo": "Boost Your Python Code Quality: Pre-commit Tutorial (UV & Ruff)",
   "visualizacoes": 13071
  },
  "xsBUIKmLL1E": {
@@ -4321,6 +4880,7 @@
   "canal": "Prof. Gabriel Gadelha",
   "curtidas": 16,
   "publicado": "13 de out. de 2026",
+  "titulo": "O Event Loop Não É Mágica: Por que sua UI trava mesmo com Promises?",
   "visualizacoes": 226
  },
  "xyHLX1dUwuA": {
@@ -4329,6 +4889,7 @@
   "curtidas": 1245,
   "idioma": "en",
   "publicado": "29 de ago. de 2022",
+  "titulo": "AWS SQS + Lambda Setup Tutorial - Step by Step",
   "visualizacoes": 86014
  },
  "xz2B3bfNjEk": {
@@ -4337,6 +4898,7 @@
   "curtidas": 15257,
   "motivo": "try e except não mudaram, e os vídeos novos que achei tinham poucas visualizações",
   "publicado": "11 de jul. de 2019",
+  "titulo": "Curso Python #23 - Tratamento de Erros e Exceções",
   "visualizacoes": 252977
  },
  "y0pY7w0R2EU": {
@@ -4345,6 +4907,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "19 de jul. de 2026",
+  "titulo": "🚀 Tutorial 1: Run your First DAG in Airflow | MLOps With Apache Airflow Series",
   "visualizacoes": 632
  },
  "y5GPKA8yQLo": {
@@ -4352,6 +4915,7 @@
   "canal": "Marcus Vinícius Augusto",
   "curtidas": 23,
   "publicado": "10 de set. de 2024",
+  "titulo": "Amazon Athena - o que é PARTIÇÃO e formato PARQUET  ? Vídeo em português do Brasil",
   "visualizacoes": 382
  },
  "yJwD2ii4pEY": {
@@ -4359,6 +4923,7 @@
   "canal": "Milson Antonio",
   "curtidas": 50,
   "publicado": "13 de nov. de 2023",
+  "titulo": "Gerando e Adicionando Chave SSH GitHub [4 MIN]",
   "visualizacoes": 955
  },
  "yXteW40X4-s": {
@@ -4367,6 +4932,7 @@
   "curtidas": 2,
   "idioma": "en",
   "publicado": "4 de ago. de 2026",
+  "titulo": "What is Data Leakage?",
   "visualizacoes": 24
  },
  "ycZZs4371us": {
@@ -4374,6 +4940,7 @@
   "canal": "DataDev Engineering",
   "curtidas": 1482,
   "publicado": "20 de abr. de 2022",
+  "titulo": "PySpark - Aula 01 - Fundamentos - Tutorial em Português na Prática",
   "visualizacoes": 28402
  },
  "z04UFxhm2w8": {
@@ -4381,6 +4948,7 @@
   "canal": "Área Tech Angola",
   "curtidas": 50,
   "publicado": "2 de jun. de 2025",
+  "titulo": "Como Trabalhar com dados JSON em Python: Leitura, Escrita e Consumo de APIs",
   "visualizacoes": 534
  },
  "z9zdf63NV1I": {
@@ -4388,6 +4956,7 @@
   "canal": "Bits Conceituais",
   "curtidas": 113,
   "publicado": "29 de nov. de 2025",
+  "titulo": "Entenda como o HTTP e o HTTPS funcionam",
   "visualizacoes": 868
  },
  "zIXtfpUAQWE": {
@@ -4396,6 +4965,7 @@
   "curtidas": 50,
   "idioma": "en",
   "publicado": "28 de jul. de 2026",
+  "titulo": "Terraform + GitHub Actions with OIDC: Provision AWS Infrastructure Without Access Keys",
   "visualizacoes": 2330
  },
  "zUkPNun2wlM": {
@@ -4403,6 +4973,7 @@
   "canal": "Wallace Camargo",
   "curtidas": 131,
   "publicado": "6 de mar. de 2022",
+  "titulo": "CTE  - WITH - SQL Server (Tabela Virtual)",
   "visualizacoes": 3737
  },
  "zUwZNb5Vc1U": {
@@ -4410,6 +4981,7 @@
   "canal": "Otávio Miranda",
   "curtidas": 1089,
   "publicado": "1 de ago. de 2022",
+  "titulo": "Python Dataclasses - pare de criar classes desnecessárias",
   "visualizacoes": 14144
  },
  "zVo8Mv_i2Z8": {
@@ -4418,6 +4990,7 @@
   "curtidas": 63,
   "idioma": "en",
   "publicado": "7 de ago. de 2025",
+  "titulo": "Get started with dbt and Airflow using Cosmos",
   "visualizacoes": 4720
  },
  "zX3pMXmRaPE": {
@@ -4426,6 +4999,7 @@
   "curtidas": 10,
   "idioma": "en",
   "publicado": "15 de out. de 2026",
+  "titulo": "Build an MCP Server in Python (SDK v2) – Full Beginner Tutorial",
   "visualizacoes": 864
  },
  "zei8Zz-7KRY": {
@@ -4434,6 +5008,7 @@
   "curtidas": 0,
   "idioma": "en",
   "publicado": "12 de out. de 2026",
+  "titulo": "Build Real-Time CDC with PostgreSQL, Debezium & Apache Kafka in 10 Mins!",
   "visualizacoes": 62
  },
  "zfOfrBo_338": {
@@ -4441,6 +5016,7 @@
   "canal": "TecEdu4All",
   "curtidas": 30,
   "publicado": "10 de abr. de 2024",
+  "titulo": "Internacionalização de conteúdo no React com a react-i18next",
   "visualizacoes": 730
  },
  "zqHdLyYtOGw": {
@@ -4449,6 +5025,7 @@
   "curtidas": 27,
   "idioma": "en",
   "publicado": "12 de dez. de 2024",
+  "titulo": "The power of Python's abstract base classes",
   "visualizacoes": 1038
  }
 }

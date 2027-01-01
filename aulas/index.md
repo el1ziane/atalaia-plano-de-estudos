@@ -19,7 +19,7 @@ Muitas aulas terminam com cursos gratuitos ou baratos que dão certificado sobre
 
 ## De onde vem o conteúdo
 
-- As explicações foram escritas com ajuda de IA e se baseiam nas leituras 📄 de cada assunto, quase sempre a documentação oficial. Se algo parecer diferente, vale a documentação.
+- As explicações foram escritas com ajuda de IA e se baseiam nas leituras 📄 de cada assunto, quase sempre a documentação oficial. No fim de cada aula, a seção **📚 Referências** reúne autor, título, endereço e mês da consulta de cada uma. Se algo parecer diferente, vale a documentação.
 - Os exemplos em Python e em SQL foram executados, e os testes dos laboratórios passam com as soluções mostradas ou, a partir da semana 31, com uma solução de conferência que não aparece na aula. Os exemplos com Docker e os que dependem de digitação ou da internet tiveram só a escrita conferida. Nas semanas 183 a 190, a infraestrutura foi criada em um emulador da AWS, e cada aula diz o que não pôde ser executado sem uma conta de verdade.
 - A prática no navegador usa [Pyodide](https://pyodide.org/) (o Python compilado para rodar na página) e [DuckDB-Wasm](https://duckdb.org/docs/stable/clients/wasm/overview). O DuckDB do navegador é a versão 1.5, um pouco anterior à 2 que você instala. Os exemplos e exercícios foram conferidos nas duas.
 - Os vídeos foram escolhidos por quatro critérios: **assunto, data, visualizações e curtidas**. Ao lado de cada um aparecem o canal, o ano e o público, consultados em dezembro de 2026. Se o vídeo é anterior a 2022, a aula diz por que ele ficou. Quando havia pouca opção sobre um assunto, o mais próximo do tema ganhou do mais visto.

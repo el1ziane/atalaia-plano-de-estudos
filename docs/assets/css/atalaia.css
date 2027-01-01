@@ -897,3 +897,12 @@
     visibility: hidden;
   }
 }
+
+/* Referências no fim da aula */
+#referencias ~ ul {
+  font-size: 0.7rem;
+}
+
+#referencias ~ ul li {
+  overflow-wrap: anywhere;
+}

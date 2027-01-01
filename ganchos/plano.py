@@ -11,6 +11,7 @@ Para mudar uma aula, edite aulas/semana-NNN.md.
 import hashlib
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 from mkdocs.exceptions import PluginError
@@ -226,6 +227,89 @@ def ler_aula(nome):
     return {"assuntos": assuntos, "corpo": corpo}
 
 
+# ---------- Referências de cada aula ----------
+
+LINK = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])+)\]\((https?://(?:[^()\s]|\([^()\s]*\))+)\)")
+# Começos de título que só repetem quem publicou, quando o nome não é igual ao do autor.
+REPETIDOS = {"AWS", "Google SRE", "Google SRE Book", "Google SRE Workbook", "GitHub Docs", "Microsoft Learn", "MDN", "Martin Fowler"}
+
+
+def ler_fontes():
+    fontes = json.loads((AULAS / "fontes.json").read_text(encoding="utf-8"))
+    fontes["acesso"] = {int(s): mes for s, mes in fontes["acesso"].items()}
+    return fontes
+
+
+def sem_formato(texto):
+    """Título limpo: sem crases nem emojis, e com os sinais do Markdown e do HTML neutralizados."""
+    texto = "".join(c for c in texto.replace("`", "") if unicodedata.category(c) not in ("So", "Cf", "Mn", "Sk", "Co"))
+    texto = re.sub(r"[&*_\[\]<>|#$~\\{}]", lambda m: f"&#{ord(m[0])};", texto)
+    return re.sub(r"\s+", " ", texto).strip()
+
+
+def pontuar(partes):
+    """Junta as partes com ponto. Parte que já termina em ponto, ? ou ! não ganha outro."""
+    return " ".join(p if re.search(r"[.?!…]\**$", p) else f"{p}." for p in partes)
+
+
+def referencia(titulo, url, fontes, acesso):
+    """Uma leitura no formato AUTOR. **Título**. Local, ano. Disponível em... Acesso em..."""
+    endereco = url.split("://", 1)[1]
+    donos = [d for d in fontes["autores"] if endereco.startswith(d)]
+    dados = {"autor": fontes["autores"][max(donos, key=len)]} if donos else {}
+    for comeco in sorted((c for c in fontes["obras"] if url.startswith(c)), key=len):
+        dados |= fontes["obras"][comeco]
+    if "autor" not in dados:
+        raise PluginError(f"Leitura sem autor em aulas/fontes.json: {url}")
+    autor = dados["autor"]
+    if "titulo" not in dados:
+        antes, dois_pontos, depois = titulo.replace("`", "").partition(": ")
+        if dois_pontos and (antes in REPETIDOS or antes.lower() in autor.lower()):
+            titulo = depois
+        titulo = titulo.replace("`", "")
+        # Nomes de módulos e funções (asyncio, st.file_uploader) ficam como são.
+        if re.match(r"(?!(?:dbt|kubectl|src|data-diff) )[a-zà-ú]+ ", titulo):
+            titulo = titulo[0].upper() + titulo[1:]
+    titulo = sem_formato(dados.get("titulo", titulo))
+    autor = autor if "," in autor else autor.upper()
+    # Projeto que é autor de si mesmo (PyOD, Gitleaks) entra só pelo título.
+    texto = [] if sem_formato(autor).lower() == titulo.lower() else [sem_formato(autor)]
+    texto += [titulo, f"*In*: **{sem_formato(dados['obra'])}**"] if "obra" in dados else [f"**{titulo}**"]
+    local = ", ".join(str(dados[c]) for c in ("local", "ano") if c in dados)
+    if local:
+        texto.append(local)
+    site = endereco.split("/")[0].removeprefix("www.")
+    texto += [f"Disponível em: [{site}]({url})", f"Acesso em: {acesso}"]
+    return pontuar(texto)
+
+
+def bloco_de_referencias(aula, semana):
+    """Lista, no fim da aula, tudo o que ela indica em 📄 e 🎬."""
+    fontes = ler_fontes()
+    videos = json.loads((AULAS / "videos.json").read_text(encoding="utf-8"))
+    acesso = fontes["acesso"][max(s for s in fontes["acesso"] if s <= semana)]
+    leituras, filmes = {}, {}
+    for assunto in aula["assuntos"]:
+        for titulo, url in LINK.findall("\n".join(assunto["leituras"])):
+            leituras.setdefault(url, referencia(titulo, url, fontes, acesso))
+        for titulo, url in LINK.findall("\n".join(assunto["videos"])):
+            codigo = re.search(r"v=([\w-]{11})", url)[1]
+            v = videos[codigo]
+            filmes.setdefault(codigo, pontuar([
+                sem_formato(v["canal"].upper()), f"**{sem_formato(v.get('titulo', titulo))}**", f"YouTube, {v['ano']}",
+                f"Disponível em: [youtube.com](https://www.youtube.com/watch?v={codigo})", f"Acesso em: {acesso}",
+            ]))
+
+    def lista(itens):
+        return "\n".join(f"- {i}" for i in sorted(itens.values(), key=str.casefold))
+
+    return (
+        "\n\n## 📚 Referências { #referencias }\n\n"
+        "As explicações desta aula se baseiam nas leituras abaixo. Os vídeos são material de apoio.\n\n"
+        f"**Leituras**\n\n{lista(leituras)}\n\n**Vídeos**\n\n{lista(filmes)}\n"
+    )
+
+
 # ---------- Prática no navegador ----------
 
 # Exemplo de aula com o botão "Editar e rodar": um comentário na linha de cima.
@@ -351,7 +435,8 @@ def paginas_do_curso(trilhas):
                 f"<span markdown>[Exercícios e projeto da semana {numero}]({semana})</span></p>\n\n"
             )
             fim = f"\n\n[Voltar à semana {numero} e marcar o que concluí]({semana}){{ .md-button .md-button--primary }}"
-            criar(caminho, f"Aula {numero}: {s['tema']}", aulas[s["id"]]["corpo"] + bloco_de_certificados(numero, s["fim"]) + fim,
+            criar(caminho, f"Aula {numero}: {s['tema']}", aulas[s["id"]]["corpo"] + bloco_de_certificados(numero, s["fim"])
+                  + bloco_de_referencias(aulas[s["id"]], numero) + fim,
                   f"Aula opcional da semana {numero}: {s['tema']}.", topo)
             tabela += f"| {numero} | [{s['tema']}](aula-{numero:03d}.md) | [Abrir](aula-{numero:03d}.md#laboratorio) |\n"
             filhos.append({f"{numero}. {s['tema']}": caminho})

@@ -1,0 +1,489 @@
+{
+ "_leia": "De onde sai a seção Referências de cada aula. 'autores': começo do endereço -> autor ou organização (vale o mais longo). 'obras': autor, obra, título, local e ano de um endereço ou de tudo o que começa com ele. 'acesso': mês da consulta, por semana inicial.",
+ "acesso": {
+  "1": "dez. 2026",
+  "191": "jan. 2027"
+ },
+ "autores": {
+  "12factor.net": "WIGGINS, Adam",
+  "airflow.apache.org": "Apache Airflow",
+  "alembic.sqlalchemy.org": "SQLAlchemy",
+  "altair-viz.github.io": "Vega-Altair",
+  "anthropic.com": "Anthropic",
+  "apscheduler.readthedocs.io": "APScheduler",
+  "arrow.apache.org": "Apache Arrow",
+  "atlan.com": "Atlan",
+  "aws.amazon.com": "Amazon Web Services",
+  "benchmark.clickhouse.com": "ClickHouse",
+  "bird-bench.github.io": "BIRD-SQL",
+  "bitol-io.github.io": "Bitol",
+  "bloomberg.github.io": "Bloomberg",
+  "bytecodealliance.github.io": "Bytecode Alliance",
+  "caddyserver.com": "Caddy",
+  "cheatsheetseries.owasp.org": "OWASP",
+  "cloud.google.com": "Google Cloud",
+  "code.visualstudio.com": "Microsoft",
+  "codemirror.net": "CodeMirror",
+  "copier.readthedocs.io": "Copier",
+  "ctruong.perso.math.cnrs.fr": "TRUONG, Charles",
+  "cyclonedx.org": "CycloneDX",
+  "datafusion.apache.org": "Apache DataFusion",
+  "debezium.io": "Debezium",
+  "developer.chrome.com": "Google",
+  "developer.hashicorp.com": "HashiCorp",
+  "developer.mozilla.org": "MDN Web Docs",
+  "developers.google.com": "Google",
+  "developers.llamaindex.ai": "LlamaIndex",
+  "diataxis.fr": "PROCIDA, Daniele",
+  "doc.rust-lang.org": "Rust",
+  "docs.astral.sh": "Astral",
+  "docs.awesomeapi.com.br": "AwesomeAPI",
+  "docs.aws.amazon.com": "Amazon Web Services",
+  "docs.cloud.google.com": "Google Cloud",
+  "docs.confluent.io": "Confluent",
+  "docs.databricks.com": "Databricks",
+  "docs.docker.com": "Docker",
+  "docs.evidentlyai.com": "Evidently AI",
+  "docs.getdbt.com": "dbt Labs",
+  "docs.getmoto.org": "Moto",
+  "docs.github.com": "GitHub",
+  "docs.gofiber.io": "Fiber",
+  "docs.ollama.com": "Ollama",
+  "docs.open-metadata.org": "OpenMetadata",
+  "docs.polars.io": "Polars",
+  "docs.pydantic.dev": "Pydantic",
+  "docs.pytest.org": "pytest",
+  "docs.python.org": "Python Software Foundation",
+  "docs.ragas.io": "Ragas",
+  "docs.rs/arrow": "Apache Arrow",
+  "docs.rs/datafusion": "Apache DataFusion",
+  "docs.rs/pyo3-arrow": "pyo3-arrow",
+  "docs.scipy.org": "SciPy",
+  "docs.sigstore.dev": "Sigstore",
+  "docs.sqlalchemy.org": "SQLAlchemy",
+  "docs.streamlit.io": "Streamlit",
+  "docs.wasmtime.dev": "Bytecode Alliance",
+  "duckdb.org": "DuckDB",
+  "duckdblabs.github.io": "DuckDB Labs",
+  "educa.ibge.gov.br": "IBGE",
+  "el1ziane.github.io": "Atalaia",
+  "eslint.org": "ESLint",
+  "faker.readthedocs.io": "Faker",
+  "fastapi.tiangolo.com": "FastAPI",
+  "filesystem-spec.readthedocs.io": "fsspec",
+  "flink.apache.org": "Apache Flink",
+  "genai.owasp.org": "OWASP",
+  "git-scm.com": "Git",
+  "github.com/DataTalksClub": "DataTalks.Club",
+  "github.com/Textualize": "Textualize",
+  "github.com/awslabs": "Amazon Web Services",
+  "github.com/benchmark-action": "github-action-benchmark",
+  "github.com/benfred": "py-spy",
+  "github.com/charmbracelet": "Charm",
+  "github.com/datafold": "Datafold",
+  "github.com/ggml-org": "llama.cpp",
+  "github.com/gitleaks": "Gitleaks",
+  "github.com/glideapps": "Glide",
+  "github.com/i18next": "i18next",
+  "github.com/kubernetes-client": "Kubernetes",
+  "github.com/leeoniya": "uPlot",
+  "github.com/microsoft": "Microsoft",
+  "github.com/redhat-developer": "Red Hat",
+  "github.com/rust-lang": "Rust",
+  "github.com/testmoapp": "Testmo",
+  "github.com/tobymao/sqlglot": "SQLGlot",
+  "github.com/yzhao062": "PyOD",
+  "google.github.io": "Google",
+  "grafana.com": "Grafana Labs",
+  "helm.sh": "Helm",
+  "hub.docker.com/_/postgres": "PostgreSQL Global Development Group",
+  "huggingface.co": "Hugging Face",
+  "hypothesis.readthedocs.io": "Hypothesis",
+  "iceberg.apache.org": "Apache Iceberg",
+  "itl.nist.gov": "NIST",
+  "jinja.palletsprojects.com": "Jinja",
+  "json-schema.org": "JSON Schema",
+  "kafka.apache.org": "Apache Kafka",
+  "keyring.readthedocs.io": "keyring",
+  "kubernetes.io": "Kubernetes",
+  "lark-parser.readthedocs.io": "Lark",
+  "learn.microsoft.com": "Microsoft",
+  "learnxinyminutes.com": "Learn X in Y Minutes",
+  "maplibre.org": "MapLibre",
+  "martinfowler.com": "FOWLER, Martin",
+  "matplotlib.org": "Matplotlib",
+  "mermaid.js.org": "Mermaid",
+  "mlflow.org": "MLflow",
+  "modelcontextprotocol.io": "Model Context Protocol",
+  "monorepo.tools": "Monorepo.tools",
+  "networkx.org": "NetworkX",
+  "nngroup.com": "Nielsen Norman Group",
+  "nodejs.org": "Node.js",
+  "numpy.org": "NumPy",
+  "openai.com": "OpenAI",
+  "openid.net": "OpenID Foundation",
+  "openlineage.io": "OpenLineage",
+  "openmetadatastandards.org": "OpenMetadata",
+  "opensource.guide": "GitHub",
+  "opentelemetry.io": "OpenTelemetry",
+  "owasp.org": "OWASP",
+  "packaging.python.org": "Python Packaging Authority",
+  "pair.withgoogle.com": "Google",
+  "pandas.pydata.org": "pandas",
+  "parquet.apache.org": "Apache Parquet",
+  "platform.claude.com": "Anthropic",
+  "playwright.dev": "Playwright",
+  "pluggy.readthedocs.io": "pluggy",
+  "pnpm.io": "pnpm",
+  "postgis.net": "PostGIS",
+  "pre-commit.com": "pre-commit",
+  "prettier.io": "Prettier",
+  "principlesofchaos.org": "Principles of Chaos Engineering",
+  "prometheus.io": "Prometheus",
+  "pt-br.react.dev": "React",
+  "pt.wikipedia.org": "Wikipédia",
+  "py.sdk.modelcontextprotocol.io": "Model Context Protocol",
+  "pydantic.dev": "Pydantic",
+  "pyinstaller.org": "PyInstaller",
+  "pyo3.rs": "PyO3",
+  "pytest-benchmark.readthedocs.io": "pytest-benchmark",
+  "pyyaml.org": "PyYAML",
+  "react.dev": "React",
+  "react.i18next.com": "i18next",
+  "reactflow.dev": "React Flow",
+  "reactrouter.com": "React Router",
+  "redux.js.org": "Redux",
+  "refactoring.com": "FOWLER, Martin",
+  "requests.readthedocs.io": "Requests",
+  "response.pagerduty.com": "PagerDuty",
+  "rjsf-team.github.io": "react-jsonschema-form",
+  "rust-cli.github.io": "Rust",
+  "rust-lang.org": "Rust",
+  "scikit-learn.org": "scikit-learn",
+  "skops.readthedocs.io": "skops",
+  "snyk.io": "Snyk",
+  "spark.apache.org": "Apache Spark",
+  "spider2-sql.github.io": "Spider 2.0",
+  "sqlbolt.com": "SQLBolt",
+  "sqlglot.com": "SQLGlot",
+  "squidfunk.github.io": "Material for MkDocs",
+  "stamina.hynek.me": "stamina",
+  "tailwindcss.com": "Tailwind CSS",
+  "tanstack.com": "TanStack",
+  "testcontainers-python.readthedocs.io": "Testcontainers",
+  "testing-library.com": "Testing Library",
+  "trino.io": "Trino",
+  "trivy.dev": "Trivy",
+  "turborepo.dev": "Turborepo",
+  "typer.tiangolo.com": "Typer",
+  "typing.python.org": "Python Software Foundation",
+  "ubuntu.com": "Ubuntu",
+  "ui.shadcn.com": "shadcn/ui",
+  "use-the-index-luke.com": "WINAND, Markus",
+  "v2.tauri.app": "Tauri",
+  "vcrpy.readthedocs.io": "VCR.py",
+  "vite.dev": "Vite",
+  "vitest.dev": "Vitest",
+  "web.dev": "Google",
+  "wiki.postgresql.org": "PostgreSQL Global Development Group",
+  "wiki.python.org": "Python Software Foundation",
+  "www.alura.com.br": "Alura",
+  "www.anthropic.com": "Anthropic",
+  "www.atlassian.com": "Atlassian",
+  "www.confluent.io": "Confluent",
+  "www.databricks.com": "Databricks",
+  "www.debian.org": "Debian",
+  "www.evidentlyai.com": "Evidently AI",
+  "www.finops.org": "FinOps Foundation",
+  "www.gnu.org": "GNU",
+  "www.gov.br/anpd": "ANPD",
+  "www.ibge.gov.br": "IBGE",
+  "www.ibm.com": "IBM",
+  "www.ime.usp.br": "FEOFILOFF, Paulo",
+  "www.keycloak.org": "Keycloak",
+  "www.kimballgroup.com": "Kimball Group",
+  "www.martinfowler.com": "FOWLER, Martin",
+  "www.maturin.rs": "PyO3",
+  "www.metabase.com": "Metabase",
+  "www.mkdocs.org": "MkDocs",
+  "www.nngroup.com": "Nielsen Norman Group",
+  "www.openpolicyagent.org": "Open Policy Agent",
+  "www.planalto.gov.br": "Brasil",
+  "www.postgresql.org": "PostgreSQL Global Development Group",
+  "www.snowflake.com": "Snowflake",
+  "www.sqlite.org": "SQLite",
+  "www.statsmodels.org": "statsmodels",
+  "www.typescriptlang.org": "TypeScript",
+  "www.w3.org": "W3C",
+  "zustand.docs.pmnd.rs": "Zustand"
+ },
+ "obras": {
+  "https://git-scm.com/book/": {
+   "autor": "CHACON, Scott; STRAUB, Ben",
+   "obra": "Pro Git",
+   "local": "Apress",
+   "ano": 2014
+  },
+  "https://sre.google/sre-book/": {
+   "autor": "BEYER, Betsy et al. (org.)",
+   "obra": "Site Reliability Engineering",
+   "local": "O'Reilly"
+  },
+  "https://sre.google/workbook/": {
+   "autor": "BEYER, Betsy et al. (org.)",
+   "obra": "The Site Reliability Workbook",
+   "local": "O'Reilly",
+   "ano": 2018
+  },
+  "https://otexts.com/fpppy/": {
+   "autor": "HYNDMAN, Rob J. et al.",
+   "obra": "Forecasting: Principles and Practice, the Pythonic Way",
+   "local": "OTexts"
+  },
+  "https://craftinginterpreters.com/": {
+   "autor": "NYSTROM, Robert",
+   "obra": "Crafting Interpreters"
+  },
+  "https://doc.rust-lang.org/book/": {
+   "autor": "KLABNIK, Steve; NICHOLS, Carol; KRYCHO, Chris",
+   "obra": "The Rust Programming Language"
+  },
+  "https://google.github.io/comprehensive-rust/": {
+   "autor": "Google",
+   "obra": "Comprehensive Rust"
+  },
+  "https://12factor.net/": {
+   "autor": "WIGGINS, Adam",
+   "obra": "The Twelve-Factor App"
+  },
+  "https://martinfowler.com/articles/data-contracts.html": {
+   "autor": "HARRER, Simon; WIDER, Arif",
+   "titulo": "Data Contracts",
+   "local": "martinfowler.com",
+   "ano": 2026
+  },
+  "https://martinfowler.com/articles/data-mesh-principles.html": {
+   "autor": "DEHGHANI, Zhamak",
+   "titulo": "Data Mesh Principles and Logical Architecture",
+   "local": "martinfowler.com",
+   "ano": 2020
+  },
+  "https://martinfowler.com/articles/practical-test-pyramid.html": {
+   "autor": "VOCKE, Ham",
+   "titulo": "The Practical Test Pyramid",
+   "local": "martinfowler.com",
+   "ano": 2018
+  },
+  "https://www.nngroup.com/articles/ten-usability-heuristics/": {
+   "autor": "NIELSEN, Jakob",
+   "titulo": "10 Usability Heuristics for User Interface Design",
+   "local": "Nielsen Norman Group",
+   "ano": 1994
+  },
+  "https://www.nngroup.com/articles/usability-testing-101/": {
+   "autor": "MORAN, Kate; ROSALA, Maria",
+   "titulo": "Usability Testing 101",
+   "local": "Nielsen Norman Group",
+   "ano": 2026
+  },
+  "https://www.nngroup.com/articles/error-message-guidelines/": {
+   "autor": "NEUSESSER, Tim; SUNWALL, Evan",
+   "titulo": "Error-Message Guidelines",
+   "local": "Nielsen Norman Group",
+   "ano": 2023
+  },
+  "https://www.nngroup.com/articles/explainable-ai/": {
+   "autor": "CHAN, Megan",
+   "titulo": "Explainable AI in Chat Interfaces",
+   "local": "Nielsen Norman Group",
+   "ano": 2025
+  },
+  "https://dataintensive.net/": {
+   "autor": "KLEPPMANN, Martin",
+   "titulo": "Designing Data-Intensive Applications",
+   "local": "O'Reilly"
+  },
+  "https://www.oreilly.com/library/view/fundamentals-of-data/": {
+   "autor": "REIS, Joe; HOUSLEY, Matt",
+   "titulo": "Fundamentals of Data Engineering",
+   "local": "O'Reilly",
+   "ano": 2022
+  },
+  "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/": {
+   "autor": "AKIDAU, Tyler",
+   "titulo": "Streaming 101: The World Beyond Batch",
+   "local": "O'Reilly Radar",
+   "ano": 2015
+  },
+  "https://www.oreilly.com/radar/questioning-the-lambda-architecture/": {
+   "autor": "KREPS, Jay",
+   "titulo": "Questioning the Lambda Architecture",
+   "local": "O'Reilly Radar",
+   "ano": 2014
+  },
+  "https://www.industrialempathy.com/posts/design-docs-at-google/": {
+   "autor": "UBL, Malte",
+   "titulo": "Design Docs at Google",
+   "ano": 2020
+  },
+  "https://motherduck.com/blog/big-data-is-dead/": {
+   "autor": "TIGANI, Jordan",
+   "titulo": "Big Data is Dead",
+   "local": "MotherDuck",
+   "ano": 2023
+  },
+  "https://basecamp.com/shapeup": {
+   "autor": "SINGER, Ryan",
+   "titulo": "Shape Up: Stop Running in Circles and Ship Work that Matters",
+   "local": "Basecamp"
+  },
+  "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions": {
+   "autor": "NYGARD, Michael",
+   "titulo": "Documenting Architecture Decisions",
+   "local": "Cognitect",
+   "ano": 2011
+  },
+  "https://hamel.dev/blog/posts/evals/": {
+   "autor": "HUSAIN, Hamel",
+   "titulo": "Your AI Product Needs Evals",
+   "ano": 2024
+  },
+  "https://www.noidea.dog/glue": {
+   "autor": "REILLY, Tanya",
+   "titulo": "Being Glue",
+   "ano": 2019
+  },
+  "https://en.algorithmica.org/hpc/": {
+   "autor": "SLOTIN, Sergey",
+   "titulo": "Algorithms for Modern Hardware",
+   "local": "Algorithmica"
+  },
+  "https://samwho.dev/reservoir-sampling/": {
+   "autor": "ROSE, Sam",
+   "titulo": "Reservoir Sampling",
+   "ano": 2025
+  },
+  "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/": {
+   "autor": "WILLISON, Simon",
+   "titulo": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+   "ano": 2025
+  },
+  "https://www.brendangregg.com/flamegraphs.html": {
+   "autor": "GREGG, Brendan",
+   "titulo": "Flame Graphs"
+  },
+  "https://www.tylervigen.com/spurious-correlations": {
+   "autor": "VIGEN, Tyler",
+   "titulo": "Spurious Correlations"
+  },
+  "https://peps.python.org/pep-0257/": {
+   "autor": "GOODGER, David; VAN ROSSUM, Guido",
+   "titulo": "PEP 257: Docstring Conventions",
+   "local": "Python Enhancement Proposals",
+   "ano": 2001
+  },
+  "https://semver.org/": {
+   "autor": "PRESTON-WERNER, Tom",
+   "titulo": "Versionamento Semântico 2.0.0"
+  },
+  "https://keepachangelog.com/": {
+   "autor": "LACAN, Olivier",
+   "titulo": "Mantenha um Changelog"
+  },
+  "https://arxiv.org/html/2407.18649v1": {
+   "autor": "PAPASTERGIOS, Vasileios; GOUNARIS, Anastasios",
+   "titulo": "A survey of open-source data quality tools: shedding light on the materialization of data quality dimensions in practice",
+   "local": "arXiv",
+   "ano": 2024
+  },
+  "https://arxiv.org/pdf/2303.01227": {
+   "autor": "DU PISANIE, Johan et al.",
+   "titulo": "A critical review of existing and new population stability testing procedures in credit risk scoring",
+   "local": "arXiv",
+   "ano": 2023
+  },
+  "https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf": {
+   "autor": "SCHELTER, Sebastian et al.",
+   "titulo": "Automating Large-Scale Data Quality Verification",
+   "local": "Proceedings of the VLDB Endowment, v. 11",
+   "ano": 2018
+  },
+  "https://pdet.github.io/assets/papers/benchmarking.pdf": {
+   "autor": "RAASVELDT, Mark et al.",
+   "titulo": "Fair Benchmarking Considered Difficult: Common Pitfalls In Database Performance Testing",
+   "local": "DBTest",
+   "ano": 2018
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5017929": {
+   "autor": "GRABOWSKI, Beatrice",
+   "titulo": "“P < 0.05” Might Not Mean What You Think: American Statistical Association Clarifies P Values",
+   "local": "Journal of the National Cancer Institute, v. 108, n. 8",
+   "ano": 2016
+  },
+  "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm": {
+   "autor": "Brasil",
+   "titulo": "Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados Pessoais",
+   "ano": 2018
+  },
+  "https://docs.python.org/pt-br/3/tutorial/controlflow.html#the-range-function": {
+   "titulo": "A função range()"
+  },
+  "https://docs.python.org/pt-br/3/library/collections.html#collections.Counter": {
+   "titulo": "collections.Counter"
+  },
+  "https://docs.python.org/pt-br/3/using/cmdline.html#cmdoption-X": {
+   "titulo": "Opção -X importtime"
+  },
+  "https://faker.readthedocs.io/en/stable/locales/pt_BR.html": {
+   "titulo": "Dados do Brasil (pt_BR)"
+  },
+  "https://refactoring.com/catalog/": {
+   "titulo": "Catalog of Refactorings"
+  },
+  "https://pyyaml.org/wiki/PyYAMLDocumentation": {
+   "titulo": "PyYAML Documentation"
+  },
+  "https://typer.tiangolo.com/tutorial/commands/help/": {
+   "titulo": "Command Help"
+  },
+  "https://github.com/Textualize/rich": {
+   "titulo": "Rich (repositório)"
+  },
+  "https://docs.astral.sh/ruff/integrations/": {
+   "titulo": "Ruff: Integrations"
+  },
+  "https://sqlbolt.com/lesson/select_queries_order_of_execution": {
+   "titulo": "SQL Lesson 12: Order of execution of a Query"
+  },
+  "https://hub.docker.com/_/postgres": {
+   "titulo": "Imagem oficial do PostgreSQL no Docker Hub"
+  },
+  "https://duckdb.org/docs/2.0/sql/functions/window_functions": {
+   "titulo": "Window Functions"
+  },
+  "https://www.postgresql.org/docs/current/datatype.html": {
+   "titulo": "Data Types"
+  },
+  "https://github.com/redhat-developer/vscode-yaml": {
+   "titulo": "YAML Language Support (extensão do VS Code)"
+  },
+  "https://github.com/testmoapp/junitxml": {
+   "titulo": "JUnit XML file format"
+  },
+  "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.dag.ancestors.html": {
+   "titulo": "NetworkX: ancestors"
+  },
+  "https://docs.getdbt.com/reference/resource-configs/severity": {
+   "titulo": "dbt: severity, error_if e warn_if"
+  },
+  "https://github.com/tobymao/sqlglot/blob/main/sqlglot/lineage.py": {
+   "titulo": "SQLGlot: lineage.py (código-fonte)"
+  },
+  "https://git-scm.com/book/pt-br/v2/Ramifica%C3%A7%C3%A3o-Branching-no-Git-Rebase-Rebasing": {
+   "titulo": "Rebase"
+  },
+  "https://sqlbolt.com/lesson/select_queries_with_aggregates_pt_2": {
+   "titulo": "Lição 11: Queries with aggregates (parte 2)"
+  }
+ }
+}
