@@ -21,6 +21,7 @@ Este plano parte do **zero em programação** e termina no projeto completo. Dur
 - Seções de apoio: **2** traz o modo servidor, o OpenMetadata × dbt e a comparação com Java; o **Apêndice A** detalha a semana 31, o **Apêndice B** lista os conectores, o **Apêndice C** é o glossário e o **Apêndice D** reúne as colas rápidas.
 - **Curso opcional:** as semanas 1 a 190 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
 - **Estuda em uma instituição de ensino?** A seção 1.3 diz o que ativar do pacote de estudante do GitHub, e em qual semana.
+- **Flashcards:** cada semana concluída no site libera um [baralho de perguntas e respostas](https://el1ziane.github.io/atalaia-plano-de-estudos/flashcards/).
 - **Começando do zero?** Prepare o computador com a seção 1.2 antes da semana 1.
 - Em **Projeto no Git** cada semana indica repositório, commits esperados, conteúdo mínimo e versão. Nomes, estruturas, modelo de README, comandos e boas práticas estão na **seção 1.1**.
 

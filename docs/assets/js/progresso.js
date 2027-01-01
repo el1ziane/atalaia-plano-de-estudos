@@ -246,6 +246,143 @@
     }).catch(function () { alvo.textContent = "Não foi possível carregar a revisão. Recarregue a página."; });
   }
 
+  // ---------- Flashcards ----------
+  // Cada semana concluída libera um baralho. O que a pessoa já sabe fica neste navegador.
+  var CHAVE_CARTOES = "atalaia-flashcards";
+  var POR_MISTURA = 20;
+
+  function embaralhar(lista) {
+    var l = lista.slice();
+    for (var i = l.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1)), x = l[i];
+      l[i] = l[j];
+      l[j] = x;
+    }
+    return l;
+  }
+
+  function botaoDe(texto, principal, acao) {
+    var b = criar("button", "md-button" + (principal ? " md-button--primary" : ""), texto);
+    b.type = "button";
+    b.addEventListener("click", acao);
+    return b;
+  }
+
+  function paginaDeFlashcards(trilhas) {
+    var alvo = document.getElementById("painel-flashcards");
+    if (!alvo) return Promise.resolve();
+    return fetch(BASE + "assets/flashcards.json").then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (baralhos) {
+      var semanas = trilhas.reduce(function (l, t) { return l.concat(t.semanas); }, [])
+        .filter(function (s) { return baralhos[s.id]; });
+
+      function faltam(cartoes) {
+        var sei = lerChave(CHAVE_CARTOES);
+        return cartoes.filter(function (c) { return !sei[c.id]; });
+      }
+
+      function lista() {
+        var feitas = ler();
+        var abertas = semanas.filter(function (s) { return feitas[s.id]; });
+        var partes = [];
+        if (!abertas.length) {
+          partes.push(criar("p", "", "Nenhum baralho liberado ainda. Marque uma semana inteira como concluída e o baralho dela aparece aqui."));
+          partes.push(botaoDe("Experimentar 5 cartões da semana 1", true, function () {
+            estudar("Amostra da semana 1", baralhos[semanas[0].id].slice(0, 5), true);
+          }));
+          alvo.replaceChildren.apply(alvo, partes);
+          return;
+        }
+        if (abertas.length > 1) {
+          partes.push(botaoDe("Misturar todas as semanas", true, function () {
+            var todos = abertas.reduce(function (l, s) { return l.concat(baralhos[s.id]); }, []);
+            var novos = embaralhar(faltam(todos)), vistos = embaralhar(todos).filter(function (c) { return novos.indexOf(c) < 0; });
+            estudar("Todas as semanas", novos.concat(vistos).slice(0, POR_MISTURA));
+          }));
+        }
+        var ul = criar("ul", "baralhos");
+        abertas.slice().reverse().forEach(function (s) {
+          var todos = baralhos[s.id], resta = faltam(todos), li = criar("li");
+          li.appendChild(criar("strong", "", s.rotulo + ": " + s.tema));
+          li.appendChild(criar("span", "baralho-conta", "Você sabe " + (todos.length - resta.length) + " de " + todos.length));
+          var botoes = criar("span", "baralho-botoes");
+          if (resta.length && resta.length < todos.length) {
+            botoes.appendChild(botaoDe("Só os que faltam", true, function () { estudar(s.rotulo, resta); }));
+          }
+          botoes.appendChild(botaoDe("Estudar todos", !resta.length || resta.length === todos.length, function () { estudar(s.rotulo, todos); }));
+          li.appendChild(botoes);
+          ul.appendChild(li);
+        });
+        partes.push(ul);
+        alvo.replaceChildren.apply(alvo, partes);
+      }
+
+      // Cartão errado volta para o fim da fila, até a pessoa acertar todos.
+      function estudar(nome, cartoes, amostra) {
+        var fila = embaralhar(cartoes), total = fila.length, deInicio = 0, errados = {};
+
+        function responder(c, sabe) {
+          fila.shift();
+          if (!sabe) { errados[c.id] = true; fila.push(c); }
+          else if (!errados[c.id]) deInicio += 1;
+          if (!amostra) {
+            var sei = lerChave(CHAVE_CARTOES);
+            if (sabe && !errados[c.id]) sei[c.id] = 1; else delete sei[c.id];
+            gravarChave(CHAVE_CARTOES, sei);
+          }
+          mostrar();
+        }
+
+        function mostrar() {
+          if (!fila.length) {
+            var fim = criar("p", "", "Fim do baralho. Você acertou " + deInicio + " de " + total + " na primeira tentativa.");
+            fim.setAttribute("tabindex", "-1");
+            var acoes = criar("p", "cartao-botoes");
+            acoes.append(botaoDe("Voltar aos baralhos", true, lista), botaoDe("De novo", false, function () { estudar(nome, cartoes, amostra); }));
+            alvo.replaceChildren(fim, acoes);
+            fim.focus();
+            return;
+          }
+          var c = fila[0], virado = false;
+          var nota = criar("p", "cartao-nota", nome + ". " + (fila.length === 1 ? "Falta 1 cartão." : "Faltam " + fila.length + " cartões."));
+          var cartao = criar("button", "flashcard");
+          cartao.type = "button";
+          cartao.appendChild(criar("span", "flashcard-lado", "Pergunta"));
+          cartao.appendChild(comCodigo("span", c.p));
+          cartao.appendChild(criar("span", "flashcard-dica", "Toque para virar"));
+          var botoes = criar("p", "cartao-botoes");
+          var sair = botaoDe("Sair", false, lista);
+          botoes.appendChild(sair);
+          cartao.addEventListener("click", function () {
+            if (virado) return;
+            virado = true;
+            var verso = criar("div", "flashcard virado");
+            verso.setAttribute("tabindex", "-1");
+            verso.appendChild(criar("span", "flashcard-lado", "Resposta"));
+            verso.appendChild(comCodigo("span", c.r));
+            verso.appendChild(comCodigo("span", c.p)).className = "flashcard-dica";
+            cartao.replaceWith(verso);
+            botoes.replaceChildren(
+              botaoDe("Eu sabia", true, function () { responder(c, true); }),
+              botaoDe("Ainda não", false, function () { responder(c, false); }), sair);
+            verso.focus();
+          });
+          alvo.replaceChildren(nota, cartao, botoes);
+          cartao.focus({ preventScroll: true });
+        }
+
+        mostrar();
+      }
+
+      // O link da semana concluída abre direto no baralho dela.
+      var pedida = semanas.find(function (s) { return "#" + s.id === location.hash; });
+      if (pedida && ler()[pedida.id]) estudar(pedida.rotulo, baralhos[pedida.id]);
+      else lista();
+    }).catch(function () { alvo.textContent = "Não foi possível carregar os flashcards. Recarregue a página."; });
+  }
+
   function numero(n) { return n.toLocaleString("pt-BR"); }
 
   function plural(n, um, varios) { return numero(n) + " " + (n === 1 ? um : varios); }
@@ -438,6 +575,7 @@
         : c.prontos
           ? "Nesta semana: " + horas(c.prontos) + " de " + horas(c.total) + "."
           : "Marque cada item acima conforme terminar.";
+      cartoes.hidden = !data;
     }
 
     function perguntar(pergunta, detalhe, titulo, dados) {
@@ -495,7 +633,9 @@
       });
     });
 
-    alvo.append(aviso, botao);
+    var cartoes = criar("a", "concluir-cartoes", "Estudar os flashcards desta semana");
+    cartoes.href = BASE + "flashcards/#" + id;
+    alvo.append(aviso, cartoes, botao);
     atualizar();
   }
 
@@ -596,7 +736,7 @@
       desenhar(trilhas);
       copiaDeSeguranca(trilhas);
       painelDoGitHub(trilhas);
-      return paginaDeRevisao(trilhas);
+      return Promise.all([paginaDeRevisao(trilhas), paginaDeFlashcards(trilhas)]);
     })
     .catch(function () {
       var painel = document.getElementById("painel-progresso");

@@ -343,6 +343,36 @@ def ler_perguntas():
     return saida
 
 
+def ler_flashcards():
+    """Lê aulas/flashcards.md e devolve {semana: [{p, r}]}."""
+    saida = {}
+    for titulo, corpo in dividir((AULAS / "flashcards.md").read_text(encoding="utf-8"), 2)[1:]:
+        cartoes = []
+        for linha in filter(None, corpo.splitlines()):
+            achou = re.fullmatch(r"- (.+?) :: (.+)", linha)
+            if not achou:
+                raise PluginError(f"flashcards.md, {titulo}: linha fora do formato: {linha}")
+            cartoes.append({"p": achou[1], "r": achou[2]})
+        saida[int(titulo.removeprefix("Semana "))] = cartoes
+    return saida
+
+
+def baralhos(trilhas):
+    """Junta as perguntas da revisão e os cartões curtos em um baralho por semana."""
+    curtos, saida = ler_flashcards(), {}
+    semanas = [s for t in trilhas for s in t["semanas"]]
+    perdidas = curtos.keys() - {s["inicio"] for s in semanas}
+    if perdidas:
+        raise PluginError(f"flashcards.md: semanas que não existem no plano: {sorted(perdidas)}")
+    for s in semanas:
+        cartoes = curtos.get(s["inicio"], []) + [{"p": p, "r": r} for _, p, r in perguntas.get(s["inicio"], [])]
+        for c in cartoes:
+            c["id"] = hashlib.sha1((s["id"] + c["p"]).encode()).hexdigest()[:8]
+        if cartoes:
+            saida[s["id"]] = cartoes
+    return saida
+
+
 def cartoes_da_semana(topicos, escritas, numero, url):
     """Um cartão de revisão por tópico, com a pergunta escrita ou uma geral."""
     sobras = list(escritas)
@@ -552,6 +582,7 @@ def montar():
 
     # Usado pela barra de progresso (docs/assets/js/progresso.js)
     paginas["assets/revisao.json"] = json.dumps(revisao, ensure_ascii=False)
+    paginas["assets/flashcards.json"] = json.dumps(baralhos(trilhas), ensure_ascii=False)
     paginas["assets/trilhas.json"] = json.dumps(trilhas, ensure_ascii=False)
 
     menu_fases = [{nome: menu_trilhas[a : b + 1]} for nome, a, b in FASES]
@@ -560,7 +591,7 @@ def montar():
         {"Comece aqui": ["comece/como-ler.md", "comece/preparar-computador.md", "comece/regras.md", "comece/guia-git.md", "comece/pacote-de-estudante.md", "comece/blog-e-carreira.md"]},
         {"Trilhas": ["trilhas/index.md", *menu_fases, "trilhas/paralelas.md"]},
         {"Curso": paginas_do_curso(trilhas)},
-        {"Revisão": "revisao.md"},
+        {"Revisão": ["revisao.md", "flashcards.md"]},
         {"Meu progresso": "progresso.md"},
         {"O projeto": menu_projeto},
         {"Apoio": ["apoio/glossario.md", "apoio/colas.md", "apoio/semana-31.md", "apoio/conectores.md"]},

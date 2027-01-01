@@ -384,6 +384,86 @@
 }
 
 .cartao-botoes {
+  flex-wrap: wrap;
   display: flex;
   gap: 0.6rem;
+}
+
+/* Flashcards */
+.md-typeset ul.baralhos:not([hidden]) {
+  display: block;
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.md-typeset ul.baralhos li {
+  align-items: center;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin: 0;
+  padding: 0.8rem 0;
+}
+
+.md-typeset .baralhos strong {
+  flex: 1 1 100%;
+}
+
+.baralho-conta {
+  color: var(--md-default-fg-color--light);
+  flex: 1 1 8rem;
+}
+
+.baralho-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.md-typeset .flashcard {
+  align-items: center;
+  animation: virar 0.2s ease-out;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.4rem;
+  box-sizing: border-box;
+  color: var(--md-default-fg-color);
+  display: flex;
+  flex-direction: column;
+  font: inherit;
+  font-size: 0.95rem;
+  gap: 1rem;
+  justify-content: space-between;
+  margin: 0.5rem 0 1rem;
+  line-height: 1.5;
+  max-width: 32rem;
+  min-height: 13rem;
+  overflow-wrap: anywhere;
+  padding: 1rem;
+  text-align: center;
+  width: 100%;
+}
+
+.md-typeset button.flashcard {
+  cursor: pointer;
+}
+
+.md-typeset .flashcard.virado {
+  border-color: var(--md-accent-fg-color);
+}
+
+.flashcard-lado,
+.flashcard-dica {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.7rem;
+}
+
+@keyframes virar {
+  from { opacity: 0; transform: rotateY(70deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .flashcard { animation: none; }
 }
