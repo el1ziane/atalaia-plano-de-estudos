@@ -192,6 +192,26 @@
       }, Promise.resolve()).then(function () { return saida; });
     },
 
+    // Código que só cria ou muda tabelas não devolve linhas: mostra como elas ficaram.
+    mostrarMudancas: function (conexao, codigo, saida) {
+      if (saida.erro || saida.tabelas.length) return saida;
+      var nomes = [], limpo = codigo.replace(/--[^\n]*|\/\*[\s\S]*?\*\//g, "");
+      var padrao = /\b(?:create\s+(?:or\s+replace\s+)?(?:temp\s+|temporary\s+)?(?:table|view)(?:\s+if\s+not\s+exists)?|insert\s+into|update|delete\s+from)\s+(\w+)/gi, achou;
+      while ((achou = padrao.exec(limpo))) {
+        // "ON CONFLICT DO UPDATE SET" não é nome de tabela.
+        var nome = achou[1].toLowerCase();
+        if (nome !== "set" && nomes.indexOf(nome) < 0) nomes.push(nome);
+      }
+      return nomes.reduce(function (antes, nome) {
+        return antes.then(function () { return conexao.query('SELECT * FROM "' + nome + '" LIMIT 10'); })
+          .then(function (t) {
+            var tabela = emLinhas(t);
+            tabela.titulo = "Como ficou a tabela " + nome + (tabela.linhas.length === 10 ? " (até 10 linhas)" : "");
+            saida.tabelas.push(tabela);
+          }, function () { /* a tabela pode ter sido apagada no próprio código */ });
+      }, Promise.resolve()).then(function () { return saida; });
+    },
+
     // Nos exercícios que criam ou mudam tabelas, "conferir" é uma lista de
     // comandos que mostra como elas ficaram. Erro também é resposta: serve
     // para provar que uma restrição barra a linha errada.
@@ -207,7 +227,9 @@
     },
 
     rodar: function (codigo, entradas, exercicio) {
-      if (!exercicio) return sql.emBancoNovo(function (c) { return sql.executar(c, codigo); });
+      if (!exercicio) return sql.emBancoNovo(function (c) {
+        return sql.executar(c, codigo).then(function (saida) { return sql.mostrarMudancas(c, codigo, saida); });
+      });
       var meu;
       return sql.emBancoNovo(function (c) { return sql.observar(c, codigo, exercicio.conferir); })
         .then(function (r) {
@@ -294,12 +316,15 @@
       partes.push(lista);
     }
     if (r.saida) partes.push(criar("pre", "pratica-texto", r.saida));
-    (r.tabelas || []).forEach(function (t) { partes.push(mostrarTabela(t)); });
+    (r.tabelas || []).forEach(function (t) {
+      if (t.titulo) partes.push(criar("p", "pratica-nota", t.titulo));
+      partes.push(t.titulo && !t.linhas.length ? criar("p", "pratica-vazia", "Ela existe, mas ainda não tem linhas.") : mostrarTabela(t));
+    });
     if (r.erro) {
       partes.push(criar("pre", "pratica-texto pratica-erro", r.erro.texto));
       if (r.erro.dica) partes.push(criar("p", "pratica-dica", "💡 " + r.erro.dica));
     }
-    if (!partes.length) partes.push(criar("p", "pratica-vazia", r.tabelas ? "Pronto. Nenhuma consulta para mostrar: termine com um SELECT para ver o resultado." : "O programa rodou e não mostrou nada. Use print() para ver um valor."));
+    if (!partes.length) partes.push(criar("p", "pratica-vazia", r.tabelas ? "O código rodou sem erro, mas não pediu dados. Para ver uma tabela, escreva no fim: SELECT * FROM nome_da_tabela;" : "O programa rodou e não mostrou nada. Use print() para ver um valor."));
     alvo.replaceChildren.apply(alvo, partes);
   }
 
