@@ -4,7 +4,7 @@
 
 Plataforma **open source, local-first e muito rápida** de qualidade de dados, com testes plug and play e reutilizáveis, ML gratuito para sugerir testes e detectar anomalias, e editor visual de workflows (estilo Alteryx/KNIME), em **aplicativo desktop** e em **modo servidor self-hosted** (Docker, Kubernetes e Airflow), com catálogo, linhagem, governança, conectores e integração com dbt.
 
-Este plano parte do **zero em programação** e termina no projeto completo. Duração: **192 semanas de conteúdo, com ~10 h por semana, mais ~20% de semanas de folga (cerca de 230 semanas de calendário, ~4,4 anos)**, em quatro fases: **Fase 1 (semanas 1–90)**, motor e aplicativo desktop; **Fase 2 (91–144)**, plataforma servidor com Docker, Kubernetes, Airflow, dbt, catálogo, governança e conectores; **Fase 3 (145–162)**, trilhas avançadas opcionais; **Fase 4 (163–192)**, IA aplicada aos dados, engenharia de dados sênior, nuvem na prática com AWS e Databricks. A Fase 4 pode vir logo depois da semana 144, antes da Fase 3. Se tiver menos tempo, mantenha a ordem e estique o calendário.
+Este plano parte do **zero em programação** e termina no projeto completo. Duração: **193 semanas de conteúdo, com ~10 h por semana, mais ~20% de semanas de folga (cerca de 232 semanas de calendário, ~4,4 anos)**, em quatro fases: **Fase 1 (semanas 1–90)**, motor e aplicativo desktop; **Fase 2 (91–144)**, plataforma servidor com Docker, Kubernetes, Airflow, dbt, catálogo, governança e conectores; **Fase 3 (145–162)**, trilhas avançadas opcionais; **Fase 4 (163–193)**, IA aplicada aos dados, agentes com MCP, engenharia de dados sênior, nuvem na prática com AWS e Databricks. A Fase 4 pode vir logo depois da semana 144, antes da Fase 3. Se tiver menos tempo, mantenha a ordem e estique o calendário.
 
 **Objetivo de carreira:** este plano foi pensado como portfólio de longo prazo. Cada semana termina em um **mini-projeto público no GitHub**, cada trilha em um **post no blog** (seção 3.2), e a plataforma em si é o projeto principal. O ritmo é lento de propósito: o que conta é a evolução visível e o que você consegue explicar e reproduzir.
 
@@ -12,14 +12,14 @@ Este plano parte do **zero em programação** e termina no projeto completo. Dur
 
 ## Como ler este plano
 
-- O plano tem **27 trilhas** (T0 a T26), cada uma com semanas numeradas, mais cinco **trilhas paralelas** de +2 h por semana: **G** (qualidade e governança de dados), **D** (Docker), **C** (computação e algoritmos), **F** (linguagem de fórmulas) e **P** (produto e UX), na seção 3.1.
+- O plano tem **28 trilhas** (T0 a T27), cada uma com semanas numeradas, mais cinco **trilhas paralelas** de +2 h por semana: **G** (qualidade e governança de dados), **D** (Docker), **C** (computação e algoritmos), **F** (linguagem de fórmulas) e **P** (produto e UX), na seção 3.1.
 - **Toda semana tem um mini-projeto em repositório próprio.** A partir da T5, o mini-projeto é pequeno (até ~3 h) e o resto do tempo vai para o repositório principal (`atalaia`).
 - **Blog e carreira:** a seção 3.2 explica como transformar cada trilha em um post e cada marco em oportunidade.
 - Toda semana abre com **Em palavras simples** (a ideia principal, sem termos difíceis) e segue com três blocos: **Tópicos de estudo**, **Exercícios** (pelo menos três) e **Projeto no Git**. No fim de cada trilha há um **Checkpoint** e as **Perguntas para se testar**: se você consegue responder em voz alta, sem consultar, pode seguir.
 - Tempo por semana (~10 h): 2 h de estudo, 5 h de exercícios, 2 h de projeto Git (README, testes, publicação) e 1 h de revisão.
 - Cada trilha traz uma tabela-resumo e **recursos sugeridos**, marcados com 🎓 quando oferecem **certificado**.
 - Seções de apoio: **2** traz o modo servidor, o OpenMetadata × dbt e a comparação com Java; o **Apêndice A** detalha a semana 31, o **Apêndice B** lista os conectores, o **Apêndice C** é o glossário e o **Apêndice D** reúne as colas rápidas.
-- **Curso opcional:** as semanas 1 a 192 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
+- **Curso opcional:** as semanas 1 a 193 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
 - **Estuda em uma instituição de ensino?** A seção 1.3 diz o que ativar do pacote de estudante do GitHub, e em qual semana.
 - **Flashcards:** cada semana concluída no site libera um [baralho de perguntas e respostas](https://el1ziane.github.io/atalaia-plano-de-estudos/flashcards/).
 - **Começando do zero?** Prepare o computador com a seção 1.2 antes da semana 1.
@@ -778,8 +778,9 @@ Ferramentas visuais costumam materializar o resultado de cada ferramenta (cada p
 | T24 | Engenharia de dados sênior: Spark, Kafka, Iceberg, nuvem e desenho de sistemas | 171–182 | `plataforma-de-dados-completa` |
 | T25 | Nuvem na prática com AWS: S3, Athena, Lambda, Glue, Step Functions e Redshift | 183–190 | `feira-na-aws` v1.0 |
 | T26 | Databricks na prática: Unity Catalog, Delta, pipelines com qualidade e jobs (fazer depois da semana 174) | 191–192 | `feira-no-databricks` v1.0 |
+| T27 | Agentes de IA e MCP (fazer depois da semana 170) | 193 | `agente-vigia` |
 
-**Fases:** Fase 1 (T0–T12) entrega o motor e o aplicativo desktop; Fase 2 (T13–T20) transforma tudo em plataforma servidor; Fase 3 (T21 e T22) é opcional; Fase 4 (T23 a T26) completa a formação sênior e pode ser feita antes da Fase 3.
+**Fases:** Fase 1 (T0–T12) entrega o motor e o aplicativo desktop; Fase 2 (T13–T20) transforma tudo em plataforma servidor; Fase 3 (T21 e T22) é opcional; Fase 4 (T23 a T27) completa a formação sênior e pode ser feita antes da Fase 3.
 
 #### Mapa até o nível sênior
 
@@ -795,7 +796,7 @@ Onde cada competência aparece no plano. A coluna da direita é a prova que voc�
 | Tempo real e CDC | 175–177 | Fluxo que sobrevive a quedas sem duplicar |
 | Lakehouse | 131–132, 174, 191–192 | Tabelas Iceberg com manutenção e um pipeline no Databricks |
 | Qualidade, catálogo e governança | 31–38, 119–126 | O próprio Atalaia |
-| Estatística, ML e IA | 39–46, 163–170 | Anomalias, sugestões e perguntas com avaliação |
+| Estatística, ML e IA | 39–46, 163–170, 193 | Anomalias, sugestões, perguntas com avaliação e um agente com MCP |
 | Contêineres, nuvem e infraestrutura | 91–94, 107–112, 178–179, 183–190 | Ambientes criados por código e uma plataforma completa na AWS |
 | Segurança e privacidade | 34, 97–100, 141–142, 167 | Controle de acesso, auditoria e testes de ataque |
 | Operação e custo | 139–144, 181 | SLOs, roteiros e análise de incidente |
@@ -866,7 +867,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 | Tipo de post | Quando | Tamanho | Para quê |
 |---|---|---|---|
 | Nota curta | Opcional, semanal | 5 a 10 linhas, tirada do `estudo-diario` | Manter o hábito de escrever |
-| Post de trilha | No fim de cada trilha (26 posts; o título sugerido está no fim de cada trilha) | 800 a 1.500 palavras | Mostrar resultado e domínio |
+| Post de trilha | No fim de cada trilha (28 posts; o título sugerido está no fim de cada trilha) | 800 a 1.500 palavras | Mostrar resultado e domínio |
 | Post técnico profundo | Um por fase ou por release, a cada 6 meses, aproximadamente | 1.500 palavras ou mais | Artigo de referência (ex.: o benchmark, o compilador de workflows) |
 
 **Estrutura de um post de trilha:** 1) o problema e o contexto; 2) o que você construiu (link do repositório e um GIF); 3) as decisões e as alternativas descartadas (ligue ao ADR); 4) números (benchmarks, antes e depois, **com a máquina e a metodologia**); 5) o que deu errado e o que aprendeu; 6) próximos passos; 7) créditos e recursos usados.
@@ -892,6 +893,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 | Semanas 170 a 182 | Perguntas sobre dados com avaliação, Spark, Kafka, nuvem e uma plataforma completa | Preparar entrevistas de nível sênior com o projeto final e as análises de incidente |
 | Semana 190 | Plataforma de dados sem servidor na AWS, com 5 falhas testadas e custo conhecido | Vagas que pedem nuvem: mostrar o desenho, uma falha ao vivo e a conta |
 | Semana 192 (feita depois da 174) | Pipeline no Databricks com regras de qualidade, quarentena e publicação por código | Vagas que pedem Databricks: mostrar o pipeline e explicar quando **não** usaria |
+| Semana 193 (feita depois da 170) | Agente de IA com ferramentas MCP, comparado com um fluxo fixo | Vagas que pedem IA aplicada: mostrar a prova com defeitos plantados e o que o código impede |
 
 **Como apresentar no currículo:** uma linha por marco, com resultado verificável, por exemplo: "Criei o projeto X, plataforma open source de qualidade de dados (Python, DuckDB, React); 11 testes sobre 50 milhões de linhas em segundos em um notebook de 2 núcleos (benchmark público e reproduzível)". Só use números que você mediu e consegue reproduzir.
 
@@ -5963,6 +5965,8 @@ Aqui o Atalaia aprende a **responder perguntas sobre os dados**, a sugerir teste
 
 **Post no blog:** "Perguntas em português que viram SQL: o que acertou, o que errou e como medi" (seção 3.2).
 
+**Próximo passo sugerido:** faça agora a semana 193 (trilha T27, agentes de IA e MCP) e depois siga para a semana 171.
+
 ---
 
 ### T24: Engenharia de dados sênior (semanas 171–182)
@@ -6817,6 +6821,72 @@ Não confunda com o *Free Trial*, o teste para empresas, em que os créditos val
 
 ---
 
+### T27: Agentes de IA e MCP (semana 193)
+
+Na semana 170, o Atalaia respondeu perguntas com um **fluxo fixo**: os passos são sempre os mesmos. Um **agente** escolhe os passos. O **MCP** é o padrão que liga qualquer programa de IA às suas ferramentas. Aqui você constrói os dois do zero, com modelo gratuito no seu computador, e mede quando o agente compensa.
+
+**Quando fazer:** logo depois da semana **170**, com a trilha de IA fresca na memória. O número 193 existe só para não mudar a numeração das outras semanas e não perder o que você já marcou.
+
+**Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) (Hugging Face, gratuito e sem prazo, em inglês): certificado de fundamentos com a unidade 1, e de conclusão com o projeto final
+- 🎓 [Introduction to Model Context Protocol](https://anthropic.skilljar.com/introduction-to-model-context-protocol) (Anthropic Academy, gratuito, em inglês): certificado de conclusão
+- 🎟️ [Introduction to Model Context Protocol (MCP)](https://www.datacamp.com/pt/courses/introduction-to-model-context-protocol-mcp) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 📘 Documentação do [MCP](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) e do [SDK de Python](https://py.sdk.modelcontextprotocol.io/)
+- 📘 [Guia de segurança de MCP da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet)
+
+| Semana | Tema | Projeto no Git |
+|---|---|---|
+| 193 (checkpoint) | Um agente que investiga, com ferramentas por MCP | `agente-vigia` |
+
+#### Semana 193: Um agente que investiga, com ferramentas por MCP (checkpoint)
+
+**Em palavras simples:** Um agente é um modelo que pode pedir ferramentas, uma de cada vez, até ter a resposta. O MCP é a tomada padrão: você faz a ferramenta uma vez, e qualquer programa de IA compatível consegue usar. Quem executa, e quem diz "isso não", é sempre o seu código.
+
+**Tópicos de estudo**
+- O laço do agente: pedir, executar, devolver e parar
+- Fluxo fixo ou agente: como escolher
+- MCP: o programa de IA, o cliente e o servidor
+- Ferramentas boas: poucas, com nome claro e erro que ensina
+- Segurança: só leitura, autorização e texto que não é ordem
+- Prova do agente: defeito plantado e diário de passos
+
+**Exercícios**
+1. Criar o servidor MCP com duas ferramentas de leitura e testá-lo em memória, sem modelo
+2. Escrever o laço do agente, com limite de passos, e testá-lo com um modelo de mentira
+3. Plantar 6 defeitos diferentes e comparar o agente com um fluxo fixo: acertos, tempo e ferramentas usadas
+4. Esconder uma ordem falsa na nota de um teste e mostrar o que o agente fez e o que o código impediu
+5. Ligar o mesmo servidor a um programa pronto, como o VS Code ou o Claude Code, só com dados inventados
+
+**Projeto no Git**
+- **Repositório:** `agente-vigia` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Agente de IA local que investiga falhas de qualidade de dados com ferramentas MCP
+- **Tópicos (topics):** `mcp`, `ai-agents`, `data-quality`, `ollama`
+- **Arquivos principais:**
+  - `servidor.py`: servidor MCP, com leitura separada de escrita
+  - `agente.py`: o laço, o limite de passos e a autorização
+  - `fluxo.py`: a mesma investigação sem modelo
+  - `prova.py`: defeitos plantados, perguntas e ataques
+  - `tests/`: servidor em memória e modelo de mentira
+- **O README deve destacar:**
+  - Tabela do agente contra o fluxo fixo, com modelo, acertos e tempo
+  - O que o agente pode fazer, o que precisa de autorização e o que é impossível
+  - Como ligar o servidor a outro programa
+- **Commits sugeridos:** `feat: servidor mcp só de leitura`, `feat: laço do agente com limite`, `test: defeitos plantados e ordem falsa`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Os testes passam sem modelo, a prova roda com um comando, e nenhuma escrita acontece sem uma pessoa autorizar.
+
+**Perguntas para se testar**
+- Quem executa a ferramenta: o modelo ou o seu programa?
+- Quando um fluxo fixo é melhor que um agente?
+- O que o MCP padroniza, e o que ele não resolve?
+- O que continua seguro mesmo se o modelo obedecer a uma ordem falsa?
+
+**Checkpoint:** `agente-vigia` v0.1
+
+**Post no blog:** "Fiz um agente investigar meus dados: quando ele ajuda e quando um `for` resolve" (seção 3.2).
+
+---
+
 ## 5. Marcos do produto
 
 | Versão | Conteúdo | Semana |
@@ -7136,6 +7206,7 @@ Volte aqui sempre que uma palavra travar a leitura. As definições são curtas 
 
 | Termo | Em palavras simples |
 |---|---|
+| **Agente de IA** | Um modelo que escolhe qual ferramenta usar, passo a passo, até ter a resposta |
 | **Airflow** | O programa que agenda tarefas e respeita a ordem entre elas |
 | **Benchmark** | Uma medição que pode ser repetida para comparar desempenho |
 | **Cache** | Uma resposta guardada para não refazer o trabalho |
@@ -7150,6 +7221,7 @@ Volte aqui sempre que uma palavra travar a leitura. As definições são curtas 
 | **Idempotência** | Poder repetir uma operação sem mudar o resultado |
 | **Kubernetes** | O sistema que cuida de muitos contêineres ao mesmo tempo |
 | **Latência** | O tempo de espera entre o pedido e a resposta |
+| **MCP** | O padrão que liga programas de IA a ferramentas e dados, como uma tomada |
 | **Migração** | Uma mudança registrada na estrutura do banco |
 | **RBAC** | Permissões definidas pelo papel de cada pessoa |
 | **SSO** | Uma única conta para entrar em vários sistemas |

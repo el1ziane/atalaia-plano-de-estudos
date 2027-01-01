@@ -24,7 +24,7 @@ FASES = [
     ("Fase 1: motor e desktop", 0, 12),
     ("Fase 2: servidor", 13, 20),
     ("Fase 3: avançado (opcional)", 21, 22),
-    ("Fase 4: sênior", 23, 26),
+    ("Fase 4: sênior", 23, 27),
 ]
 TRILHAS_OPCIONAIS = {"T21", "T22"}
 
@@ -488,8 +488,10 @@ def pagina_da_semana(titulo, corpo, trilha):
 
 
 def pagina_da_trilha(titulo, corpo):
-    achou = re.match(r"(T\d+): (.*?) \(semanas (\d+)–(\d+)\)", titulo)
+    achou = re.match(r"(T\d+): (.*?) \(semanas? (\d+)(?:–(\d+))?\)", titulo)
     codigo, nome, inicio, fim = achou.groups()
+    fim = fim or inicio
+    periodo = f"semana {inicio}" if inicio == fim else f"semanas {inicio} a {fim}"
     trilha = {"codigo": codigo, "opcional": codigo in TRILHAS_OPCIONAIS, "nome": nome, "inicio": int(inicio), "fim": int(fim), "semanas": []}
     blocos = dividir(corpo, 4)
     filhos = [pagina_da_semana(t, c, trilha) for t, c in blocos[1:]]
@@ -512,11 +514,11 @@ def pagina_da_trilha(titulo, corpo):
         tabela += f"| {numero} | [{s['tema']}]({s['id']}.md) |"
         tabela += f" {projetos.get(s['inicio'], '')} |\n" if projetos else "\n"
     topo = (
-        f'<p class="ficha"><span>Semanas {inicio} a {fim}</span></p>\n\n'
+        f'<p class="ficha"><span>{periodo.capitalize()}</span></p>\n\n'
         f'<div class="barra-trilha" data-trilha="{codigo}"></div>\n\n'
     )
     caminho = f"trilhas/{codigo.lower()}/index.md"
-    criar(caminho, f"{codigo}: {nome}", tabela + "\n\n" + limpar(abertura), f"Trilha {codigo}: {nome}, semanas {inicio} a {fim}.", topo)
+    criar(caminho, f"{codigo}: {nome}", tabela + "\n\n" + limpar(abertura), f"Trilha {codigo}: {nome}, {periodo}.", topo)
     return trilha, {f"{codigo}: {nome}": [caminho, *filhos]}
 
 

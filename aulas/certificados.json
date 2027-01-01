@@ -1984,6 +1984,54 @@
     ]
    ],
    "nota": ""
+  },
+  {
+   "nome": "AI Agents Course",
+   "quem": "Hugging Face",
+   "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado de fundamentos ou de conclusão",
+   "semanas": [
+    [
+     193,
+     193
+    ]
+   ],
+   "nota": "Sem prazo. A unidade 1 já dá o certificado de fundamentos."
+  },
+  {
+   "nome": "Introduction to Model Context Protocol",
+   "quem": "Anthropic Academy",
+   "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+   "preco": "Gratuito",
+   "idioma": "inglês",
+   "horas": "",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     193,
+     193
+    ]
+   ],
+   "nota": "Pede Python básico e noções de JSON e HTTP. Faça por este site: o mesmo curso no Coursera cobra pelo certificado."
+  },
+  {
+   "nome": "Introduction to Model Context Protocol (MCP)",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/pt/courses/introduction-to-model-context-protocol-mcp",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     193,
+     193
+    ]
+   ],
+   "nota": ""
   }
  ]
 }

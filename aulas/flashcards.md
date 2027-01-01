@@ -115,3 +115,14 @@ da semana na página de Flashcards. Um cartão por linha: "- pergunta :: respost
 - Qual comando confere o bundle antes de publicar? :: `databricks bundle validate`
 - Qual comando publica o bundle em produção? :: `databricks bundle deploy -t prod`
 - O que quer dizer a sigla DAB? :: Databricks Asset Bundle: o projeto descrito em YAML. O nome novo é Declarative Automation Bundle.
+
+## Semana 193
+- O que é um agente de IA? :: Um modelo que escolhe qual ferramenta usar, passo a passo, até ter a resposta.
+- O que a sigla MCP quer dizer? :: *Model Context Protocol*: o padrão que liga programas de IA a ferramentas e dados.
+- Quais são as três coisas que um servidor MCP pode oferecer? :: Ferramentas, recursos e prompts.
+- Qual é a diferença entre stdio e HTTP no MCP? :: No stdio, o servidor roda no mesmo computador, aberto pelo host. No HTTP, ele fica na rede.
+- Por que não usar `print` em um servidor MCP por stdio? :: A saída do programa é o canal da conversa, e o texto quebra o protocolo.
+- Para que serve o limite de passos de um agente? :: Para ele não ficar pedindo ferramentas para sempre.
+- Qual decorador transforma uma função em ferramenta no SDK de Python? :: `@mcp.tool()`
+- Quais três coisas, juntas, tornam um agente perigoso? :: Ler dados privados, ler texto de estranhos e poder mandar algo para fora.
+- O aviso `read_only_hint` do servidor garante que a ferramenta só lê? :: Não. É uma declaração do servidor, e pode ser falsa.
