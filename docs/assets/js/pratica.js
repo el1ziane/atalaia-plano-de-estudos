@@ -7,6 +7,9 @@
   if (!blocos.length) return;
 
   var BASE = document.currentScript.src.replace(/assets\/js\/pratica\.js.*$/, "");
+  // O endereço deste arquivo termina em "?v=...": repetir a versão nos outros evita
+  // misturar arquivos novos com antigos guardados pelo navegador.
+  var VERSAO = new URL(document.currentScript.src).search;
   var PASTA = BASE + "assets/pratica/";
   var DUCKDB = "https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.33.1-dev57.0/dist/";
   var CHAVE_RASCUNHOS = "atalaia-rascunhos"; // o código em andamento fica só neste navegador
@@ -45,7 +48,7 @@
     pedir: null,
     ligar: function () {
       if (python.pronto) return python.pronto;
-      python.worker = new Worker(PASTA + "python-worker.js", { type: "module" });
+      python.worker = new Worker(PASTA + "python-worker.js" + VERSAO, { type: "module" });
       python.pronto = new Promise(function (sim, nao) {
         python.worker.onerror = function () { nao(new Error("motor")); };
         python.worker.onmessage = function (m) {
@@ -146,8 +149,8 @@
     ligar: function () {
       if (sql.pronto) return sql.pronto;
       sql.pronto = Promise.all([
-        import(BASE + "assets/js/vendor/duckdb.js"),
-        buscar(PASTA + "dados.sql", "text"),
+        import(BASE + "assets/js/vendor/duckdb.js" + VERSAO),
+        buscar(PASTA + "dados.sql" + VERSAO, "text"),
         buscar(DUCKDB + "duckdb-browser-eh.worker.js", "blob")
       ]).then(function (r) {
         var endereco = URL.createObjectURL(new Blob([r[2]], { type: "text/javascript" }));
@@ -370,7 +373,7 @@
   // Monta o editor no lugar do bloco de código. "exercicio" só existe na prática.
   function editor(bloco, opcoes) {
     var linguagem = opcoes.linguagem, motor = linguagem === "python" ? python : sql;
-    var original = bloco.querySelector("code").textContent.replace(/\n+$/, "") + "\n";
+    var original = bloco.querySelector("code").textContent.replace(/\n+$/, "");
     var rascunho = opcoes.id && lerChave(CHAVE_RASCUNHOS)[opcoes.id];
 
     var caixa = criar("div", "editor");
@@ -401,7 +404,10 @@
     }
 
     function ajustar() {
-      campo.rows = Math.min(24, Math.max(3, campo.value.split("\n").length));
+      // A caixa tem a altura do texto: nem linha sobrando, nem rolagem para baixo.
+      campo.rows = 1;
+      campo.style.height = "auto";
+      campo.style.height = campo.scrollHeight + campo.offsetHeight - campo.clientHeight + "px";
       rotulo.hidden = linguagem !== "python" || !/\binput\s*\(/.test(campo.value);
     }
 
@@ -462,14 +468,16 @@
       if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); executar(Boolean(opcoes.id)); }
     });
     teclas(campo, linguagem);
-    ajustar();
+    // Girar o celular ou carregar a fonte muda a altura das linhas.
+    window.addEventListener("resize", ajustar);
+    if (document.fonts) document.fonts.ready.then(ajustar);
     caixa.append(campo, rotulo, botoes, saida);
-    return { caixa: caixa, campo: campo, rodar: function () { executar(false); } };
+    return { caixa: caixa, campo: campo, ajustar: ajustar, rodar: function () { executar(false); } };
   }
 
   var exercicios;
   function exercicioDe(id) {
-    exercicios = exercicios || buscar(BASE + "assets/pratica.json", "json").catch(function (erro) { exercicios = null; throw erro; });
+    exercicios = exercicios || buscar(BASE + "assets/pratica.json" + VERSAO, "json").catch(function (erro) { exercicios = null; throw erro; });
     return exercicios.then(function (todos) { return todos[id]; });
   }
 
@@ -483,6 +491,7 @@
       var codigo = bloco.querySelector(".highlight");
       var e = editor(codigo, { linguagem: bloco.dataset.linguagem, id: bloco.dataset.id, titulo: bloco.dataset.titulo });
       codigo.replaceWith(e.caixa);
+      e.ajustar();
       if (lerChave("atalaia-progresso")[bloco.dataset.id]) marcar(bloco);
       document.addEventListener("atalaia:pratica", function (evento) { if (evento.detail === bloco.dataset.id) marcar(bloco); });
       return;
@@ -493,6 +502,7 @@
     b.addEventListener("click", function () {
       var e = editor(bloco, { linguagem: bloco.classList.contains("em-sql") ? "sql" : "python" });
       bloco.replaceWith(e.caixa);
+      e.ajustar();
       barra.remove();
       e.campo.focus({ preventScroll: true });
       e.rodar();

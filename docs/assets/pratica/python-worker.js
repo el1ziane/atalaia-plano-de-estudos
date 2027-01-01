@@ -3,7 +3,7 @@
 import { loadPyodide } from "https://cdn.jsdelivr.net/npm/pyodide@314.0.8/pyodide.mjs";
 
 const pronto = (async () => {
-  const arnes = fetch(new URL("arnes.py", import.meta.url)).then((r) => {
+  const arnes = fetch(new URL("arnes.py" + new URL(import.meta.url).search, import.meta.url)).then((r) => {
     if (!r.ok) throw new Error(r.status);
     return r.text();
   });

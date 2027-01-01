@@ -709,8 +709,21 @@ def montar():
     ]
 
 
+def versao_dos_arquivos():
+    """Muda quando um estilo, um script ou a prática muda."""
+    soma = hashlib.sha1((AULAS / "pratica.md").read_bytes())
+    for arquivo in sorted((RAIZ / "docs" / "assets").rglob("*")):
+        if arquivo.is_file():
+            soma.update(arquivo.read_bytes())
+    return soma.hexdigest()[:8]
+
+
 def on_config(config):
     config.nav = montar()
+    # Com "?v=..." no endereço, o navegador não mistura o visual antigo com a página nova.
+    versao = versao_dos_arquivos()
+    config.extra_css = [f"{c.split('?')[0]}?v={versao}" for c in config.extra_css]
+    config.extra_javascript = [f"{str(j).split('?')[0]}?v={versao}" for j in config.extra_javascript]
     return config
 
 
