@@ -581,8 +581,9 @@
   color: var(--md-code-fg-color);
   display: block;
   font: 0.7rem/1.5 var(--md-code-font-family), monospace;
+  overflow-y: hidden;
   padding: 0.6rem 0.8rem;
-  resize: vertical;
+  resize: none;
   tab-size: 4;
   width: 100%;
 }
