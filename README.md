@@ -29,7 +29,7 @@ Este é o plano que estou seguindo para aprender a programar e construir o **Ata
 - ⌨️ Prática de Python e SQL dentro da aula, com correção na hora e sem servidor (semanas 3 a 24)
 - ✅ Caixa para marcar cada tópico e exercício, com horas e meses que faltam no topo
 - ☁️ Progresso salvo na branch `progresso` por uma GitHub Action, a partir de uma issue aberta pela conta dona do repositório
-- 🃏 Flashcards das semanas concluídas, iguais no celular e no computador
+- 🃏 Flashcards das semanas concluídas, iguais no celular e no computador, com gráfico de desempenho por assunto
 - 🔁 Revisão espaçada: cada tópico concluído volta como pergunta 2, 7, 21 e 60 dias depois
 - 🔎 Busca em português
 - 📚 Glossário e colas rápidas para quem está começando

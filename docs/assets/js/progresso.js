@@ -6,6 +6,7 @@
   var CHAVE_RITMO = "atalaia-ritmo";
   var CHAVE_NUVEM = "atalaia-nuvem"; // última cópia lida do GitHub, quando ligado
   var CHAVE_CARTOES = "atalaia-flashcards"; // cartões que a pessoa já sabe
+  var CHAVE_FICHAS = "atalaia-fichas"; // histórico de cada cartão: nível-acertos-erros-dia
   var REPO = "el1ziane/atalaia-plano-de-estudos";
   var LIMITE_ENDERECO = 6000; // acima disso, o GitHub recusa o endereço
   var SEMANAS_POR_MES = 365.25 / 12 / 7;
@@ -68,17 +69,21 @@
   function estado() {
     var tudo = compactar(ler());
     Object.keys(lerChave(CHAVE_CARTOES)).forEach(function (id) { tudo["cartao:" + id] = "1"; });
+    var fichas = lerChave(CHAVE_FICHAS);
+    Object.keys(fichas).forEach(function (id) { tudo["ficha:" + id] = fichas[id]; });
     return tudo;
   }
 
   // O caminho de volta: separa os flashcards das marcações e guarda cada um no seu lugar.
   function guardarEstado(tudo) {
-    var marcas = {}, cartoes = {};
+    var marcas = {}, cartoes = {}, fichas = {};
     Object.keys(tudo).forEach(function (id) {
       if (id.startsWith("cartao:")) cartoes[id.slice(7)] = 1;
+      else if (id.startsWith("ficha:")) fichas[id.slice(6)] = tudo[id];
       else marcas[id] = tudo[id];
     });
     gravarChave(CHAVE_CARTOES, cartoes);
+    gravarChave(CHAVE_FICHAS, fichas);
     return gravar(marcas);
   }
 
@@ -91,16 +96,18 @@
     return mudou;
   }
 
-  // Os flashcards vão 20 por linha, para caberem centenas em um envio.
+  // Os flashcards e as fichas vão 20 por linha, para caberem centenas em um envio.
   function linhasDaIssue() {
-    var linhas = [], cartoes = { "+": [], "-": [] };
+    var linhas = [], cartoes = { "+": [], "-": [] }, fichas = [];
     pendencias().forEach(function (m) {
       if (m.id.startsWith("cartao:")) cartoes[m.sinal].push(m.id.slice(7));
+      else if (m.id.startsWith("ficha:") && m.valor) fichas.push(m.id.slice(6) + "-" + m.valor);
       else linhas.push(m.sinal + " " + m.id + (m.valor ? " " + m.valor : ""));
     });
     ["-", "+"].forEach(function (sinal) {
       while (cartoes[sinal].length) linhas.push(sinal + " cartoes " + cartoes[sinal].splice(0, 20).join("."));
     });
+    while (fichas.length) linhas.push("+ fichas " + fichas.splice(0, 20).join("."));
     return linhas;
   }
 
@@ -310,6 +317,174 @@
     return b;
   }
 
+  // ---------- Desempenho nos flashcards ----------
+  // Cada cartão tem um nível: errar volta a 0; acertar sobe 1, no máximo uma
+  // vez por dia. Com 3, o acerto se repetiu em dias diferentes: está firme.
+  var FIRME = 3;
+  var ESTADOS = [
+    { id: "firme", nome: "Firmes" },
+    { id: "melhorando", nome: "Melhorando" },
+    { id: "dificil", nome: "Difíceis" },
+    { id: "novo", nome: "Ainda não vistos" }
+  ];
+
+  function ficha(id, fichas, sei) {
+    var p = String(fichas[id] || "").match(/^(\d)-(\d+)-(\d+)-(\d{4}-\d{2}-\d{2})$/);
+    if (p) return { nivel: Number(p[1]), acertos: Number(p[2]), erros: Number(p[3]), dia: p[4] };
+    // Cartão acertado antes de existir a ficha.
+    return sei[id] ? { nivel: 1, acertos: 1, erros: 0, dia: "" } : null;
+  }
+
+  function anotarResposta(id, sabe, dados, jaSabia) {
+    var fichas = lerChave(CHAVE_FICHAS);
+    var antes = {};
+    antes[id] = jaSabia;
+    var f = ficha(id, fichas, antes) || { nivel: 0, acertos: 0, erros: 0, dia: "" };
+    if (!sabe) f.nivel = 0;
+    else if (f.dia !== hoje() || !f.nivel) f.nivel = Math.min(FIRME, f.nivel + 1);
+    f[sabe ? "acertos" : "erros"] = Math.min(999, f[sabe ? "acertos" : "erros"] + 1);
+    fichas[id] = [f.nivel, f.acertos, f.erros, hoje()].join("-");
+    gravarChave(CHAVE_FICHAS, fichas);
+    var chave = "treino:" + hoje(), conta = String(dados[chave] || "0-0").split("-").map(Number);
+    dados[chave] = Math.min(9999, conta[0] + (sabe ? 1 : 0)) + "-" + Math.min(9999, conta[1] + 1);
+    return dados;
+  }
+
+  function estadoDoCartao(f) {
+    return !f ? "novo" : f.nivel >= FIRME ? "firme" : f.nivel ? "melhorando" : "dificil";
+  }
+
+  function comDica(alvo, linhas) {
+    alvo.tabIndex = 0;
+    alvo.classList.add("com-dica");
+    var dica = criar("span", "dica-grafico");
+    linhas.forEach(function (l) {
+      var linha = criar("span");
+      linha.append(criar("strong", "", String(l[0])), document.createTextNode(" " + l[1]));
+      dica.appendChild(linha);
+    });
+    dica.setAttribute("aria-hidden", "true");
+    alvo.appendChild(dica);
+  }
+
+  function tabelaDe(cabecas, linhas) {
+    var detalhes = criar("details", "grafico-tabela"), caixa = criar("div", "pratica-tabela");
+    detalhes.appendChild(criar("summary", "", "Ver em números"));
+    var tabela = criar("table"), topo = criar("tr");
+    cabecas.forEach(function (c) { topo.appendChild(criar("th", "", c)); });
+    tabela.appendChild(criar("thead")).appendChild(topo);
+    var corpo = tabela.appendChild(criar("tbody"));
+    linhas.forEach(function (l) {
+      var tr = criar("tr");
+      l.forEach(function (v) { tr.appendChild(criar("td", "", String(v))); });
+      corpo.appendChild(tr);
+    });
+    caixa.appendChild(tabela);
+    detalhes.appendChild(caixa);
+    return detalhes;
+  }
+
+  function desempenho(secao, trilhas, abertas, baralhos, estudar) {
+    var alvo = document.getElementById("painel-desempenho");
+    var fichas = lerChave(CHAVE_FICHAS), sei = lerChave(CHAVE_CARTOES), dificeis = [];
+
+    // Até 10 semanas, cada uma é um assunto; depois disso, o gráfico junta por trilha.
+    var grupos = abertas.length <= 10
+      ? abertas.map(function (s) { return { nome: s.tema, semanas: [s] }; })
+      : trilhas.map(function (t) {
+        return { nome: t.codigo + ": " + t.nome, semanas: t.semanas.filter(function (s) { return abertas.indexOf(s) >= 0; }) };
+      }).filter(function (g) { return g.semanas.length; });
+
+    grupos.forEach(function (g) {
+      g.conta = { firme: 0, melhorando: 0, dificil: 0, novo: 0 };
+      g.total = 0;
+      g.semanas.forEach(function (s) {
+        baralhos[s.id].forEach(function (c) {
+          var estado = estadoDoCartao(ficha(c.id, fichas, sei));
+          g.conta[estado] += 1;
+          g.total += 1;
+          if (estado === "dificil") dificeis.push(c);
+        });
+      });
+      g.vistos = g.total - g.conta.novo;
+      // Afinidade: de 0 (tudo difícil) a 1 (tudo firme), só com os cartões já vistos.
+      g.afinidade = g.vistos ? (g.conta.firme + g.conta.melhorando / 2) / g.vistos : -1;
+    });
+    grupos.sort(function (a, b) { return b.afinidade - a.afinidade; });
+
+    var vistos = grupos.reduce(function (n, g) { return n + g.vistos; }, 0);
+    if (!vistos) {
+      alvo.replaceChildren(criar("p", "", "Estude um baralho e o gráfico aparece aqui."));
+      return;
+    }
+
+    var partes = [];
+    var medidos = grupos.filter(function (g) { return g.vistos >= 3; });
+    if (medidos.length > 1 && medidos[0].afinidade > medidos[medidos.length - 1].afinidade) {
+      var frase = criar("p");
+      frase.append("Você vai melhor em ", criar("strong", "", medidos[0].nome), ". Vale insistir em ", criar("strong", "", medidos[medidos.length - 1].nome), ".");
+      partes.push(frase);
+    }
+
+    partes.push(criar("h3", "", "Por assunto"));
+    var legenda = criar("ul", "grafico-legenda");
+    ESTADOS.forEach(function (e) {
+      var li = criar("li", "", e.nome);
+      li.prepend(criar("span", "cor-" + e.id));
+      legenda.appendChild(li);
+    });
+    var lista = criar("ul", "grafico-assuntos");
+    grupos.forEach(function (g) {
+      var li = criar("li"), faixa = criar("span", "grafico-faixa");
+      li.appendChild(criar("span", "grafico-nome", g.nome));
+      ESTADOS.forEach(function (e) {
+        if (!g.conta[e.id]) return;
+        var parte = criar("span", "cor-" + e.id);
+        parte.style.flexGrow = g.conta[e.id];
+        faixa.appendChild(parte);
+      });
+      li.appendChild(faixa);
+      li.setAttribute("aria-label", g.nome + ": " + ESTADOS.map(function (e) { return e.nome.toLowerCase() + " " + g.conta[e.id]; }).join(", "));
+      comDica(li, ESTADOS.map(function (e) { return [g.conta[e.id], e.nome.toLowerCase()]; }));
+      lista.appendChild(li);
+    });
+    partes.push(legenda, lista, tabelaDe(["Assunto"].concat(ESTADOS.map(function (e) { return e.nome; })),
+      grupos.map(function (g) { return [g.nome].concat(ESTADOS.map(function (e) { return g.conta[e.id]; })); })));
+
+    if (dificeis.length) {
+      partes.push(botaoDe("Treinar " + plural(dificeis.length, "cartão difícil", "cartões difíceis"), true, function () {
+        estudar("Cartões difíceis", dificeis);
+        document.getElementById("painel-flashcards").scrollIntoView({ block: "center" });
+      }));
+    }
+
+    partes.push(criar("h3", "", "Acertos de primeira, por dia"));
+    var dados = ler();
+    var dias = Object.keys(dados).filter(function (id) { return id.startsWith("treino:"); }).sort().slice(-14).map(function (id) {
+      var p = dados[id].split("-").map(Number);
+      return { dia: dataCurta(id.slice(7)).slice(0, 5), certos: p[0], total: p[1], taxa: Math.round((100 * p[0]) / p[1]) };
+    });
+    if (dias.length < 2) {
+      partes.push(criar("p", "", "Com dois dias de treino, você vê aqui se está melhorando."));
+    } else {
+      var colunas = criar("ul", "grafico-dias");
+      dias.forEach(function (d, i) {
+        var li = criar("li"), coluna = criar("span", "grafico-coluna");
+        coluna.style.height = d.taxa + "%";
+        // Um número só, no dia mais recente; os outros aparecem ao passar o mouse.
+        if (i === dias.length - 1) coluna.appendChild(criar("span", "grafico-valor", d.taxa + "%"));
+        var area = criar("span", "grafico-area");
+        area.appendChild(coluna);
+        li.append(area, criar("span", "grafico-dia", d.dia));
+        li.setAttribute("aria-label", d.dia + ": " + d.taxa + "%, " + d.certos + " de " + d.total);
+        comDica(li, [[d.taxa + "%", "em " + d.dia], [d.certos, "de " + plural(d.total, "cartão", "cartões")]]);
+        colunas.appendChild(li);
+      });
+      partes.push(colunas, tabelaDe(["Dia", "Acertos", "Cartões", "Taxa"], dias.map(function (d) { return [d.dia, d.certos, d.total, d.taxa + "%"]; })));
+    }
+    alvo.replaceChildren.apply(alvo, partes);
+  }
+
   var listarBaralhos = function () {}; // trocada quando a página de flashcards abre
 
   function paginaDeFlashcards(trilhas) {
@@ -327,8 +502,17 @@
         return cartoes.filter(function (c) { return !sei[c.id]; });
       }
 
+      function mostrarDesempenho(visivel) {
+        var secao = document.getElementById("desempenho");
+        if (!secao) return;
+        var abertas = semanas.filter(function (s) { return ler()[s.id]; });
+        secao.hidden = !visivel || !abertas.length;
+        if (!secao.hidden) desempenho(secao, trilhas, abertas, baralhos, estudar);
+      }
+
       function lista() {
         var feitas = ler();
+        mostrarDesempenho(true);
         var abertas = semanas.filter(function (s) { return feitas[s.id]; });
         var partes = [];
         if (!abertas.length) {
@@ -366,16 +550,19 @@
       // Cartão errado volta para o fim da fila, até a pessoa acertar todos.
       function estudar(nome, cartoes, amostra) {
         var fila = embaralhar(cartoes), total = fila.length, deInicio = 0, errados = {};
+        mostrarDesempenho(false);
 
         function responder(c, sabe) {
+          var jaErrou = errados[c.id];
           fila.shift();
           if (!sabe) { errados[c.id] = true; fila.push(c); }
           else if (!errados[c.id]) deInicio += 1;
           if (!amostra) {
-            var sei = lerChave(CHAVE_CARTOES);
+            var sei = lerChave(CHAVE_CARTOES), jaSabia = sei[c.id];
             if (sabe && !errados[c.id]) sei[c.id] = 1; else delete sei[c.id];
             gravarChave(CHAVE_CARTOES, sei);
-            gravar(marcarDia(ler()));
+            // Só a primeira resposta da rodada mede a memória; as outras são treino.
+            gravar(marcarDia(jaErrou ? ler() : anotarResposta(c.id, sabe, ler(), jaSabia)));
             mostrarNuvem();
           }
           mostrar();
@@ -814,6 +1001,8 @@
   // Flashcards, exercícios da prática e dias de estudo, com o formato do valor.
   var EXTRAS = [
     [/^cartao:[0-9a-f]{8}$/, /^1$/],
+    [/^ficha:[0-9a-f]{8}$/, /^[0-3]-\d{1,3}-\d{1,3}-\d{4}-\d{2}-\d{2}$/],
+    [/^treino:\d{4}-\d{2}-\d{2}$/, /^\d{1,4}-[1-9]\d{0,3}$/],
     [/^dia:\d{4}-\d{2}-\d{2}$/, /^1$/],
     [/^pratica:semanas?-\d{3}(-\d{3})?:[0-9a-f]{8}$/, /^\d{4}-\d{2}-\d{2}$/]
   ];
@@ -850,10 +1039,13 @@
         var formato = id.startsWith("revisao:") ? /^\d{4}-\d{2}-\d{2}:[0-4]$/ : /^\d{4}-\d{2}-\d{2}$/;
         if (conhecidas[id] ? formato.test(dados[id]) : EXTRAS.some(function (e) { return e[0].test(id) && e[1].test(dados[id]); })) limpos[id] = dados[id];
       });
-      // Cópia antiga, sem flashcards: mantém os que estão neste navegador.
-      if (!Object.keys(limpos).some(function (id) { return id.startsWith("cartao:"); })) {
-        Object.keys(lerChave(CHAVE_CARTOES)).forEach(function (id) { limpos["cartao:" + id] = "1"; });
-      }
+      // Cópia antiga, sem flashcards ou sem fichas: mantém o que está neste navegador.
+      var daqui = estado();
+      ["cartao:", "ficha:"].forEach(function (tipo) {
+        var doTipo = function (id) { return id.startsWith(tipo); };
+        if (Object.keys(limpos).some(doTipo)) return;
+        Object.keys(daqui).filter(doTipo).forEach(function (id) { limpos[id] = daqui[id]; });
+      });
       guardarEstado(limpos);
       desenhar(trilhas);
       aviso.textContent = "Restaurado: " + plural(Object.keys(limpos).length, "item", "itens") + ".";
