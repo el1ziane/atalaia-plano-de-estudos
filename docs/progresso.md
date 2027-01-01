@@ -23,7 +23,9 @@ Em cada semana, marque a caixa de cada tópico e exercício quando terminar. O t
 
 Ao marcar um tópico, um exercício ou a semana, você pode salvar o progresso no repositório na hora ou deixar para depois. O que ficar para depois vai junto no próximo envio. O GitHub abre com o texto pronto, você clica em **Create**, e uma action grava as marcações na branch `progresso`. A issue se fecha sozinha.
 
-Em outro computador, clique em **Carregar do GitHub** uma vez. Daí em diante, o site busca o progresso sozinho ao abrir.
+Vão juntos o que você concluiu, as revisões, os flashcards que já sabe, os exercícios da prática que acertou e os dias em que estudou.
+
+Em outro computador ou no celular, clique em **Carregar do GitHub** uma vez. Daí em diante, o site busca o progresso sozinho ao abrir.
 
 <div class="copia">
 <p>

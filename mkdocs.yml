@@ -63,6 +63,7 @@ extra_css:
   - assets/css/atalaia.css
 extra_javascript:
   - assets/js/progresso.js
+  - assets/js/pratica.js
 
 markdown_extensions:
   - admonition
@@ -84,6 +85,10 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tasklist:
       custom_checkbox: true
+
+# Explica como gerar o arquivo ao lado; não é página do site.
+exclude_docs: |
+  assets/js/vendor/LEIA-ME.md
 
 validation:
   links:

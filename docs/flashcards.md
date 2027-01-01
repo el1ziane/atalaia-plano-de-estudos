@@ -20,4 +20,16 @@ Cada semana que você conclui libera um baralho. Pense na resposta, toque no car
 
 Os flashcards são para treinar **quando você quiser**. A [Revisão](revisao.md) escolhe **o dia certo** de rever cada tópico. Se tiver pouco tempo, faça primeiro a Revisão.
 
-O que você já sabe fica guardado só neste navegador.
+## No celular e no computador { #github }
+
+O que você já sabe vai junto com o progresso quando você salva no GitHub. No outro aparelho, clique em **Carregar do GitHub** uma vez; depois disso o site busca sozinho ao abrir.
+
+<div class="copia">
+<p>
+<button type="button" class="md-button" id="nuvem-salvar">Salvar no GitHub</button>
+<button type="button" class="md-button" id="nuvem-ler">Carregar do GitHub</button>
+</p>
+<p id="nuvem-aviso" role="status"></p>
+</div>
+
+Só funciona com a conta dona do repositório, e o que é salvo fica público.

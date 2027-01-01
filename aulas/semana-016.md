@@ -92,6 +92,7 @@ Vale separar dois tipos de falha: `1` quando os dados têm problema e `2` quando
 
 Um log em texto é fácil para uma pessoa e difícil para um programa. No log estruturado, cada linha é um JSON, e aí dá para filtrar: "todos os erros do check `unique` de ontem".
 
+<!-- rodar -->
 ```python
 import json
 import logging
@@ -122,6 +123,7 @@ Nunca registre senhas, chaves nem o conteúdo das linhas de dados. Logs costumam
 
 Uma função recursiva chama a si mesma com um problema **menor**. Ela precisa de duas partes: o **caso base**, que para, e o **passo**, que se aproxima dele.
 
+<!-- rodar -->
 ```python
 def contar_arquivos(pasta):
     total = 0
@@ -152,6 +154,7 @@ Um **grafo** são pontos ligados por setas. Um workflow é um grafo: "limpar" de
 - **DFS** (busca em profundidade) segue um caminho até o fim e volta. Usa uma pilha ou recursão.
 - **Ordenação topológica** põe as tarefas em uma ordem em que nenhuma roda antes do que ela precisa.
 
+<!-- rodar -->
 ```python
 from graphlib import CycleError, TopologicalSorter
 
@@ -176,6 +179,7 @@ except CycleError:
 Teste com um caso simples, um em losango (duas tarefas dependem da mesma e se juntam depois) e um com ciclo.
 
 ??? tip "Uma solução"
+    <!-- rodar -->
     ```python
     from collections import deque
 

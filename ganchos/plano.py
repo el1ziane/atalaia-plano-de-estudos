@@ -56,6 +56,7 @@ paginas: dict[str, str] = {}
 aulas: dict[str, dict] = {}
 revisao: dict[str, dict] = {}
 perguntas: dict[int, list] = {}
+pratica: dict[int, list] = {}
 
 
 # ---------- Ajudantes de texto ----------
@@ -196,9 +197,10 @@ def ler_aula(nome):
     arquivo = AULAS / f"{nome}.md"
     if not arquivo.exists():
         return None
-    assuntos, corpo = [], ""
+    assuntos, corpo, praticou = [], "", False
+    semana = int(nome.split("-")[1])
     videos_conferidos = json.loads((AULAS / "videos.json").read_text(encoding="utf-8"))
-    for titulo, texto in dividir(arquivo.read_text(encoding="utf-8"), 2):
+    for titulo, texto in dividir(com_exemplos_que_rodam(arquivo.read_text(encoding="utf-8")), 2):
         if titulo is None:
             corpo = texto
             continue
@@ -208,6 +210,9 @@ def ler_aula(nome):
         leituras = re.findall(r"(?m)^- 📄 (.*)$", texto)
         if "Laboratório" in titulo or titulo.startswith("🗼"):
             ancora = "sua-vez" if titulo.startswith("🗼") else "laboratorio"
+            if not praticou:
+                corpo += bloco_de_pratica(nome, pratica.get(semana, []))
+                praticou = True
         else:
             ancora = f"assunto-{len(assuntos) + 1}"
             if not videos or not leituras:
@@ -219,6 +224,97 @@ def ler_aula(nome):
             texto = re.sub(r"(?m)^- 🎬 .*$", lambda m: com_dados_do_video(m[0], videos_conferidos), texto)
         corpo += f"\n\n## {titulo} {{ #{ancora} }}\n{texto}"
     return {"assuntos": assuntos, "corpo": corpo}
+
+
+# ---------- Prática no navegador ----------
+
+# Exemplo de aula com o botão "Editar e rodar": um comentário na linha de cima.
+EXEMPLO = re.compile(r"(?ms)^( *)<!-- rodar -->\n\1```(python|sql)[^\n]*\n(.*?)^\1```$")
+
+
+def com_exemplos_que_rodam(texto):
+    """Troca o comentário <!-- rodar --> por uma classe no bloco de código."""
+    return re.sub(r"(?m)^( *)<!-- rodar -->\n\1```(python|sql)(.*)$", r"\1```{ .\2 .rodar .em-\2\3 }", texto)
+
+
+def ler_pratica():
+    """Lê aulas/pratica.md e devolve {semana: [exercício]}."""
+    saida = {}
+    for titulo, corpo in dividir((AULAS / "pratica.md").read_text(encoding="utf-8"), 2)[1:]:
+        semana, lista = int(titulo.removeprefix("Semana ")), []
+        for nome, texto in dividir(corpo, 3)[1:]:
+            blocos = {
+                (m[2].split() or ["inicio"])[0]: (m[1], m[2], m[3])
+                for m in re.finditer(r"(?ms)^```(python|sql)([^\n]*)\n(.*?)^```$", texto)
+            }
+            linguagem = blocos["inicio"][0] if "inicio" in blocos else None
+            if linguagem is None or not {"solucao", *(["testes"] if linguagem == "python" else [])} <= blocos.keys():
+                raise PluginError(f"pratica.md, semana {semana}: falta um bloco em '{nome}'")
+            e = {"titulo": nome, "linguagem": linguagem, "enunciado": texto[: texto.index("```")].strip()}
+            e |= {chave: conteudo for chave, (_, _, conteudo) in blocos.items()}
+            e["ordem"] = "ordem" in blocos["solucao"][1]
+            e["nomes"] = re.findall(r"(?m)^-- (.+)$", e.get("conferir", ""))
+            e["nomes"] = [n[0].upper() + n[1:] for n in e["nomes"]]
+            if len(e["nomes"]) != e.get("conferir", "").count(";"):
+                raise PluginError(f"pratica.md, semana {semana}: cada comando de 'conferir' precisa de um comentário em '{nome}'")
+            lista.append(e)
+        saida[semana] = lista
+    return saida
+
+
+def id_da_pratica(nome, exercicio):
+    return f"pratica:{nome}:{hashlib.sha1(exercicio['titulo'].encode()).hexdigest()[:8]}"
+
+
+TABELAS = """??? note "Tabelas que já estão prontas"
+    Cada vez que você roda, o banco começa do zero com estas tabelas, todas inventadas. Para espiar uma, rode `FROM pedidos LIMIT 5;`.
+
+    | Tabela | Colunas |
+    |---|---|
+    | `clientes` | `id`, `nome`, `cidade` |
+    | `pedidos` | `id`, `cliente_id`, `dia`, `valor`, `cupom` |
+    | `vendas` (10 mil linhas) | `id`, `dia`, `cidade`, `produto`, `quantidade`, `preco` |
+    | `pagamentos` | `pedido_id`, `pago` |
+    | `cadastro` | `id`, `email`, `atualizado` |
+    | `vendas_ruins` | `id`, `cliente_id`, `email`, `valor`, `dia` |
+
+"""
+
+
+def bloco_de_pratica(nome, exercicios):
+    if not exercicios:
+        return ""
+    sql = exercicios[0]["linguagem"] == "sql"
+    motor = "DuckDB (cerca de 9 MB)" if sql else "Python (cerca de 7 MB)"
+    texto = (
+        "\n\n## ⌨️ Pratique aqui { #pratique }\n\n"
+        "Escreva e rode o código nesta página. **Conferir** corrige na hora e diz o que falta. "
+        f"No primeiro clique, o navegador baixa o {motor}; depois ele fica guardado. "
+        "O seu código em andamento fica salvo neste navegador.\n\n"
+        "É um aquecimento: o laboratório e o projeto continuam no VS Code.\n\n"
+    ) + (TABELAS if sql else "")
+    for numero, e in enumerate(exercicios, start=1):
+        solucao = "\n".join("    " + linha if linha else "" for linha in e["solucao"].rstrip().splitlines())
+        texto += (
+            f"### {numero}. {e['titulo']} {{ #pratica-{numero} }}\n\n{e['enunciado']}\n\n"
+            f'<div class="pratica" data-id="{id_da_pratica(nome, e)}" data-linguagem="{e["linguagem"]}" '
+            f'data-titulo="{e["titulo"]}" markdown>\n\n'
+            f"```{e['linguagem']}\n{e['inicio']}```\n\n</div>\n\n"
+            f'??? success "Uma solução (abra só depois de tentar)"\n    ```{e["linguagem"]}\n{solucao}\n    ```\n\n'
+        )
+    return texto
+
+
+def correcoes(trilhas):
+    """O que o navegador precisa para corrigir, usado por docs/assets/js/pratica.js."""
+    saida, nomes = {}, {s["inicio"]: s["id"] for t in trilhas for s in t["semanas"]}
+    for semana, exercicios in pratica.items():
+        if nomes.get(semana) not in aulas:
+            raise PluginError(f"pratica.md: a semana {semana} não tem aula")
+        for e in exercicios:
+            campos = ("testes",) if e["linguagem"] == "python" else ("solucao", "conferir", "ordem", "nomes")
+            saida[id_da_pratica(nomes[semana], e)] = {c: e[c] for c in campos if c in e}
+    return saida
 
 
 def tabela_de_estudo(aula, endereco):
@@ -398,7 +494,7 @@ def repartir(total, partes):
 
 def marcar_itens(corpo, nome, semanas):
     """Põe uma caixa em cada tópico e exercício. Devolve o texto e os minutos por item."""
-    itens, topicos = {}, {}
+    itens, topicos, textos = {}, {}, {}
 
     def caixa(texto, minutos):
         codigo = hashlib.sha1(texto.encode()).hexdigest()[:8]
@@ -407,7 +503,8 @@ def marcar_itens(corpo, nome, semanas):
             raise PluginError(f"Item repetido em {nome}: {texto}")
         itens[chave] = minutos
         rotulo = re.sub(r"[*`\"<>&]", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", texto))[:90]
-        return f'<input type="checkbox" class="feito" data-item="{chave}" aria-label="Concluído: {rotulo}"> {texto}'
+        textos[chave] = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", texto).replace("**", "")
+        return f'<input type="checkbox" class="feito" id="item-{codigo}" data-item="{chave}" aria-label="Concluído: {rotulo}"> {texto}'
 
     def bloco(texto, ancora, padrao, minutos):
         inicio = texto.index(f"{{ #{ancora} }}")
@@ -434,7 +531,7 @@ def marcar_itens(corpo, nome, semanas):
         f"- {caixa('Publiquei o projeto no Git', MINUTOS['projeto'] * semanas)}\n"
         f"- {caixa('Escrevi no diário de estudos e revisei a semana', MINUTOS['revisao'] * semanas)}\n"
     )
-    return corpo, itens, fechamento, topicos
+    return corpo, itens, fechamento, topicos, textos
 
 
 # ---------- Páginas de trilhas e semanas ----------
@@ -459,7 +556,7 @@ def pagina_da_semana(titulo, corpo, trilha):
     corpo = re.sub(r"(?m)^\*\*Checkpoint:\*\* (.*)$", r'!!! success "Checkpoint da trilha"\n    \1', corpo)
     corpo = re.sub(r"(?m)^\*\*Post no blog:\*\* (.*)$", r'!!! note "Post no blog"\n    \1', corpo)
 
-    corpo, itens, fechamento, topicos = marcar_itens(corpo, nome, fim - inicio + 1)
+    corpo, itens, fechamento, topicos, textos = marcar_itens(corpo, nome, fim - inicio + 1)
     aula = ler_aula(nome)
     if aula:
         aulas[nome] = aula
@@ -467,6 +564,8 @@ def pagina_da_semana(titulo, corpo, trilha):
         estudo = tabela_de_estudo(aula, endereco)
         if cursos_da_semana(inicio, fim):
             estudo += f"🎓 Quer um certificado sobre este assunto? Veja os [cursos sugeridos]({endereco}#certificados).\n\n"
+        if inicio in pratica:
+            estudo += f"⌨️ Quer treinar antes dos exercícios? [Pratique no navegador]({endereco}#pratique), com correção na hora.\n\n"
         corpo = corpo.replace("## ✍️ Exercícios", estudo + "## ✍️ Exercícios", 1)
 
     codigo, nome_trilha = trilha["codigo"], trilha["nome"]
@@ -484,6 +583,13 @@ def pagina_da_semana(titulo, corpo, trilha):
     trilha["semanas"].append(
         {"id": nome, "rotulo": rotulo, "tema": tema, "url": caminho[:-3] + "/", "inicio": inicio, "fim": fim, "itens": itens, "topicos": list(topicos)}
     )
+    # Usado pelo painel "Hoje": um arquivo pequeno por semana, para a capa abrir rápido.
+    tipos = lambda chave, i: "Estudar" if chave in topicos else "Fechar a semana" if i >= len(itens) - 2 else "Fazer o exercício"
+    paginas[f"assets/semanas/{nome}.json"] = json.dumps({
+        "itens": [{"id": c, "tipo": tipos(c, i), "texto": textos[c]} for i, c in enumerate(itens)],
+        "aula": f"curso/aula-{inicio:03d}/",
+        "praticas": [id_da_pratica(nome, e) for e in pratica.get(inicio, [])],
+    }, ensure_ascii=False)
     return {f"{inicio}. {tema}" if inicio == fim else f"{inicio}–{fim}. {tema}": caminho}
 
 
@@ -530,6 +636,8 @@ def montar():
     revisao.clear()
     perguntas.clear()
     perguntas.update(ler_perguntas())
+    pratica.clear()
+    pratica.update(ler_pratica())
     secoes = {t: c for t, c in dividir(PLANO.read_text(encoding="utf-8"), 2) if t}
 
     def pegar(comeco):
@@ -584,6 +692,7 @@ def montar():
 
     # Usado pela barra de progresso (docs/assets/js/progresso.js)
     paginas["assets/revisao.json"] = json.dumps(revisao, ensure_ascii=False)
+    paginas["assets/pratica.json"] = json.dumps(correcoes(trilhas), ensure_ascii=False)
     paginas["assets/flashcards.json"] = json.dumps(baralhos(trilhas), ensure_ascii=False)
     paginas["assets/trilhas.json"] = json.dumps(trilhas, ensure_ascii=False)
 

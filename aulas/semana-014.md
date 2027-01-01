@@ -125,6 +125,7 @@ except ValidationError as erro:
 
 **Busca binária** é procurar no dicionário de papel: abre no meio, descarta metade, repete. Só funciona se os dados estiverem ordenados.
 
+<!-- rodar -->
 ```python
 def busca_binaria(ordenada, alvo):
     inicio, fim, passos = 0, len(ordenada) - 1, 0
@@ -154,6 +155,7 @@ Um milhão de itens, 20 passos. É por isso que índices de banco de dados são 
 3. Uma medição: guarde 10 mil chaves em 10 gavetas e depois em 10 mil gavetas. Compare o tempo das buscas e explique a diferença.
 
 ??? tip "Dica para a tabela hash"
+    <!-- rodar -->
     ```python
     class TabelaHash:
         def __init__(self, gavetas=8):

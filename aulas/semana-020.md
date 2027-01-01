@@ -9,6 +9,7 @@ Rode `.read data/criar.sql` para ter as tabelas `clientes` e `pedidos`, e `.read
 
 Imagine separar as notas fiscais em pilhas, uma por cliente, e anotar o total em cima de cada pilha:
 
+<!-- rodar -->
 ```sql
 SELECT cliente_id, COUNT(*) AS pedidos, SUM(valor) AS total
 FROM pedidos
@@ -24,6 +25,7 @@ A regra: toda coluna do `SELECT` ou está no `GROUP BY` ou está dentro de uma f
 
 As funções **ignoram os `NULL`**. O cliente 2 tem dois pedidos, mas só um com valor. A média dele é 200, não 100:
 
+<!-- rodar -->
 ```sql
 SELECT AVG(valor), SUM(valor) / COUNT(*) FROM pedidos WHERE cliente_id = 2;
 -- → 200.0 | 100.0
@@ -34,6 +36,7 @@ Nenhuma das duas está errada. Elas respondem a perguntas diferentes, e o seu co
 **Experimente:** conte quantos clientes diferentes compraram.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```sql
     SELECT COUNT(DISTINCT cliente_id) FROM pedidos;
     -- → 4
@@ -47,6 +50,7 @@ Nenhuma das duas está errada. Elas respondem a perguntas diferentes, e o seu co
 
 `WHERE` escolhe **linhas antes** de agrupar. `HAVING` escolhe **grupos depois**.
 
+<!-- rodar -->
 ```sql
 SELECT cliente_id, SUM(valor) AS total
 FROM pedidos
@@ -64,6 +68,7 @@ O banco pensa nesta ordem: `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `ORD
 
 **Um teste de qualidade que você vai usar sempre:** achar repetidos é agrupar e ficar com os grupos maiores que 1.
 
+<!-- rodar -->
 ```sql
 SELECT cliente_id, COUNT(*) AS vezes
 FROM pedidos
@@ -79,6 +84,7 @@ ORDER BY cliente_id;
 - 🎬 [Como usar GROUP BY, HAVING e CASE em consultas SQL](https://www.youtube.com/watch?v=VRPsBvN4hyY) (o mesmo do primeiro tópico)
 - 📄 [CASE Expression](https://duckdb.org/docs/2.0/sql/expressions/case) (DuckDB, em inglês)
 
+<!-- rodar -->
 ```sql
 SELECT id,
     CASE
@@ -99,6 +105,7 @@ Vale a primeira condição verdadeira, de cima para baixo. Trate o `NULL` primei
 
 Dentro de um `SUM`, o `CASE` conta vários casos em uma leitura só. É mais rápido do que uma consulta para cada caso:
 
+<!-- rodar -->
 ```sql
 SELECT
     COUNT(*) AS linhas,
@@ -117,6 +124,7 @@ FROM pedidos;
 
 Textos vindos de formulários chegam bagunçados. Limpe antes de agrupar, ou `Recife` e ` recife ` viram duas cidades:
 
+<!-- rodar -->
 ```sql
 SELECT lower(trim('  Recife ')), upper('pe'), length('ação');
 -- → recife | PE | 4
@@ -124,6 +132,7 @@ SELECT lower(trim('  Recife ')), upper('pe'), length('ação');
 
 Para resumir por mês, corte a data no primeiro dia dele:
 
+<!-- rodar -->
 ```sql
 SELECT date_trunc('month', dia)::DATE AS mes, SUM(valor) AS total
 FROM pedidos GROUP BY mes ORDER BY mes;

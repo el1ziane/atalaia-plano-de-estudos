@@ -9,6 +9,7 @@ Rode `.read data/criar.sql` para começar.
 
 Uma consulta pode usar o resultado de outra. Aqui, os pedidos acima da média:
 
+<!-- rodar -->
 ```sql
 SELECT id, valor FROM pedidos
 WHERE valor > (SELECT AVG(valor) FROM pedidos)
@@ -26,6 +27,7 @@ A de dentro devolve um único número, 108. Funciona bem quando é curta. Com tr
 
 **CTE** é uma etapa com nome, criada com `WITH`. A leitura volta a ser de cima para baixo:
 
+<!-- rodar -->
 ```sql
 WITH total_por_cliente AS (
     SELECT cliente_id, SUM(valor) AS total
@@ -57,6 +59,7 @@ O `GROUP BY` esmaga as linhas do grupo em uma só. A função de janela **manté
 - `PARTITION BY`: separa em grupos.
 - `ORDER BY`: põe em ordem dentro do grupo.
 
+<!-- rodar -->
 ```sql
 SELECT id, dia, valor,
     SUM(valor) OVER (ORDER BY dia, id) AS acumulado,
@@ -75,6 +78,7 @@ ORDER BY dia, id;
 
 Para ranking, há três funções, que só diferem no empate:
 
+<!-- rodar -->
 ```sql
 SELECT nota,
     ROW_NUMBER() OVER (ORDER BY nota DESC) AS linha,
@@ -91,6 +95,7 @@ ORDER BY linha;
 **Experimente:** mostre cada pedido com a porcentagem que ele representa do total do cliente.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```sql
     SELECT id, cliente_id,
         round(100 * valor / SUM(valor) OVER (PARTITION BY cliente_id), 1) AS porcentagem
@@ -109,6 +114,7 @@ ORDER BY linha;
 
 Situação do dia a dia: o cadastro chegou várias vezes e você quer só a última versão. Numere cada cliente do mais novo para o mais antigo e fique com o número 1:
 
+<!-- rodar -->
 ```sql
 CREATE OR REPLACE TABLE cadastro (id INTEGER, email TEXT, atualizado TIMESTAMP);
 INSERT INTO cadastro VALUES
@@ -127,6 +133,7 @@ SELECT id, email FROM numerado WHERE n = 1 ORDER BY id;
 
 A CTE é necessária porque o `WHERE` roda antes da janela. No DuckDB, o `QUALIFY` filtra depois dela e dispensa a CTE:
 
+<!-- rodar -->
 ```sql
 SELECT id, email FROM cadastro
 QUALIFY ROW_NUMBER() OVER (PARTITION BY id ORDER BY atualizado DESC) = 1
@@ -150,6 +157,7 @@ O `JOIN` põe colunas lado a lado. Estes empilham ou comparam linhas:
 
 `EXCEPT` **tem lado**. Para comparar duas versões de uma tabela, use nos dois sentidos:
 
+<!-- rodar -->
 ```sql
 CREATE OR REPLACE TABLE antes  AS FROM (VALUES (1, 'Recife'), (2, 'Natal')) AS t(id, cidade);
 CREATE OR REPLACE TABLE depois AS FROM (VALUES (1, 'Olinda'), (2, 'Natal'), (3, 'Belém')) AS t(id, cidade);

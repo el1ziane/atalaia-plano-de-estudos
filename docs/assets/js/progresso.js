@@ -5,12 +5,18 @@
   var CHAVE = "atalaia-progresso";
   var CHAVE_RITMO = "atalaia-ritmo";
   var CHAVE_NUVEM = "atalaia-nuvem"; // última cópia lida do GitHub, quando ligado
+  var CHAVE_CARTOES = "atalaia-flashcards"; // cartões que a pessoa já sabe
   var REPO = "el1ziane/atalaia-plano-de-estudos";
   var LIMITE_ENDERECO = 6000; // acima disso, o GitHub recusa o endereço
   var SEMANAS_POR_MES = 365.25 / 12 / 7;
   var FOLGA = 1.2; // o plano reserva 20% de semanas de folga
   // Endereço do site, calculado a partir deste próprio arquivo.
   var BASE = document.currentScript.src.replace(/assets\/js\/progresso\.js.*$/, "");
+
+  // Quem já começou vê o painel "Hoje" no lugar da capa; esconder já evita o pisca.
+  if (document.getElementById("hoje") && Object.keys(lerChave(CHAVE)).length) {
+    document.querySelector(".capa").hidden = true;
+  }
 
   function lerChave(chave) {
     try {
@@ -58,11 +64,42 @@
     return saida;
   }
 
+  // Tudo o que vai para o GitHub em um objeto só: as marcações e os flashcards.
+  function estado() {
+    var tudo = compactar(ler());
+    Object.keys(lerChave(CHAVE_CARTOES)).forEach(function (id) { tudo["cartao:" + id] = "1"; });
+    return tudo;
+  }
+
+  // O caminho de volta: separa os flashcards das marcações e guarda cada um no seu lugar.
+  function guardarEstado(tudo) {
+    var marcas = {}, cartoes = {};
+    Object.keys(tudo).forEach(function (id) {
+      if (id.startsWith("cartao:")) cartoes[id.slice(7)] = 1;
+      else marcas[id] = tudo[id];
+    });
+    gravarChave(CHAVE_CARTOES, cartoes);
+    return gravar(marcas);
+  }
+
   function pendencias() {
-    var meu = compactar(ler()), salvo = nuvem().salvo, linhas = [];
-    Object.keys(salvo).forEach(function (id) { if (!meu[id]) linhas.push("- " + id); });
+    var meu = estado(), salvo = nuvem().salvo, mudou = [];
+    Object.keys(salvo).forEach(function (id) { if (!meu[id]) mudou.push({ sinal: "-", id: id }); });
     Object.keys(meu).forEach(function (id) {
-      if (meu[id] !== salvo[id]) linhas.push("+ " + id + " " + meu[id]);
+      if (meu[id] !== salvo[id]) mudou.push({ sinal: "+", id: id, valor: meu[id] });
+    });
+    return mudou;
+  }
+
+  // Os flashcards vão 20 por linha, para caberem centenas em um envio.
+  function linhasDaIssue() {
+    var linhas = [], cartoes = { "+": [], "-": [] };
+    pendencias().forEach(function (m) {
+      if (m.id.startsWith("cartao:")) cartoes[m.sinal].push(m.id.slice(7));
+      else linhas.push(m.sinal + " " + m.id + (m.valor ? " " + m.valor : ""));
+    });
+    ["-", "+"].forEach(function (sinal) {
+      while (cartoes[sinal].length) linhas.push(sinal + " cartoes " + cartoes[sinal].splice(0, 20).join("."));
     });
     return linhas;
   }
@@ -70,7 +107,7 @@
   function enderecoDaIssue(titulo) {
     var base = "https://github.com/" + REPO + "/issues/new?title=" + encodeURIComponent("Progresso: " + titulo) + "&body=";
     var corpo = "";
-    pendencias().some(function (linha) {
+    linhasDaIssue().some(function (linha) {
       var maior = corpo + encodeURIComponent(linha + "\n");
       if (base.length + maior.length > LIMITE_ENDERECO) return true; // o resto vai no próximo envio
       corpo = maior;
@@ -93,13 +130,13 @@
         return r.json();
       })
       .then(function (remoto) {
-        var antes = nuvem().salvo, meu = compactar(ler()), junto = {};
+        var antes = nuvem().salvo, meu = estado(), junto = {};
         Object.keys(Object.assign({}, remoto, meu)).forEach(function (id) {
           var valor = meu[id] !== antes[id] ? meu[id] : remoto[id];
           if (valor) junto[id] = valor;
         });
         gravarChave(CHAVE_NUVEM, { ligada: true, salvo: remoto });
-        gravar(junto);
+        guardarEstado(junto);
       });
   }
 
@@ -107,6 +144,12 @@
     var d = new Date();
     var dois = function (n) { return String(n).padStart(2, "0"); };
     return d.getFullYear() + "-" + dois(d.getMonth() + 1) + "-" + dois(d.getDate());
+  }
+
+  // Anota que houve estudo hoje, para o painel "Hoje" contar os dias da semana.
+  function marcarDia(dados) {
+    dados["dia:" + hoje()] = "1";
+    return dados;
   }
 
   function criar(tag, classe, texto) {
@@ -188,7 +231,7 @@
       function responder(r, lembrou) {
         var dados = ler();
         dados["revisao:" + r.item] = hoje() + ":" + (lembrou ? r.etapa + 1 : 0);
-        gravar(dados);
+        gravar(marcarDia(dados));
         respondidas += 1;
         desenhar(trilhas);
         mostrarNuvem();
@@ -247,8 +290,7 @@
   }
 
   // ---------- Flashcards ----------
-  // Cada semana concluída libera um baralho. O que a pessoa já sabe fica neste navegador.
-  var CHAVE_CARTOES = "atalaia-flashcards";
+  // Cada semana concluída libera um baralho.
   var POR_MISTURA = 20;
 
   function embaralhar(lista) {
@@ -267,6 +309,8 @@
     b.addEventListener("click", acao);
     return b;
   }
+
+  var listarBaralhos = function () {}; // trocada quando a página de flashcards abre
 
   function paginaDeFlashcards(trilhas) {
     var alvo = document.getElementById("painel-flashcards");
@@ -331,6 +375,8 @@
             var sei = lerChave(CHAVE_CARTOES);
             if (sabe && !errados[c.id]) sei[c.id] = 1; else delete sei[c.id];
             gravarChave(CHAVE_CARTOES, sei);
+            gravar(marcarDia(ler()));
+            mostrarNuvem();
           }
           mostrar();
         }
@@ -376,6 +422,7 @@
         mostrar();
       }
 
+      listarBaralhos = lista;
       // O link da semana concluída abre direto no baralho dela.
       var pedida = semanas.find(function (s) { return "#" + s.id === location.hash; });
       if (pedida && ler()[pedida.id]) estudar(pedida.rotulo, baralhos[pedida.id]);
@@ -514,8 +561,88 @@
         linha.appendChild(lista);
         return linha;
       }));
-      document.getElementById("copia-texto").value = JSON.stringify(feitas);
+      document.getElementById("copia-texto").value = JSON.stringify(estado());
     }
+  }
+
+  // ---------- Painel "Hoje", na capa ----------
+
+  function diasDaSemana(feitas) {
+    var estudados = {}, d = new Date();
+    Object.keys(feitas).forEach(function (id) {
+      if (id.startsWith("dia:")) estudados[id.slice(4)] = true;
+      else estudados[String(feitas[id]).slice(0, 10)] = true; // marcações feitas antes de existir o "dia:"
+    });
+    var segunda = somarDias(hoje(), -((d.getDay() + 6) % 7));
+    return ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"].map(function (nome, i) {
+      var dia = somarDias(segunda, i);
+      return { nome: nome, feito: Boolean(estudados[dia]), hoje: dia === hoje() };
+    });
+  }
+
+  function painelHoje(trilhas) {
+    var alvo = document.getElementById("hoje");
+    var feitas = ler();
+    if (!alvo || !Object.keys(feitas).length) return Promise.resolve();
+    var semana = semanasDoPlano(trilhas).find(function (s) { return !feitas[s.id]; });
+    var detalhes = !semana ? Promise.resolve(null) : fetch(BASE + "assets/semanas/" + semana.id + ".json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+
+    return detalhes.then(function (d) {
+      var partes = [criar("h1", "", "Hoje")];
+      var passos = criar("ol", "hoje-passos");
+
+      function passo(titulo, texto, botao) {
+        var li = criar("li");
+        li.appendChild(criar("strong", "", titulo));
+        li.appendChild(comCodigo("span", texto));
+        if (botao) {
+          var a = criar("a", "md-button" + (passos.children.length ? "" : " md-button--primary"), botao[0]);
+          a.href = BASE + botao[1];
+          li.appendChild(a);
+        }
+        passos.appendChild(li);
+      }
+
+      var marcadas = revisoes(trilhas, feitas), vencidas = paraHoje(marcadas).length;
+      if (vencidas) passo("Revisar", plural(vencidas, "tópico espera", "tópicos esperam") + " por você hoje.", ["Começar a revisão", "revisao/"]);
+
+      if (semana) {
+        var conta = contar([semana], feitas), inicio = criar("p", "hoje-semana");
+        inicio.appendChild(document.createTextNode("Você está na "));
+        var link = criar("a", "", semana.rotulo.toLowerCase() + ": " + semana.tema);
+        link.href = BASE + semana.url;
+        inicio.appendChild(link);
+        partes.push(inicio, barra(conta, "Progresso da " + semana.rotulo.toLowerCase(), horas(conta.prontos) + " de " + horas(conta.total)));
+        var proximo = d && d.itens.find(function (i) { return !feitas[i.id]; });
+        if (proximo) passo(proximo.tipo, proximo.texto, ["Continuar", semana.url + "#item-" + proximo.id.split(":")[1]]);
+        else passo("Continuar", semana.tema, ["Abrir a semana", semana.url]);
+        var praticas = d ? d.praticas : [];
+        var faltam = praticas.filter(function (id) { return !feitas[id]; }).length;
+        if (faltam) passo("Praticar no navegador", "Você acertou " + (praticas.length - faltam) + " de " + plural(praticas.length, "exercício", "exercícios") + " desta semana.", ["Praticar", d.aula + "#pratique"]);
+      } else {
+        partes.push(criar("p", "", "Você concluiu todas as semanas do plano. Parabéns!"));
+      }
+      if (passos.children.length) partes.push(passos);
+      if (!vencidas && marcadas.length) partes.push(criar("p", "hoje-nota", "Sem revisões hoje. A próxima é em " + dataCurta(marcadas[0].quando) + "."));
+
+      var dias = diasDaSemana(feitas), total = dias.filter(function (x) { return x.feito; }).length;
+      var rodape = criar("div", "hoje-dias"), lista = criar("ul");
+      rodape.appendChild(criar("p", "", total ? "Você estudou " + plural(total, "dia", "dias") + " nesta semana." : "Nenhum dia de estudo nesta semana ainda."));
+      dias.forEach(function (x) {
+        var li = criar("li", (x.feito ? "feito-no-dia" : "") + (x.hoje ? " dia-de-hoje" : ""), x.nome);
+        li.setAttribute("aria-label", x.nome + (x.hoje ? " (hoje)" : "") + (x.feito ? ": estudou" : ": sem registro"));
+        lista.appendChild(li);
+      });
+      rodape.appendChild(lista);
+      partes.push(rodape);
+
+      alvo.replaceChildren.apply(alvo, partes);
+      alvo.hidden = false;
+      var capa = document.querySelector(".capa");
+      if (capa) capa.hidden = true;
+    });
   }
 
   // Em toda página sem barra própria, mostra o resumo no topo.
@@ -604,6 +731,7 @@
         salvar(dados);
       } else {
         dados[id] = hoje();
+        marcarDia(dados);
         ids.forEach(function (i) { dados[i] = dados[i] || dados[id]; });
         perguntar("Concluir a " + semana.rotulo.toLowerCase() + "?",
           "Todos os tópicos, os exercícios e o projeto ficam marcados.",
@@ -616,6 +744,7 @@
         var dados = ler(), item = caixa.dataset.item;
         if (caixa.checked) {
           dados[item] = hoje();
+          marcarDia(dados);
           var fechou = ids.every(function (i) { return dados[i]; });
           if (fechou) dados[id] = hoje();
           perguntar("Você concluiu este item?",
@@ -675,12 +804,19 @@
       mostrar("Envie a issue no GitHub. Em até 5 minutos o progresso aparece como salvo.");
     });
     if (carregar) carregar.addEventListener("click", function () {
-      lerDoGitHub().then(function () { desenhar(trilhas); mostrar(); }, function () {
+      lerDoGitHub().then(function () { desenhar(trilhas); listarBaralhos(); mostrar(); }, function () {
         mostrar("Não foi possível ler o GitHub agora. Nada foi alterado.");
       });
     });
     mostrar();
   }
+
+  // Flashcards, exercícios da prática e dias de estudo, com o formato do valor.
+  var EXTRAS = [
+    [/^cartao:[0-9a-f]{8}$/, /^1$/],
+    [/^dia:\d{4}-\d{2}-\d{2}$/, /^1$/],
+    [/^pratica:semanas?-\d{3}(-\d{3})?:[0-9a-f]{8}$/, /^\d{4}-\d{2}-\d{2}$/]
+  ];
 
   function copiaDeSeguranca(trilhas) {
     var texto = document.getElementById("copia-texto");
@@ -711,13 +847,25 @@
       }
       var limpos = {};
       Object.keys(dados).forEach(function (id) {
-        if (conhecidas[id] && (id.startsWith("revisao:") ? /^\d{4}-\d{2}-\d{2}:[0-4]$/ : /^\d{4}-\d{2}-\d{2}$/).test(dados[id])) limpos[id] = dados[id];
+        var formato = id.startsWith("revisao:") ? /^\d{4}-\d{2}-\d{2}:[0-4]$/ : /^\d{4}-\d{2}-\d{2}$/;
+        if (conhecidas[id] ? formato.test(dados[id]) : EXTRAS.some(function (e) { return e[0].test(id) && e[1].test(dados[id]); })) limpos[id] = dados[id];
       });
-      gravar(limpos);
+      // Cópia antiga, sem flashcards: mantém os que estão neste navegador.
+      if (!Object.keys(limpos).some(function (id) { return id.startsWith("cartao:"); })) {
+        Object.keys(lerChave(CHAVE_CARTOES)).forEach(function (id) { limpos["cartao:" + id] = "1"; });
+      }
+      guardarEstado(limpos);
       desenhar(trilhas);
       aviso.textContent = "Restaurado: " + plural(Object.keys(limpos).length, "item", "itens") + ".";
     });
   }
+
+  // A prática (pratica.js) avisa quando um exercício passa na correção.
+  document.addEventListener("atalaia:pratica", function (evento) {
+    var dados = ler(), id = evento.detail;
+    dados[id] = dados[id] || hoje();
+    gravar(marcarDia(dados));
+  });
 
   fetch(BASE + "assets/trilhas.json")
     .then(function (r) {
@@ -736,9 +884,11 @@
       desenhar(trilhas);
       copiaDeSeguranca(trilhas);
       painelDoGitHub(trilhas);
-      return Promise.all([paginaDeRevisao(trilhas), paginaDeFlashcards(trilhas)]);
+      return Promise.all([painelHoje(trilhas), paginaDeRevisao(trilhas), paginaDeFlashcards(trilhas)]);
     })
     .catch(function () {
+      var capa = document.querySelector(".capa");
+      if (capa) capa.hidden = false;
       var painel = document.getElementById("painel-progresso");
       if (painel) painel.textContent = "Não foi possível carregar o progresso. Recarregue a página.";
     });

@@ -7,6 +7,7 @@ Rode `.read data/criar.sql` para começar.
 - 🎬 [Entendendo os tipos de joins no SQL](https://www.youtube.com/watch?v=MGhHHuD07Io)
 - 📄 [Multi-table queries with JOINs](https://sqlbolt.com/lesson/select_queries_with_joins) e [OUTER JOINs](https://sqlbolt.com/lesson/select_queries_with_outer_joins) (SQLBolt, em inglês)
 
+<!-- rodar -->
 ```sql
 SELECT p.id, c.nome, p.valor
 FROM pedidos AS p
@@ -29,6 +30,7 @@ ORDER BY p.id;
 | `SEMI JOIN` | Linhas da esquerda que têm par, sem trazer colunas da direita |
 | `ANTI JOIN` | Linhas da esquerda que **não** têm par |
 
+<!-- rodar -->
 ```sql
 SELECT c.nome, COUNT(p.id) AS pedidos
 FROM clientes AS c
@@ -44,6 +46,7 @@ Aqui o `COUNT(p.id)` importa. Com `COUNT(*)`, Davi apareceria com 1, porque a li
 
 **Uma armadilha:** um filtro da tabela da direita colocado no `WHERE` transforma o `LEFT JOIN` em `JOIN` comum.
 
+<!-- rodar -->
 ```sql
 SELECT c.nome, p.id
 FROM clientes AS c
@@ -64,6 +67,7 @@ Com a data no `ON`, todos os clientes continuam. Mova a condição para o `WHERE
 
 **Órfão** é a linha que aponta para algo que não existe. Dois jeitos de achar:
 
+<!-- rodar -->
 ```sql
 SELECT p.id, p.cliente_id
 FROM pedidos AS p
@@ -72,6 +76,7 @@ WHERE c.id IS NULL;
 -- → 105 | 9
 ```
 
+<!-- rodar -->
 ```sql
 SELECT id, cliente_id
 FROM pedidos
@@ -81,6 +86,7 @@ ANTI JOIN clientes ON clientes.id = pedidos.cliente_id;
 
 O segundo diz exatamente o que você quer. O PostgreSQL não tem a palavra `ANTI JOIN`; lá se escreve com `NOT EXISTS`, que também funciona no DuckDB:
 
+<!-- rodar -->
 ```sql
 SELECT id, cliente_id FROM pedidos AS p
 WHERE NOT EXISTS (SELECT 1 FROM clientes AS c WHERE c.id = p.cliente_id);
@@ -89,6 +95,7 @@ WHERE NOT EXISTS (SELECT 1 FROM clientes AS c WHERE c.id = p.cliente_id);
 
 **Evite `NOT IN` com subconsulta.** Se a lista tiver um único `NULL`, ele não devolve nada, por causa da lógica de três valores:
 
+<!-- rodar -->
 ```sql
 SELECT id FROM pedidos WHERE cliente_id NOT IN (SELECT unnest([1, 2, 3, NULL]));
 -- → (nenhuma linha)
@@ -103,6 +110,7 @@ O pedido 105 sumiu do relatório de erros, e o relatório parece perfeito.
 
 **Cardinalidade** é quantas linhas de um lado combinam com quantas do outro. Um cliente tem muitos pedidos: 1 para N. Tudo bem. O problema começa quando você junta duas listas que são "muitos":
 
+<!-- rodar -->
 ```sql
 CREATE OR REPLACE TABLE pagamentos (pedido_id INTEGER, pago DECIMAL(10, 2));
 INSERT INTO pagamentos VALUES (101, 60), (101, 60), (102, 80);
@@ -117,6 +125,7 @@ Os pedidos 101 e 102 somam 200, não 320. O 101 foi pago em duas parcelas, entã
 
 O conserto é **resumir antes de juntar**, para cada lado ter uma linha por pedido:
 
+<!-- rodar -->
 ```sql
 SELECT SUM(p.valor) AS vendido, SUM(g.pago) AS recebido
 FROM pedidos AS p
@@ -134,6 +143,7 @@ JOIN (
 **Experimente:** quantas linhas tem `pedidos LEFT JOIN pagamentos`? Pense antes de rodar.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```sql
     SELECT COUNT(*) FROM pedidos AS p LEFT JOIN pagamentos AS g ON g.pedido_id = p.id;
     -- → 7

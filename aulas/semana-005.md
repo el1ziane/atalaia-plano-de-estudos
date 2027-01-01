@@ -5,6 +5,7 @@ Função é como dar nome a uma receita. Além de evitar repetição, ela deixa 
 - 🎬 [Aprenda Python do zero absoluto, parte "Funções"](https://www.youtube.com/watch?v=XGtNomRje6o&t=7328s)
 - 📄 [Definindo funções](https://docs.python.org/pt-br/3/tutorial/controlflow.html#defining-functions) (tutorial oficial, em português)
 
+<!-- rodar -->
 ```python
 def com_desconto(preco, percentual):
     return preco - preco * percentual / 100
@@ -16,6 +17,7 @@ print(com_desconto(200, 10))  # → 180.0
 
 A confusão mais comum é trocar `return` por `print`. O `print` só mostra na tela; o `return` entrega o valor para quem chamou, e esse valor pode ser usado em outra conta. Sem `return`, a função devolve `None`:
 
+<!-- rodar -->
 ```python
 def dobro(n):
     n * 2
@@ -26,6 +28,7 @@ print(dobro(4))  # → None
 **Experimente:** corrija a função `dobro` e use o resultado dela dentro de outra chamada, para obter o quádruplo.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```python
     def dobro(n):
         return n * 2
@@ -40,6 +43,7 @@ print(dobro(4))  # → None
 
 O que nasce dentro da função morre com ela. É como anotar em um papel de rascunho que vai para o lixo no fim:
 
+<!-- rodar -->
 ```python
 total = 10
 
@@ -61,6 +65,7 @@ O `total` de dentro e o de fora são variáveis diferentes. Prefira receber por 
 
 A docstring é o texto entre três aspas logo abaixo do `def`. O editor a mostra quando você passa o mouse, e o `help()` a imprime.
 
+<!-- rodar -->
 ```python
 def saudar(nome, saudacao="Olá"):
     """Devolve uma saudação para a pessoa.
@@ -83,6 +88,7 @@ print(saudar("Ana", saudacao="Oi"))   # → Oi, Ana!
 
 Textos vindos de pessoas chegam sujos: espaços sobrando, maiúsculas misturadas, pontuação. Estes métodos são o seu kit de limpeza:
 
+<!-- rodar -->
 ```python
 nome = "  Ana   PAULA  "
 print(nome.strip())                    # → Ana   PAULA
@@ -95,6 +101,7 @@ Um texto nunca muda; cada método devolve um **novo**. `nome.strip()` sozinho n�
 
 O fatiamento pega pedaços: `texto[início:fim]`, contando do zero e sem incluir o fim.
 
+<!-- rodar -->
 ```python
 telefone = "11987654321"
 print(telefone[:2])    # → 11
@@ -115,6 +122,7 @@ Os dois últimos números do CPF são calculados a partir dos nove primeiros. Se
 
 Veja o primeiro dígito do CPF fictício `111.444.777-35`:
 
+<!-- rodar -->
 ```python
 base = "111444777"
 soma = 0
@@ -136,6 +144,7 @@ Dois cuidados de quem trabalha com dados: CPFs com todos os números iguais, com
 
 `assert condição` fica em silêncio quando a condição é verdadeira e interrompe o programa quando é falsa. É o teste automático mais simples que existe:
 
+<!-- rodar -->
 ```python
 def limpar(texto):
     return " ".join(texto.split())

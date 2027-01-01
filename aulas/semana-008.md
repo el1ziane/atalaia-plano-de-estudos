@@ -31,6 +31,7 @@ De baixo para cima: houve divisão por zero; foi na linha 3, dentro de `media`; 
 - 🎬 [Tratamento de erros e exceções](https://www.youtube.com/watch?v=xz2B3bfNjEk)
 - 📄 [Tratamento de exceções](https://docs.python.org/pt-br/3/tutorial/errors.html#handling-exceptions) (tutorial oficial, em português)
 
+<!-- rodar -->
 ```python
 def para_numero(texto):
     try:
@@ -50,6 +51,7 @@ Três hábitos que evitam muita dor:
 
 Você também pode avisar que algo está errado com `raise`:
 
+<!-- rodar -->
 ```python
 def media(valores):
     if not valores:
@@ -65,6 +67,7 @@ except ValueError as erro:
 **Experimente:** na semana 4, a validação com `isdigit()` recusava `-5`. Reescreva usando `try` e `int()`.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```python
     def ler_inteiro(texto):
         try:
@@ -89,6 +92,7 @@ O depurador congela o programa na linha que você escolher e deixa você olhar a
 
 **Experimente:** este programa deveria somar os pares e dar 6. Use o depurador para achar o defeito.
 
+<!-- rodar -->
 ```python
 def soma_pares(numeros):
     total = 0
@@ -121,6 +125,7 @@ O `print` fala com quem **usa** o programa. O log fala com quem **investiga** de
 
 Sem configuração, só aparecem avisos de `WARNING` para cima.
 
+<!-- rodar -->
 ```python
 import logging
 
@@ -150,6 +155,7 @@ Expressão regular é a descrição de um formato: "quatro números, um traço, 
 | `{4}` | Exatamente quatro do anterior |
 | `(?P<nome>...)` | Guarda este pedaço com um nome |
 
+<!-- rodar -->
 ```python
 import re
 

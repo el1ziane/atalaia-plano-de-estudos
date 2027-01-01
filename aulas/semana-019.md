@@ -18,6 +18,7 @@ Digite `.help` para ver os comandos do programa e `.quit` para sair. Os comandos
 
 Estas duas tabelas acompanham você até a semana 24. Todos os dados são inventados:
 
+<!-- rodar -->
 ```sql title="data/criar.sql"
 CREATE OR REPLACE TABLE clientes (id INTEGER, nome TEXT, cidade TEXT);
 INSERT INTO clientes VALUES
@@ -38,6 +39,7 @@ INSERT INTO pedidos VALUES
 
 Salve o arquivo e rode dentro do DuckDB com `.read data/criar.sql`. Agora pergunte:
 
+<!-- rodar -->
 ```sql
 SELECT nome, cidade FROM clientes;
 -- → Ana | Recife
@@ -51,6 +53,7 @@ SELECT nome, cidade FROM clientes;
 **Experimente:** mostre o `id` e o `valor` dos pedidos, chamando a segunda coluna de `total`.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```sql
     SELECT id, valor AS total FROM pedidos;
     ```
@@ -60,6 +63,7 @@ SELECT nome, cidade FROM clientes;
 - 🎬 [Consultas SQL na prática: SELECT, DISTINCT, WHERE e LIMIT](https://www.youtube.com/watch?v=DUYnl5CS0Po)
 - 📄 [Queries with constraints](https://sqlbolt.com/lesson/select_queries_with_constraints) (SQLBolt, em inglês)
 
+<!-- rodar -->
 ```sql
 SELECT id, valor FROM pedidos
 WHERE valor >= 80 AND dia < '2026-02-01';
@@ -77,6 +81,7 @@ Misturou `AND` e `OR`? Use parênteses. O `AND` é resolvido primeiro, e o resul
 **Experimente:** encontre os clientes de Recife cujo nome começa com A.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```sql
     SELECT nome FROM clientes WHERE cidade = 'Recife' AND nome LIKE 'A%';
     -- → Ana
@@ -87,6 +92,7 @@ Misturou `AND` e `OR`? Use parênteses. O `AND` é resolvido primeiro, e o resul
 - 🎬 [Curso completo de SQL com PostgreSQL, parte sobre ordenar uma lista de registros](https://www.youtube.com/watch?v=9cAKQWodpvM)
 - 📄 [Filtering and sorting Query results](https://sqlbolt.com/lesson/filtering_sorting_query_results) (SQLBolt, em inglês)
 
+<!-- rodar -->
 ```sql
 SELECT id, valor FROM pedidos
 ORDER BY valor DESC NULLS LAST, id
@@ -106,6 +112,7 @@ LIMIT 2;
 
 `NULL` quer dizer **"não sei"**. Não é zero nem texto vazio. E comparar com "não sei" dá "não sei":
 
+<!-- rodar -->
 ```sql
 SELECT 1 = 1, 1 = 2, 1 = NULL, NULL = NULL;
 -- → true | false | NULL | NULL
@@ -113,6 +120,7 @@ SELECT 1 = 1, 1 = 2, 1 = NULL, NULL = NULL;
 
 É a **lógica de três valores**: verdadeiro, falso e desconhecido. O `WHERE` só deixa passar o verdadeiro. Veja a linha que some sem aviso:
 
+<!-- rodar -->
 ```sql
 SELECT id FROM pedidos WHERE cupom <> 'VERAO';
 -- → 106
@@ -120,6 +128,7 @@ SELECT id FROM pedidos WHERE cupom <> 'VERAO';
 
 Os pedidos 102, 103 e 105 não têm cupom e deveriam aparecer. Eles sumiram porque `NULL <> 'VERAO'` é desconhecido. O certo:
 
+<!-- rodar -->
 ```sql
 SELECT id FROM pedidos WHERE cupom <> 'VERAO' OR cupom IS NULL ORDER BY id;
 -- → 102
@@ -134,6 +143,7 @@ Isso importa muito para o Atalaia: um teste de qualidade que ignora os `NULL` di
 
 **Experimente:** `COUNT(*)` conta linhas e `COUNT(valor)` conta valores preenchidos. O que esta consulta devolve?
 
+<!-- rodar -->
 ```sql
 SELECT COUNT(*), COUNT(valor), COUNT(*) - COUNT(valor) AS vazios FROM pedidos;
 ```

@@ -7,6 +7,7 @@ Até aqui o programa vivia sozinho. Agora ele usa bibliotecas de outras pessoas 
 
 Todo arquivo `.py` é um **módulo**. Uma pasta com módulos é um **pacote**. O `import` executa o arquivo e deixa os nomes dele à sua disposição.
 
+<!-- rodar -->
 ```python
 import math
 from pathlib import Path
@@ -115,6 +116,7 @@ O caso mais específico vem primeiro, pela mesma regra do `if` e `elif`.
 
 Algumas APIs pedem uma chave. Se ela estiver no código, vai para o GitHub, e há robôs procurando por isso. Guarde fora do código e leia do ambiente:
 
+<!-- rodar -->
 ```python
 import os
 

@@ -5,6 +5,7 @@ O Python não exige que você diga o tipo das coisas. Dizer mesmo assim ajuda tr
 - 🎬 [Type Hints no Python: aprenda do jeito certo, aula 1](https://www.youtube.com/watch?v=7id535KPHK8)
 - 📄 [Type concepts](https://github.com/microsoft/pyright/blob/main/docs/type-concepts.md) (documentação do Pyright, em inglês)
 
+<!-- rodar -->
 ```python
 def media(valores: list[float]) -> float | None:
     if not valores:
@@ -24,6 +25,7 @@ print(media([]))        # → None
 **Experimente:** anote `def repetir(texto, vezes=2)`, que devolve o texto repetido.
 
 ??? tip "Resposta"
+    <!-- rodar -->
     ```python
     def repetir(texto: str, vezes: int = 2) -> str:
         return texto * vezes
@@ -51,6 +53,7 @@ error: Operator "+" not supported for "None"
 
 Ele aparece quando uma função pode devolver `None` e você usa o resultado sem conferir. A correção é tratar o caso:
 
+<!-- rodar -->
 ```python
 def media(valores: list[float]) -> float | None:
     return sum(valores) / len(valores) if valores else None
@@ -73,6 +76,7 @@ Quando ele reclamar, tente entender antes de calar com `# type: ignore`. Muitas 
 
 Na semana 12, você escreveu cinco linhas de `self.x = x`. A `dataclass` faz isso por você, e ainda cria a comparação e um texto legível:
 
+<!-- rodar -->
 ```python
 from dataclasses import dataclass, replace
 
@@ -98,6 +102,7 @@ Para uma lista como valor padrão, use `field(default_factory=list)`. A `datacla
 
 Com texto solto, `"erro"`, `"Erro"` e `"eror"` são todos aceitos. Um `Enum` só aceita o que está na lista:
 
+<!-- rodar -->
 ```python
 from enum import StrEnum
 
@@ -124,6 +129,7 @@ except ValueError as erro:
 
 O Python tem um ditado: se anda como pato e grasna como pato, é pato. O `Protocol` escreve isso como tipo. Qualquer classe com o método certo serve, **sem herdar de nada**:
 
+<!-- rodar -->
 ```python
 from typing import Protocol
 
