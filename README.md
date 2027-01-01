@@ -7,7 +7,7 @@
 
 # Plano de estudos Atalaia
 
-**Do zero em programação a uma plataforma open source de qualidade de dados, em 190 semanas.**
+**Do zero em programação a uma plataforma open source de qualidade de dados, em 192 semanas.**
 
 [![Publicar o site](https://github.com/el1ziane/atalaia-plano-de-estudos/actions/workflows/publicar.yml/badge.svg)](https://github.com/el1ziane/atalaia-plano-de-estudos/actions/workflows/publicar.yml)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-12304D)](LICENSE)
@@ -22,9 +22,9 @@ Este é o plano que estou seguindo para aprender a programar e construir o **Ata
 
 ## ✨ Funcionalidades
 
-- 🗓️ 26 trilhas e 190 semanas, com uma página para cada etapa
+- 🗓️ 27 trilhas e 192 semanas, com uma página para cada etapa
 - 💡 Explicação "em palavras simples" em todas as semanas
-- 🎓 Curso opcional com explicações, vídeos, leituras e laboratórios (semanas 1 a 190 no ar)
+- 🎓 Curso opcional com explicações, vídeos, leituras e laboratórios (semanas 1 a 192 no ar)
 - ✅ Caixa para marcar cada tópico e exercício, com horas e meses que faltam no topo
 - ☁️ Progresso salvo na branch `progresso` por uma GitHub Action, a partir de uma issue aberta pela conta dona do repositório
 - 🔁 Revisão espaçada: cada tópico concluído volta como pergunta 2, 7, 21 e 60 dias depois

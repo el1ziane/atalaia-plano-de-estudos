@@ -95,3 +95,23 @@ da semana na página de Flashcards. Um cartão por linha: "- pergunta :: respost
 - Que código de saída um programa devolve quando dá tudo certo? :: `0`. Qualquer outro número indica problema.
 - Em versões como `v1.4.2`, o que cada número diz? :: 1: mudança que quebra o uso antigo. 4: novidade compatível. 2: correção.
 - Para que serve uma licença no repositório? :: Diz o que outras pessoas podem fazer com o seu código.
+
+## Semana 191
+- O que é um workspace do Databricks? :: O site onde ficam os notebooks, as tabelas e os jobs.
+- O que é um volume no Unity Catalog? :: Uma pasta com dono e permissão, para arquivos soltos como CSV.
+- Qual é o caminho do volume `entrada`, no esquema `feira` do catálogo `workspace`? :: `/Volumes/workspace/feira/entrada/`
+- O que `try_cast('abc' AS INT)` devolve? :: `NULL`, sem derrubar a consulta.
+- Qual comando mostra as versões de uma tabela Delta? :: `DESCRIBE HISTORY tabela`
+- Qual comando volta a tabela `vendas` para a versão 2? :: `RESTORE TABLE vendas TO VERSION AS OF 2`
+- O que `CLUSTER BY (dia)` faz em uma tabela Delta? :: Guarda perto as linhas do mesmo dia, para a consulta ler menos.
+- Que dados podem ir para a Free Edition? :: Só dados inventados. Nunca os da empresa.
+
+## Semana 192
+- Qual é o nome antigo dos pipelines do Lakeflow? :: Delta Live Tables, ou DLT.
+- O que é uma materialized view? :: O resultado de uma consulta, guardado pronto.
+- O que `@dp.expect_or_drop` faz? :: Descarta a linha que falha na regra e conta quantas foram.
+- O que `@dp.expect_or_fail` faz? :: Para a atualização e desfaz a gravação.
+- Em SQL, quanto é `NULL > 0`? :: `NULL`. Não é verdadeiro nem falso.
+- Qual comando confere o bundle antes de publicar? :: `databricks bundle validate`
+- Qual comando publica o bundle em produção? :: `databricks bundle deploy -t prod`
+- O que quer dizer a sigla DAB? :: Databricks Asset Bundle: o projeto descrito em YAML. O nome novo é Declarative Automation Bundle.

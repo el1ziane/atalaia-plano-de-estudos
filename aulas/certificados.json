@@ -882,7 +882,7 @@
    "quem": "Databricks",
    "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
    "preco": "Gratuito",
-   "idioma": "inglês",
+   "idioma": "inglês, com prova em português",
    "horas": "2 h",
    "prova": "selo digital",
    "semanas": [
@@ -893,9 +893,13 @@
     [
      172,
      172
+    ],
+    [
+     191,
+     192
     ]
    ],
-   "nota": ""
+   "nota": "A [prova do selo em português](https://www.databricks.com/br/training/catalog/databricks-fundamentals-accreditation-portuguese-br-2338) tem 10 questões e dura 30 minutos."
   },
   {
    "nome": "Apache Kafka Fundamentals",
@@ -1945,6 +1949,38 @@
     [
      188,
      188
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Databricks Concepts",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/databricks-concepts",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "4 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     191,
+     191
+    ]
+   ],
+   "nota": ""
+  },
+  {
+   "nome": "Data Transformation with Spark SQL in Databricks",
+   "quem": "DataCamp",
+   "url": "https://www.datacamp.com/courses/data-transformation-with-spark-sql-in-databricks",
+   "preco": "Incluído nos 3 meses do pacote de estudante",
+   "idioma": "inglês, com opção de tradução",
+   "horas": "3 h",
+   "prova": "certificado de conclusão",
+   "semanas": [
+    [
+     192,
+     192
     ]
    ],
    "nota": ""

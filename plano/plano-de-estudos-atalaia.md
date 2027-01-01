@@ -4,7 +4,7 @@
 
 Plataforma **open source, local-first e muito rápida** de qualidade de dados, com testes plug and play e reutilizáveis, ML gratuito para sugerir testes e detectar anomalias, e editor visual de workflows (estilo Alteryx/KNIME), em **aplicativo desktop** e em **modo servidor self-hosted** (Docker, Kubernetes e Airflow), com catálogo, linhagem, governança, conectores e integração com dbt.
 
-Este plano parte do **zero em programação** e termina no projeto completo. Duração: **190 semanas de conteúdo, com ~10 h por semana, mais ~20% de semanas de folga (cerca de 228 semanas de calendário, ~4,4 anos)**, em quatro fases: **Fase 1 (semanas 1–90)**, motor e aplicativo desktop; **Fase 2 (91–144)**, plataforma servidor com Docker, Kubernetes, Airflow, dbt, catálogo, governança e conectores; **Fase 3 (145–162)**, trilhas avançadas opcionais; **Fase 4 (163–190)**, IA aplicada aos dados, engenharia de dados sênior e nuvem na prática com AWS. A Fase 4 pode vir logo depois da semana 144, antes da Fase 3. Se tiver menos tempo, mantenha a ordem e estique o calendário.
+Este plano parte do **zero em programação** e termina no projeto completo. Duração: **192 semanas de conteúdo, com ~10 h por semana, mais ~20% de semanas de folga (cerca de 230 semanas de calendário, ~4,4 anos)**, em quatro fases: **Fase 1 (semanas 1–90)**, motor e aplicativo desktop; **Fase 2 (91–144)**, plataforma servidor com Docker, Kubernetes, Airflow, dbt, catálogo, governança e conectores; **Fase 3 (145–162)**, trilhas avançadas opcionais; **Fase 4 (163–192)**, IA aplicada aos dados, engenharia de dados sênior, nuvem na prática com AWS e Databricks. A Fase 4 pode vir logo depois da semana 144, antes da Fase 3. Se tiver menos tempo, mantenha a ordem e estique o calendário.
 
 **Objetivo de carreira:** este plano foi pensado como portfólio de longo prazo. Cada semana termina em um **mini-projeto público no GitHub**, cada trilha em um **post no blog** (seção 3.2), e a plataforma em si é o projeto principal. O ritmo é lento de propósito: o que conta é a evolução visível e o que você consegue explicar e reproduzir.
 
@@ -12,14 +12,14 @@ Este plano parte do **zero em programação** e termina no projeto completo. Dur
 
 ## Como ler este plano
 
-- O plano tem **26 trilhas** (T0 a T25), cada uma com semanas numeradas, mais cinco **trilhas paralelas** de +2 h por semana: **G** (qualidade e governança de dados), **D** (Docker), **C** (computação e algoritmos), **F** (linguagem de fórmulas) e **P** (produto e UX), na seção 3.1.
+- O plano tem **27 trilhas** (T0 a T26), cada uma com semanas numeradas, mais cinco **trilhas paralelas** de +2 h por semana: **G** (qualidade e governança de dados), **D** (Docker), **C** (computação e algoritmos), **F** (linguagem de fórmulas) e **P** (produto e UX), na seção 3.1.
 - **Toda semana tem um mini-projeto em repositório próprio.** A partir da T5, o mini-projeto é pequeno (até ~3 h) e o resto do tempo vai para o repositório principal (`atalaia`).
 - **Blog e carreira:** a seção 3.2 explica como transformar cada trilha em um post e cada marco em oportunidade.
 - Toda semana abre com **Em palavras simples** (a ideia principal, sem termos difíceis) e segue com três blocos: **Tópicos de estudo**, **Exercícios** (pelo menos três) e **Projeto no Git**. No fim de cada trilha há um **Checkpoint** e as **Perguntas para se testar**: se você consegue responder em voz alta, sem consultar, pode seguir.
 - Tempo por semana (~10 h): 2 h de estudo, 5 h de exercícios, 2 h de projeto Git (README, testes, publicação) e 1 h de revisão.
 - Cada trilha traz uma tabela-resumo e **recursos sugeridos**, marcados com 🎓 quando oferecem **certificado**.
 - Seções de apoio: **2** traz o modo servidor, o OpenMetadata × dbt e a comparação com Java; o **Apêndice A** detalha a semana 31, o **Apêndice B** lista os conectores, o **Apêndice C** é o glossário e o **Apêndice D** reúne as colas rápidas.
-- **Curso opcional:** as semanas 1 a 190 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
+- **Curso opcional:** as semanas 1 a 192 têm uma aula com explicação, vídeos, leituras e laboratório no [site do plano](https://el1ziane.github.io/atalaia-plano-de-estudos/curso/).
 - **Estuda em uma instituição de ensino?** A seção 1.3 diz o que ativar do pacote de estudante do GitHub, e em qual semana.
 - **Flashcards:** cada semana concluída no site libera um [baralho de perguntas e respostas](https://el1ziane.github.io/atalaia-plano-de-estudos/flashcards/).
 - **Começando do zero?** Prepare o computador com a seção 1.2 antes da semana 1.
@@ -777,8 +777,9 @@ Ferramentas visuais costumam materializar o resultado de cada ferramenta (cada p
 | T23 | IA aplicada aos dados: perguntas em português, RAG, sugestão de testes e MLOps | 163–170 | **v1.3.0** |
 | T24 | Engenharia de dados sênior: Spark, Kafka, Iceberg, nuvem e desenho de sistemas | 171–182 | `plataforma-de-dados-completa` |
 | T25 | Nuvem na prática com AWS: S3, Athena, Lambda, Glue, Step Functions e Redshift | 183–190 | `feira-na-aws` v1.0 |
+| T26 | Databricks na prática: Unity Catalog, Delta, pipelines com qualidade e jobs (fazer depois da semana 174) | 191–192 | `feira-no-databricks` v1.0 |
 
-**Fases:** Fase 1 (T0–T12) entrega o motor e o aplicativo desktop; Fase 2 (T13–T20) transforma tudo em plataforma servidor; Fase 3 (T21 e T22) é opcional; Fase 4 (T23, T24 e T25) completa a formação sênior e pode ser feita antes da Fase 3.
+**Fases:** Fase 1 (T0–T12) entrega o motor e o aplicativo desktop; Fase 2 (T13–T20) transforma tudo em plataforma servidor; Fase 3 (T21 e T22) é opcional; Fase 4 (T23 a T26) completa a formação sênior e pode ser feita antes da Fase 3.
 
 #### Mapa até o nível sênior
 
@@ -792,7 +793,7 @@ Onde cada competência aparece no plano. A coluna da direita é a prova que voc�
 | Processamento em uma máquina e distribuído | 25–30, 172–173 | Benchmarks de DuckDB, Polars e Spark |
 | Orquestração e transformação | 101–106, 113–118 | Provider do Airflow e projeto dbt |
 | Tempo real e CDC | 175–177 | Fluxo que sobrevive a quedas sem duplicar |
-| Lakehouse | 131–132, 174 | Tabelas Iceberg com manutenção |
+| Lakehouse | 131–132, 174, 191–192 | Tabelas Iceberg com manutenção e um pipeline no Databricks |
 | Qualidade, catálogo e governança | 31–38, 119–126 | O próprio Atalaia |
 | Estatística, ML e IA | 39–46, 163–170 | Anomalias, sugestões e perguntas com avaliação |
 | Contêineres, nuvem e infraestrutura | 91–94, 107–112, 178–179, 183–190 | Ambientes criados por código e uma plataforma completa na AWS |
@@ -890,6 +891,7 @@ O repositório mostra **o que você fez**; o blog mostra **como você pensa**. J
 | Semana 118 em diante | Docker, Kubernetes, Airflow e dbt integrados | Perfil de engenharia de dados e plataforma |
 | Semanas 170 a 182 | Perguntas sobre dados com avaliação, Spark, Kafka, nuvem e uma plataforma completa | Preparar entrevistas de nível sênior com o projeto final e as análises de incidente |
 | Semana 190 | Plataforma de dados sem servidor na AWS, com 5 falhas testadas e custo conhecido | Vagas que pedem nuvem: mostrar o desenho, uma falha ao vivo e a conta |
+| Semana 192 (feita depois da 174) | Pipeline no Databricks com regras de qualidade, quarentena e publicação por código | Vagas que pedem Databricks: mostrar o pipeline e explicar quando **não** usaria |
 
 **Como apresentar no currículo:** uma linha por marco, com resultado verificável, por exemplo: "Criei o projeto X, plataforma open source de qualidade de dados (Python, DuckDB, React); 11 testes sobre 50 milhões de linhas em segundos em um notebook de 2 núcleos (benchmark público e reproduzível)". Só use números que você mediu e consegue reproduzir.
 
@@ -6124,6 +6126,8 @@ O Atalaia processa muito em uma máquina só. Esta trilha cobre o que ele não e
 - **Tag/Release:** `v0.1.0` ao concluir
 - **Pronto quando:** Uma carga errada é desfeita com um comando documentado.
 
+**Próximo passo sugerido:** faça agora as semanas 191 e 192 (trilha T26, Databricks) e depois volte para a semana 175.
+
 #### Semana 175: Kafka na prática
 
 **Em palavras simples:** O Kafka é um diário de acontecimentos: quem produz escreve no fim, e cada grupo de leitores marca a página em que parou.
@@ -6700,6 +6704,116 @@ A pesquisa mostra o que as pessoas **usam**, e não o número de vagas abertas: 
 **Checkpoint:** `feira-na-aws` v1.0
 
 **Post no blog:** "Uma plataforma de dados na AWS: desenho, falhas e a conta" (seção 3.2).
+
+---
+
+### T26: Databricks na prática (semanas 191–192)
+
+O Databricks é uma plataforma na nuvem construída em volta do Spark: notebooks, tabelas, permissões, pipelines e agendamento no mesmo lugar. Você já aprendeu as ideias nas semanas 172 a 174. Aqui você vê como elas aparecem em uma ferramenta pronta, em 2 semanas e sem gastar nada.
+
+**Quando fazer:** logo depois da semana **174**, com Spark e Iceberg frescos na memória. Os números 191 e 192 existem só para não mudar a numeração das outras semanas e não perder o que você já marcou.
+
+**A versão gratuita** ([Free Edition](https://docs.databricks.com/aws/pt/getting-started/free-edition-limitations), regras consultadas em 01/01/2027)
+
+| | O que vale |
+|---|---|
+| Cartão e prazo | [Não pede pagamento](https://docs.databricks.com/aws/en/getting-started/free-trial-vs-free-edition) e não tem data para acabar |
+| Se passar do limite | O processamento para até o dia seguinte e, em casos extremos, até o fim do mês. Os dados ficam guardados |
+| Tamanho | 1 SQL warehouse pequeno, 5 tarefas de job ao mesmo tempo e 1 pipeline ativo de cada tipo |
+| Linguagens | Python e SQL. Não aceita R nem Scala |
+| Uso | Só para estudo, sem fins comerciais. O Databricks se reserva o direito de treinar com os seus dados: **use apenas dados inventados** |
+
+Não confunda com o *Free Trial*, o teste para empresas, em que os créditos valem 28 dias.
+
+**Recursos sugeridos** (legenda no início desta seção):
+- 🎓 [Databricks Fundamentals](https://www.databricks.com/resources/learn/training/databricks-fundamentals) (Databricks, gratuito, 2 h, com a [prova do selo em português](https://www.databricks.com/br/training/catalog/databricks-fundamentals-accreditation-portuguese-br-2338)): selo digital
+- 🎟️ [Databricks Concepts](https://www.datacamp.com/courses/databricks-concepts) (DataCamp, em inglês, com opção de tradução, 4 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 🎟️ [Data Transformation with Spark SQL in Databricks](https://www.datacamp.com/courses/data-transformation-with-spark-sql-in-databricks) (DataCamp, em inglês, com opção de tradução, 3 h, incluído nos 3 meses do pacote de estudante): certificado de conclusão
+- 💳 [Databricks Certified Data Engineer Associate](https://www.databricks.com/learn/certification/data-engineer-associate) (US$ 200, prova em português, vale 2 anos, opcional)
+- 📘 [Documentação do Databricks](https://docs.databricks.com/aws/pt/) (em português)
+
+| Semana | Tema | Projeto no Git |
+|---|---|---|
+| 191 | Databricks: do arquivo à tabela | `feira-no-databricks` v0.1 |
+| 192 (checkpoint) | Pipeline com qualidade, todo dia | `feira-no-databricks` v1.0 |
+
+#### Semana 191: Databricks: do arquivo à tabela
+
+**Em palavras simples:** O Spark é o motor, e o Databricks é o carro inteiro: painel, chave, garagem e revisão. Nesta semana você cria a conta gratuita, guarda os arquivos da feira e faz a primeira tabela, com histórico para desfazer erros.
+
+**Tópicos de estudo**
+- O que o Databricks acrescenta ao Spark
+- Free Edition: o que ela dá e onde ela para
+- Unity Catalog: catálogo, esquema, tabela e volume
+- Tabelas Delta: `MERGE`, histórico e `RESTORE`
+- Regras em Python comum, testadas fora do Databricks
+
+**Exercícios**
+1. Criar a conta na Free Edition e anotar em `docs/limites.md` os limites que afetam este projeto
+2. Gerar 3 dias de vendas inventadas, criar o volume e enviar os arquivos
+3. Criar a tabela com SQL, rodar o mesmo `MERGE` duas vezes e mostrar que nada duplicou
+4. Apagar uma feira inteira por engano, achar a versão anterior no histórico e desfazer
+5. Escrever a limpeza em Python, com 4 testes que rodam no seu computador, e chamá-la em um notebook
+
+**Projeto no Git**
+- **Repositório:** `feira-no-databricks` (novo: crie público, com README, licença e `.gitignore`)
+- **Descrição (About):** Pipeline de vendas no Databricks gratuito, com testes de qualidade e tudo definido em código
+- **Tópicos (topics):** `databricks`, `data-engineering`, `pyspark`, `delta-lake`
+- **Arquivos principais:**
+  - `gerador/vendas.py`: dados inventados, com erros de propósito
+  - `sql/`: volume, tabela e `MERGE`
+  - `src/feira/vendas.py`: regras e limpeza
+  - `tests/test_vendas.py`
+- **O README deve destacar:**
+  - Como criar a conta gratuita e repetir o projeto
+  - Imagem do histórico da tabela, antes e depois de desfazer o erro
+- **Commits sugeridos:** `feat: gera vendas com erros`, `feat: cria tabela com merge`, `test: limpeza roda sem o databricks`
+- **Tag/Release:** `v0.1.0` ao concluir
+- **Pronto quando:** Os testes passam no GitHub Actions sem conta no Databricks, e o `MERGE` repetido não muda o número de linhas.
+
+#### Semana 192: Pipeline com qualidade, todo dia (checkpoint)
+
+**Em palavras simples:** Em vez de apertar botões na ordem certa, você descreve as tabelas que quer ter, e a plataforma descobre a ordem. Cada linha passa por regras, as reprovadas vão para uma sala separada, e tudo roda sozinho às 7h.
+
+**Tópicos de estudo**
+- Pipeline declarativo: dizer o que, e não a ordem
+- Auto Loader: só os arquivos novos
+- Expectativas: avisar, descartar ou parar
+- Quarentena e conferência das contas
+- Job com horário e aviso de falha
+- Bundle: o projeto inteiro em YAML
+- Quando o Databricks vale a pena
+
+**Exercícios**
+1. Publicar o pipeline em `dev` com um comando e rodar com os 3 dias de vendas
+2. Enviar o arquivo do 4º dia, rodar de novo e mostrar que só ele foi lido
+3. Comparar os descartados que a tela mostra com as linhas da quarentena e explicar a diferença
+4. Publicar em `prod` com horário às 7h, esperar uma execução automática e depois apagar tudo com um comando
+5. Escrever `docs/escolha.md`: DuckDB, AWS ou Databricks para esta feira, com motivos
+
+**Projeto no Git**
+- **Repositório:** `feira-no-databricks` (já existe: trabalhe em uma branch `feat/semana-192` e abra um pull request, como na seção 1.1)
+- **Arquivos principais:**
+  - `databricks.yml` e `resources/feira.yml`: pipeline, job e ambientes
+  - `src/transformacoes/vendas.py`: bronze, prata, quarentena, ouro e conferência
+  - `.github/workflows/testes.yml`
+  - `docs/escolha.md`
+- **O README deve destacar:**
+  - Desenho do pipeline e imagem da tela de qualidade
+  - O que entrou, passou e foi reprovado, com números que fecham
+- **Commits sugeridos:** `feat: pipeline com regras e quarentena`, `feat: job diário às 7h`, `docs: quando usar databricks`
+- **Tag/Release:** `v1.0.0` ao concluir
+- **Pronto quando:** Um comando publica tudo, a conferência fecha (entraram = passaram + reprovadas), e o repositório não mostra o seu e-mail nem uma senha.
+
+**Perguntas para se testar**
+- O que o Unity Catalog faz que uma pasta de arquivos não faz?
+- Por que o mesmo `MERGE` pode rodar duas vezes sem duplicar?
+- Quando você usaria avisar, descartar ou parar?
+- Para 50 GB, você escolheria o Databricks? Por quê?
+
+**Checkpoint:** `feira-no-databricks` v1.0
+
+**Post no blog:** "Testei o Databricks de graça: o que aprendi com uma feira inventada" (seção 3.2).
 
 ---
 

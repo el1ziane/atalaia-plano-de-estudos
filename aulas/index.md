@@ -27,4 +27,4 @@ Muitas aulas terminam com cursos gratuitos ou baratos que dão certificado sobre
 
 [[AULAS]]
 
-O curso cobre as 190 semanas do plano.
+O curso cobre as 192 semanas do plano.

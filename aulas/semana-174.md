@@ -272,3 +272,5 @@ Tempo estimado: 8 horas.
     O catálogo em pasta (`hadoop`) é só para estudo: em um S3, duas gravações ao mesmo tempo podem se atropelar. No passo 7, use um catálogo de verdade.
 
 **Pronto quando:** uma carga errada é desfeita com um comando documentado.
+
+Agora que Spark e tabelas abertas estão frescos, siga para o [Databricks, na aula 191](aula-191.md), e depois volte para a semana 175.

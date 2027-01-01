@@ -24,7 +24,7 @@ FASES = [
     ("Fase 1: motor e desktop", 0, 12),
     ("Fase 2: servidor", 13, 20),
     ("Fase 3: avançado (opcional)", 21, 22),
-    ("Fase 4: sênior", 23, 25),
+    ("Fase 4: sênior", 23, 26),
 ]
 TRILHAS_OPCIONAIS = {"T21", "T22"}
 

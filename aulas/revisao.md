@@ -2937,3 +2937,55 @@ R: Kinesis, Firehose, EMR, Lake Formation, DMS e DynamoDB são exemplos.
 ### Contar o projeto
 P: O que dizer sobre os limites do projeto em uma entrevista?
 R: A verdade: dados inventados, 3 milhões de linhas, sem clientes reais.
+
+## Semana 191
+
+### O que o Databricks
+P: O que entra no lugar da Spark UI no Databricks serverless?
+R: O query profile de cada consulta.
+
+### Free Edition
+P: O que acontece quando a cota da Free Edition acaba?
+R: O processamento para até o limite renovar. Os dados continuam guardados.
+
+### Unity Catalog
+P: Quais são as três partes do endereço de uma tabela no Unity Catalog?
+R: Catálogo, esquema e tabela, como `workspace.feira.ouro`.
+
+### Tabelas Delta
+P: Por que rodar o mesmo `MERGE` duas vezes não duplica as vendas?
+R: Ele procura cada venda pelo código. Se já existe, atualiza em vez de inserir.
+
+### Regras em Python comum
+P: Por que deixar a limpeza fora do notebook?
+R: Ela pode ser testada no seu computador e no GitHub, sem conta e sem gastar cota.
+
+## Semana 192
+
+### Pipeline declarativo
+P: Como o pipeline sabe que a prata vem antes da ouro?
+R: Ele lê o código e vê que a `ouro` usa a `prata`.
+
+### Auto Loader
+P: Um arquivo corrigido chega com o mesmo nome. O Auto Loader lê de novo?
+R: Não, por padrão. Envie a correção com um nome novo.
+
+### Expectativas
+P: Quais são as três reações a uma linha que falha na expectativa?
+R: Avisar (`expect`), descartar (`expect_or_drop`) ou parar (`expect_or_fail`).
+
+### Quarentena
+P: Qual conta mostra que nenhuma venda sumiu no caminho?
+R: Entraram = passaram + reprovadas.
+
+### Job com horário
+P: O que quer dizer `0 0 7 * * ?` em um job do Databricks?
+R: Todo dia, às 7h. O primeiro campo são os segundos.
+
+### Bundle
+P: O que muda entre `dev` e `prod` em um bundle?
+R: Em `dev`, os nomes ganham um prefixo e os horários ficam pausados.
+
+### Quando o Databricks
+P: Para 3 mil linhas por dia, o Databricks compensa?
+R: Não. Um script com DuckDB resolve. Ele compensa com dados enormes ou várias equipes nas mesmas tabelas.
